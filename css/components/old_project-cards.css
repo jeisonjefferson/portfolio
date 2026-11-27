@@ -1,0 +1,538 @@
+
+@layer components{
+	
+	/*Bloco principal do componente*/
+	.component-section-project-cards{
+		display: 			flex;
+		flex-direction: 	column;
+
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;   
+		width: 				100%;
+
+		gap: 				var(--device-gap-group-md);	
+	}
+
+	/*bloco principal dos filtros*/
+	.component-section-project-cards-filter{
+
+		display: 			flex;
+		flex-direction: 	row;
+		align-items: 		center;
+		justify-content: 	center;
+
+		gap: 				var(--device-gap-group-md);	
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		padding:			0 var(--device-padding-inset-xl);
+
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;   
+	}
+
+	/*Bloco com a lista de cards*/
+	.component-section-project-cards-list {
+		display:			flex;
+		flex-direction: 	row;
+		flex-wrap: 			wrap;
+		align-items:		flex-start;
+		justify-content:	flex-start;
+
+		height: 			fit-content;
+
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;                /* Padrão moderno */
+
+
+		gap: 				var(--device-gap-group-md);
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		padding:			var(--device-padding-inset-xl) var(--device-padding-inset-xl);
+
+		/*cor de texto geral do componente*/
+		color: 				var(--theme-main-colors-text-primary);
+		
+	}
+
+
+	/*bloco principal do card*/
+	.component-project-cards-item{
+
+		--overlay-color: 			rgba(255, 255, 255, 0.7);
+
+		height: 					412px;
+
+		position: 					relative;
+		display: 					flex;
+		
+		/* 5 itens = 4 espaços (gaps) de 16px entre eles na mesma linha (4 * 16px = 64px) */
+  		/* Dividimos esses 64px pelos 5 itens (64px / 5 = 12.8px) */
+		/*flex: 0 0 calc(20% - 12.8px);*/
+
+		flex: 						0 0 calc(20% - ( ( var(--device-gap-group-md) * 4 ) / 5 ) );
+		flex-direction: 			column;
+		justify-content: 			space-between;
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		/*padding:					var(--device-padding-inset-md);*/
+		gap: 						var(--device-gap-group-md);
+
+		border-width: 				var(--device-border-size-sm);
+		border-style: 				solid;
+		border-color: 				var(--theme-main-colors-border-subtle);
+		border-radius: 				var(--device-border-radius-xl);
+
+		
+		background-repeat: 			no-repeat;
+		background-size: 			100%;
+		background-position: 		center;
+
+		
+		background-image: 			linear-gradient( var(--overlay-color), var(--overlay-color) ), 
+									url("./../../assets/images/background-card-3.png");
+
+
+		background-color: 			rgba(255, 255, 255, 0.5); /*deixa as imagens em tons pasteis claro*/
+		background-blend-mode: 		saturation; /*deixa as imagens em tons pasteis claro*/
+		
+		/*background-color: 			rgba(0, 0, 0, 1); /*deixa as imagens em tons pasteis claro*/
+		/*background-blend-mode: 		luminosity;*/ /*deixa a imagem em tons de cinza*/
+		
+		transition:					all 0.5s ease-in-out;
+
+	}
+
+
+
+	/*HitBox do card link */
+	.component-project-cards-item-card-link{
+		outline: none;
+	}
+
+	/* Expande o clique do link para o card inteiro */
+	.component-project-cards-item-card-link::after {
+		content: 		"";
+		position: 		absolute;
+		inset: 			0; /* O mesmo que top: 0; right: 0; bottom: 0; left: 0; */
+		z-index: 		1;
+		border-radius: 	var(--device-border-radius-xl);
+	}
+
+
+	/*icones e botões superiores do card*/
+	.component-project-cards-item-icon-button{
+		display: 			flex;
+		flex-direction: 	row;
+		justify-content: 	flex-end;
+		gap: 				var(--device-gap-group-sm);
+		padding:			var(--device-padding-inset-md);
+		z-index: 			2;
+		opacity: 			0;
+
+		transform: 			translateY( calc(var( --device-padding-inset-lg ) * 1) );
+	}/*fim*/
+
+
+	/*texto do card*/
+	.component-project-cards-item p {
+		width: 100%;
+		padding: var(--device-padding-inset-md) var(--device-padding-inset-md);	
+		z-index: 1;
+	}
+
+	.component-project-cards-item p a{
+		display: flex;
+
+		
+		padding:			var(--device-padding-inset-xs) var(--device-padding-inset-sm);
+
+		border-width: 		var(--device-border-size-sm);
+		border-style: 		solid;
+		border-color: 		var(--theme-main-colors-border-subtle);
+
+		border-radius: 		var(--device-border-radius-md);
+		text-decoration: 	none;
+
+		color: 				var(--theme-main-colors-text-primary);
+		background-color: 	var(--theme-main-colors-background-subtle);		
+
+		width: 				100%;
+	}
+
+
+	
+	/***************************************************************************/
+	/********* Exibe a sombra do card no hover e navegação pelo teclado ********/
+	/***************************************************************************/
+	.component-project-cards-item:hover,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible),
+	.component-project-cards-item:has(.component-icon-button:focus-visible) {
+		transform: 					translateY( calc(var(--device-spacing-3 ) * -1) );
+  		/*box-shadow: 				0 4px 12px rgba(0, 0, 0, 0.1);*/
+		background-size: 			110%;
+		transition:					all 0.5s ease-in-out;
+
+		box-shadow: 0 8px 24px rgba(168, 85, 247, 0.35), inset 0 1px 2px rgba(255, 255, 255, 1); /*sombra card*/
+	}/*fim*/
+
+	/*********************************************************************/
+	/********* Exibe as bordas externas da navegação com o teclado********/
+	/*********************************************************************/
+	.component-project-cards-item-card-link:focus-visible,
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .component-project-cards-item-card-link::after,
+	.component-project-cards-item-card-link:focus-visible::after,
+	.component-project-cards-item-card-link:active::after{
+		box-shadow:		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring);
+		outline: 		transparent;
+		transition:		all 0.3s ease-in-out;
+		/*border-radius: 	var(--device-border-radius-xl);*/
+	}
+
+	.component-project-cards-item:hover .component-project-cards-item-icon-button,
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .component-project-cards-item-icon-button,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible) .component-project-cards-item-icon-button{
+		opacity: 			1;
+		transform: 			translateY( 0px  );
+	}
+
+	/*******************************************************************************/
+	/************ Efeito holografico no texto / label do card no hover *************/
+	/*******************************************************************************/
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .component-project-cards-item-card-link ,
+	.component-project-cards-item-card-link:focus-visible,
+	.component-project-cards-item:hover  p a {	
+
+		/* Base levemente lavanda + camadas holográficas com destaque em roxo */
+		background-color: #f6f2ff;
+		background-image:
+		radial-gradient(circle at 30% 40%, rgba(196, 155, 255, 0.72), transparent 55%), /* Roxo lavanda principal */
+		radial-gradient(circle at 75% 65%, rgba(236, 184, 255, 0.70), transparent 55%), /* Lilás rosado */
+		radial-gradient(circle at 20% 25%, rgba(186, 235, 255, 0.55), transparent 50%), /* Azul holográfico */
+		radial-gradient(circle at 55% 85%, rgba(255, 224, 194, 0.50), transparent 48%), /* Toque quente sutil */
+		radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 0.45), transparent 50%), /* Violeta suave */
+			linear-gradient(
+			125deg,
+			rgba(233, 213, 255, 0.75) 0%,
+			rgba(224, 242, 254, 0.55) 35%,
+			rgba(243, 232, 255, 0.80) 70%,
+			rgba(216, 180, 254, 0.65) 100%
+		);
+
+		background-size: 220% 220%;
+		background-position: 0% 50%;
+
+		animation: brilhoHolografico 8s ease-in-out infinite alternate;
+		/*transition: transform 0.2s ease, box-shadow 0.2s ease;*/
+
+		border-color: white;
+
+		animation-duration: 3s;
+
+		font-weight: var(--font-weight-bold);
+
+		transition:					all 0.5s ease-in-out;
+
+	}/*fim*/
+
+	
+	/*******************************************************************************/
+	/************ Remove o efeito de preto e branco do card no hover ***************/
+	/*******************************************************************************/
+	.component-project-cards-item:hover,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible),
+	.component-project-cards-item:has(.component-icon-button:focus-visible) {
+
+		--overlay-color: rgba(0, 0, 0, 0.0);
+
+		background-color: 			transparent;
+		/*background-image: 			url("./../../assets/images/background-card-3.png") */;
+		background-blend-mode: 		normal;
+		transition:					all 0.5s ease-in-out;
+		
+	}/*fim*/
+
+
+
+	/*******************************************************************************/
+	/************************ EXIBE A BORDA HOLOGRAFICA ****************************/
+	/*******************************************************************************/
+	.component-project-cards-item:hover .holographic-border-animation,
+	.component-project-cards-item:active .holographic-border-animation,
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .holographic-border-animation,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible) .holographic-border-animation{
+		opacity: 1;
+	}
+
+	/*********************************************************************************************************************************/
+	/************* animação borda ****************/
+	@property --angulo {
+		syntax: '<angle>';
+		initial-value: 0deg;
+		inherits: false;
+	}
+
+	.holographic-border-animation {
+		
+
+		/* 1. Borda real e transparente para revelar o gradiente atrás dela */
+		
+		border-width: var(--device-border-size-xl);
+		border-style: solid;
+		border-color: transparent;
+
+		border-radius: var(--device-border-radius-xl);
+
+		/* 2. Duas camadas de fundo: a primeira é a cor interna, a segunda é o gradiente */
+		background: 
+		linear-gradient(color-mix(in srgb, var(--theme-main-colors-background-subtle) var(--alpha-per-cent-050), transparent), white) 
+			padding-box,
+				conic-gradient(
+					from var(--angulo),
+					/*#ff0055,
+					#00d4ff,
+					#00ff88,
+					#ff0055*/
+					#9B55F7,
+					#BBD2E0,
+					#68E0CB,
+					#9B55F7
+					
+				) border-box;
+
+				
+				-webkit-mask:
+					linear-gradient(#fff 0 0) padding-box,
+					linear-gradient(#fff 0 0);
+
+				-webkit-mask-composite: xor;
+				
+				mask:
+				linear-gradient(#fff 0 0) padding-box,
+				linear-gradient(#fff 0 0);
+
+				mask-composite: exclude;
+				
+				
+
+		/* 3. Animação do ângulo em loop */
+		animation: girarBorda 3s linear infinite;
+
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		top: 0;		
+		z-index: -1;
+
+		z-index: 0;
+
+		opacity: 0;
+
+	}
+
+	@keyframes girarBorda {
+		from {
+			--angulo: 0deg;
+		}
+		to {
+			--angulo: 360deg;
+		}
+	}
+	/*********************************************************************************************************************************/
+
+}
+
+
+/* Tema Desktop (1024px ou 1279) */
+@media (min-width: 1024px) {
+
+	@layer components{
+		
+	}/*fim layers*/
+
+}/*fim media queryes*/
+
+
+
+
+
+
+
+
+
+/*****************************************/
+/*
+.card[data-rarity="radiant rare"] .card__shine:after {
+    content: "";
+    background-image: var(--foil), 
+    repeating-linear-gradient( 55deg, 
+    hsl(3, 95%, 85%) calc(var(--space)*1), 
+    hsl(207, 100%, 84%) calc(var(--space)*2), 
+    hsl(29, 100%, 85%) calc(var(--space)*3), 
+    hsl(160, 100%, 86%) calc(var(--space)*4), 
+    hsl(309, 94%, 87%) calc(var(--space)*5), 
+    hsl(188, 95%, 85%) calc(var(--space)*6), 
+    hsl(3, 95%, 85%) calc(var(--space)*7) 
+  );
+    background-size: var(--imgsize), 400% 100%;
+    background-position: center, calc( ((var(--background-x) - 50%) * -2.5) + 50% ) calc( ((var(--background-y) - 50%) * -2.5) + 50% );
+    filter: brightness(.6) contrast(3) saturate(2);
+    mix-blend-mode: color-dodge;
+    background-blend-mode: hard-light;
+}*/
+
+
+/*
+
+  RAINBOW (SECRET) HOLO
+
+*/
+
+
+
+.card {
+	position: relative;
+	width: 300px;
+	height: 420px;
+	border-radius: 16px;
+
+	/* Fundo base suave combinando com a paleta da personagem (azul celeste -> lilás -> rosa) */
+	background: linear-gradient(145deg, #6b8cce 0%, #9b7ede 50%, #e07a9c 100%);
+
+	box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+	overflow: hidden;
+	display: flex;
+	align-items: flex-end;
+	padding: 16px;
+	color: white;
+	border: 2px solid rgba(255, 225, 240, 0.65);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  /* Brilho externo rosa/azul no hover */
+  box-shadow: 
+    0 20px 45px rgba(224, 122, 156, 0.45),
+    0 0 25px rgba(107, 140, 206, 0.35);
+}
+
+#superior{
+	z-index: 3;
+	filter: invert(0) contrast(5);
+	 background-image: 
+    url('../../assets/images/holographic-texture.png'),
+    linear-gradient(
+      130deg,
+      #ff7eb3,   /* Rosa vibrante */
+      #7afcff,   /* Azul ciano claro */
+      #feff9c,   /* Toque champanhe/dourado suave */
+      #d6a2e8,   /* Lilás pastel */
+      #ff7eb3    /* Rosa vibrante */
+    );
+
+	filter: invert(1) contrast(2);
+	opacity: 1;
+	background-blend-mode: lighten;
+	/*background-blend-mode: soft-light;*/
+	background-size: cover, 200% 200%;
+}
+/* Camada 1: Efeito Holográfico Pastel / Iridescente */
+.holo-texture {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-image: 
+    url('../../assets/images/holographic-texture.png'),
+    linear-gradient(
+      115deg,
+      #ff7eb3,   /* Rosa vibrante */
+      #7afcff,   /* Azul ciano claro */
+      #feff9c,   /* Toque champanhe/dourado suave */
+      #d6a2e8,   /* Lilás pastel */
+      #ff7eb3    /* Rosa vibrante */
+    );
+  background-size: cover, 300% 300%;
+  background-position: center, 0% 50%;
+  background-blend-mode: multiply;
+  
+  filter: invert(1) contrast(1.15);
+  mix-blend-mode: color-dodge;
+  
+  opacity: 0.85;
+  pointer-events: none;
+  animation: holoMove 6s ease infinite;
+}
+
+/* Camada 2: Personagem recortada na frente */
+.character-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  z-index: 2;
+  pointer-events: none;
+  filter: drop-shadow(0 6px 12px rgba(45, 25, 65, 0.45));
+}
+
+/* Feixe de luz perolado ao passar o mouse */
+.card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 240, 250, 0.45),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: left 0.6s ease;
+  pointer-events: none;
+}
+
+.card:hover::after {
+  left: 150%;
+}
+
+/* Camada 3: Caixa de texto translúcida harmonizada */
+.card-content {
+  position: relative;
+  z-index: 4;
+  background: rgba(32, 24, 52, 0.65);
+  padding: 12px 15px;
+  border-radius: 10px;
+  width: 100%;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 192, 220, 0.35);
+}
+
+.card-content h2 {
+  font-size: 1.1rem;
+  margin-bottom: 2px;
+  color: #fff5f9;
+}
+
+.card-content p {
+  font-size: 0.85rem;
+  color: #9be7ff;
+}
+
+@keyframes holoMove {
+  0% { background-position: center, 0% 50%; }
+  50% { background-position: center, 100% 50%; }
+  100% { background-position: center, 0% 50%; }
+}
+
+
+
+
+/********************/

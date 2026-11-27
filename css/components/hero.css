@@ -1,0 +1,48 @@
+
+@layer components{
+	/* Estilo Base do Botão */
+	.component-hero {
+		flex-grow: 			1;
+		display: 			flex;
+		flex-direction: 	column;
+		max-height: 		840px;
+	}
+
+	.component-hero-content{
+		flex-grow: 			1;
+		display: 			flex;
+		align-items: 		center;
+		flex-direction: 	row;
+		justify-content: 	flex-start;
+		padding: 			var(--device-padding-inset-xl);
+	}
+
+	.component-hero-content-col-060{
+		width: 60%;
+		display: flex;
+		flex-direction: column;
+		gap: var(--device-gap-group-lg);
+	}
+
+	.component-hero-content-col-060 h1{
+		line-height: 1.7;
+	}
+
+	.component-hero-content-col-h1-margin{
+		padding-left: var(--device-padding-inset-xl);
+	}
+
+	.component-hero-content-col-040{
+		width: 40%;
+	}
+
+	.component-hero-content .component-box-description{
+		max-width: 515px;
+	}
+
+
+
+
+
+}
+

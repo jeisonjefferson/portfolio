@@ -1,0 +1,1361 @@
+/* 1. Tema Padrão (Mobile: até 767px) */
+:root {
+		/************************************************************************/
+		/****************** Multiplicadores de scala visual *********************/
+		/************************************************************************/
+
+		--scale-size : 					0.5;
+		--scale-size-text-title : 		0.5;
+		--scale-size-text-body : 		0.9;
+		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/************************** SPACING *************************************/
+		/************************************************************************/
+
+		--device-spacing-0 : 	calc( var(--0) * var(--scale-size) );
+		--device-spacing-1 : 	calc( var(--4) * var(--scale-size) );
+		--device-spacing-2 : 	calc( var(--8) * var(--scale-size) );
+		--device-spacing-3 : 	calc( var(--12) * var(--scale-size) );
+		--device-spacing-4 : 	calc( var(--16) * var(--scale-size) );
+		--device-spacing-5 : 	calc( var(--20) * var(--scale-size) );
+		--device-spacing-6 : 	calc( var(--24) * var(--scale-size) );
+		--device-spacing-7 : 	calc( var(--28) * var(--scale-size) );
+		--device-spacing-8 : 	calc( var(--32) * var(--scale-size) );
+		--device-spacing-9 : 	calc( var(--36) * var(--scale-size) );
+		--device-spacing-10 :	calc( var(--40) * var(--scale-size) );
+		--device-spacing-11 :	calc( var(--44) * var(--scale-size) );
+		--device-spacing-12 : 	calc( var(--48) * var(--scale-size) );
+		--device-spacing-13 : 	calc( var(--52) * var(--scale-size) );
+		--device-spacing-14 : 	calc( var(--56) * var(--scale-size) );
+		--device-spacing-15 : 	calc( var(--60) * var(--scale-size) );
+		--device-spacing-16 : 	calc( var(--64) * var(--scale-size) );
+		--device-spacing-17 : 	calc( var(--68) * var(--scale-size) );
+		--device-spacing-18 : 	calc( var(--72) * var(--scale-size) );
+		--device-spacing-19 : 	calc( var(--76) * var(--scale-size) );
+		--device-spacing-20 : 	calc( var(--80) * var(--scale-size) );
+		--device-spacing-21 : 	calc( var(--84) * var(--scale-size) );
+		--device-spacing-22 : 	calc( var(--88) * var(--scale-size) );
+		--device-spacing-23 : 	calc( var(--92) * var(--scale-size) );
+		--device-spacing-24 : 	calc( var(--96) * var(--scale-size) );
+
+		/************************************************************************/
+		/**************************** GAPS **************************************/
+		/************************************************************************/
+		--device-gap-micro : 		var(--device-spacing-1);
+
+		--device-gap-inline-xs : 	var(--device-spacing-2);
+
+		--device-gap-component-sm : var(--device-spacing-1);
+		--device-gap-component-md : var(--device-spacing-2);
+		--device-gap-component-lg : var(--device-spacing-3);
+
+		--device-gap-group-sm : 	var(--device-spacing-4);
+		--device-gap-group-md : 	var(--device-spacing-6);
+		--device-gap-group-lg : 	var(--device-spacing-8);
+
+		--device-gap-section-sm : 	var(--device-spacing-10);
+		--device-gap-section-md : 	var(--device-spacing-16);
+		--device-gap-section-lg : 	var(--device-spacing-24);
+
+		/************************************************************************/
+		/**************************** PADDING ***********************************/
+		/************************************************************************/
+		--device-padding-inset-micro : 	var(--device-spacing-1);
+		--device-padding-inset-xs : 	var(--device-spacing-2);
+		--device-padding-inset-sm : 	var(--device-spacing-3);
+		--device-padding-inset-md : 	var(--device-spacing-4);
+		--device-padding-inset-lg : 	var(--device-spacing-6);
+		--device-padding-inset-xl : 	var(--device-spacing-8);
+		--device-padding-inset-2xl : 	var(--device-spacing-12);
+
+
+		--device-padding-squished-sm-top-bottom : 	var(--device-spacing-1);
+		--device-padding-squished-sm-left-right : 	var(--device-spacing-2);
+
+		--device-padding-squished-md-top-bottom : 	var(--device-spacing-2);
+		--device-padding-squished-md-left-right : 	var(--device-spacing-4);
+
+		--device-padding-squished-lg-top-bottom : 	var(--device-spacing-3);
+		--device-padding-squished-lg-left-right : 	var(--device-spacing-6);
+
+
+
+		--device-padding-stretched-sm-top-bottom : 	var(--device-spacing-2);
+		--device-padding-stretched-sm-left-right : 	var(--device-spacing-1);
+
+		--device-padding-stretched-md-top-bottom : 	var(--device-spacing-4);
+		--device-padding-stretched-md-left-right : 	var(--device-spacing-2);
+
+		--device-padding-stretched-lg-top-bottom : 	var(--device-spacing-6);
+		--device-padding-stretched-lg-left-right : 	var(--device-spacing-3);
+
+
+		/************************************************************************/
+		/**************************** Layout ************************************/
+		/************************************************************************/
+		--device-layout-margin-xs : 	var(--device-spacing-4);
+		--device-layout-margin-sm : 	var(--device-spacing-5);
+		--device-layout-margin-md : 	var(--device-spacing-6);
+		--device-layout-margin-lg : 	var(--device-spacing-8);
+		--device-layout-margin-xl : 	var(--device-spacing-12);
+		--device-layout-margin-2xl : 	var(--device-spacing-16);
+
+
+		--device-layout-container-xs : 	480;
+		--device-layout-container-sm : 	640;
+		--device-layout-container-md : 	960;
+		--device-layout-container-lg : 	1024;
+		--device-layout-container-xl : 	1280;
+		--device-layout-container-2xl : 1440;
+
+		/************************************************************************/
+		/************************** BORDER **************************************/
+		/************************************************************************/
+
+		/************************ BORDER SIZE ************************************/
+		--device-border-size-none: 	var(--border-size-0);
+		--device-border-size-sm: 	var(--border-size-1);
+		--device-border-size-md: 	var(--border-size-2);
+		--device-border-size-lg: 	var(--border-size-3);
+		--device-border-size-xl: 	var(--border-size-6);
+		--device-border-size-2xl: 	var(--border-size-8);
+
+		/************************ BORDER RADIUS ************************************/
+		--device-border-radius-none: 	var(--border-radius-0);
+		--device-border-radius-sm: 		var(--border-radius-4);
+		--device-border-radius-md: 		var(--border-radius-8);
+		--device-border-radius-lg: 		var(--border-radius-12);
+		--device-border-radius-xl: 		var(--border-radius-16);
+		--device-border-radius-2xl:		var(--border-radius-32);
+		--device-border-radius-full: 	var(--border-radius-999);
+
+
+		/*** display lg ***/
+		--device-tipography-display-lg-font-size: 			calc( 62px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-line-height: 		calc( 1.3 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-letter-spacing: 		calc( 0px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-paragraph-spacing: 	calc( ( var(--device-tipography-display-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** display md ***/
+		--device-tipography-display-md-font-size: 			calc( 48px  * var(--scale-size-text-title) );
+		--device-tipography-display-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-paragraph-spacing: 	calc( ( var(--device-tipography-display-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline lg ***/
+		--device-tipography-headline-lg-font-size: 			calc( 40px  * var(--scale-size-text-title) );
+		--device-tipography-headline-lg-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-paragraph-spacing: 	calc( ( var(--device-tipography-headline-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline md ***/
+		--device-tipography-headline-md-font-size: 			calc( 32px  * var(--scale-size-text-title) );
+		--device-tipography-headline-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-paragraph-spacing: 	calc( ( var(--device-tipography-headline-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title lg ***/
+		--device-tipography-title-lg-font-size: 			calc( 24px  * var(--scale-size-text-title) );
+		--device-tipography-title-lg-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-paragraph-spacing: 	calc( ( var(--device-tipography-title-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title md ***/
+		--device-tipography-title-md-font-size: 			calc( 20px  * var(--scale-size-text-title) );
+		--device-tipography-title-md-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-paragraph-spacing: 	calc( ( var(--device-tipography-title-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body lg ***/
+		--device-tipography-body-lg-font-size: 				calc( 18px  * var(--scale-size-text-body) );
+		--device-tipography-body-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-paragraph-spacing: 		calc( ( var(--device-tipography-body-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body md ***/
+		--device-tipography-body-md-font-size: 				calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-body-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-paragraph-spacing: 		calc( ( var(--device-tipography-body-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body sm ***/
+		--device-tipography-body-sm-font-size: 				calc( 14px  * var(--scale-size-text-body) );
+		--device-tipography-body-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-paragraph-spacing: 		calc( ( var(--device-tipography-body-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+		/*** caption md ***/
+		--device-tipography-caption-md-font-size: 			calc( 12px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-line-height: 		calc( 1.5  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-letter-spacing: 		calc( 0px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-paragraph-spacing: 	calc( ( var(--device-tipography-caption-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** caption sm ***/
+		--device-tipography-caption-sm-font-size: 			calc( 10px  * var(--scale-size-text-body) );
+		--device-tipography-caption-sm-line-height: 		calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-paragraph-spacing: 	calc( ( var(--device-tipography-caption-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced lg ***/
+		--device-tipography-monospaced-lg-font-size: 			calc( 24px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced md ***/
+		--device-tipography-monospaced-md-font-size: 			calc( 20px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced sm ***/
+		--device-tipography-monospaced-sm-font-size: 			calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+}/*end root*/
+
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+
+/* Tema Tablet (de 768px até 1023px) */
+@media (min-width: 768px) {
+	:root {
+		/************************************************************************/
+		/****************** Multiplicadores de scala visual *********************/
+		/************************************************************************/
+
+		--scale-size : 					0.65;
+		--scale-size-text-title : 		0.65;
+		--scale-size-text-body : 		0.9;
+		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/************************** SPACING *************************************/
+		/************************************************************************/
+
+		--device-spacing-0 : 	calc( var(--0) * var(--scale-size) );
+		--device-spacing-1 : 	calc( var(--4) * var(--scale-size) );
+		--device-spacing-2 : 	calc( var(--8) * var(--scale-size) );
+		--device-spacing-3 : 	calc( var(--12) * var(--scale-size) );
+		--device-spacing-4 : 	calc( var(--16) * var(--scale-size) );
+		--device-spacing-5 : 	calc( var(--20) * var(--scale-size) );
+		--device-spacing-6 : 	calc( var(--24) * var(--scale-size) );
+		--device-spacing-7 : 	calc( var(--28) * var(--scale-size) );
+		--device-spacing-8 : 	calc( var(--32) * var(--scale-size) );
+		--device-spacing-9 : 	calc( var(--36) * var(--scale-size) );
+		--device-spacing-10 :	calc( var(--40) * var(--scale-size) );
+		--device-spacing-11 :	calc( var(--44) * var(--scale-size) );
+		--device-spacing-12 : 	calc( var(--48) * var(--scale-size) );
+		--device-spacing-13 : 	calc( var(--52) * var(--scale-size) );
+		--device-spacing-14 : 	calc( var(--56) * var(--scale-size) );
+		--device-spacing-15 : 	calc( var(--60) * var(--scale-size) );
+		--device-spacing-16 : 	calc( var(--64) * var(--scale-size) );
+		--device-spacing-17 : 	calc( var(--68) * var(--scale-size) );
+		--device-spacing-18 : 	calc( var(--72) * var(--scale-size) );
+		--device-spacing-19 : 	calc( var(--76) * var(--scale-size) );
+		--device-spacing-20 : 	calc( var(--80) * var(--scale-size) );
+		--device-spacing-21 : 	calc( var(--84) * var(--scale-size) );
+		--device-spacing-22 : 	calc( var(--88) * var(--scale-size) );
+		--device-spacing-23 : 	calc( var(--92) * var(--scale-size) );
+		--device-spacing-24 : 	calc( var(--96) * var(--scale-size) );
+
+		/************************************************************************/
+		/**************************** GAPS **************************************/
+		/************************************************************************/
+		--device-gap-micro : 		var(--device-spacing-1);
+
+		--device-gap-inline-xs : 	var(--device-spacing-2);
+
+		--device-gap-component-sm : var(--device-spacing-1);
+		--device-gap-component-md : var(--device-spacing-2);
+		--device-gap-component-lg : var(--device-spacing-3);
+
+		--device-gap-group-sm : 	var(--device-spacing-4);
+		--device-gap-group-md : 	var(--device-spacing-6);
+		--device-gap-group-lg : 	var(--device-spacing-8);
+
+		--device-gap-section-sm : 	var(--device-spacing-10);
+		--device-gap-section-md : 	var(--device-spacing-16);
+		--device-gap-section-lg : 	var(--device-spacing-24);
+
+		/************************************************************************/
+		/**************************** PADDING ***********************************/
+		/************************************************************************/
+		--device-padding-inset-micro : 	var(--device-spacing-1);
+		--device-padding-inset-xs : 	var(--device-spacing-2);
+		--device-padding-inset-sm : 	var(--device-spacing-3);
+		--device-padding-inset-md : 	var(--device-spacing-4);
+		--device-padding-inset-lg : 	var(--device-spacing-6);
+		--device-padding-inset-xl : 	var(--device-spacing-8);
+		--device-padding-inset-2xl : 	var(--device-spacing-12);
+
+
+		--device-padding-squished-sm-top-bottom : 	var(--device-spacing-1);
+		--device-padding-squished-sm-left-right : 	var(--device-spacing-2);
+
+		--device-padding-squished-md-top-bottom : 	var(--device-spacing-2);
+		--device-padding-squished-md-left-right : 	var(--device-spacing-4);
+
+		--device-padding-squished-lg-top-bottom : 	var(--device-spacing-3);
+		--device-padding-squished-lg-left-right : 	var(--device-spacing-6);
+
+
+
+		--device-padding-stretched-sm-top-bottom : 	var(--device-spacing-2);
+		--device-padding-stretched-sm-left-right : 	var(--device-spacing-1);
+
+		--device-padding-stretched-md-top-bottom : 	var(--device-spacing-4);
+		--device-padding-stretched-md-left-right : 	var(--device-spacing-2);
+
+		--device-padding-stretched-lg-top-bottom : 	var(--device-spacing-6);
+		--device-padding-stretched-lg-left-right : 	var(--device-spacing-3);
+
+
+		/************************************************************************/
+		/**************************** Layout ************************************/
+		/************************************************************************/
+		--device-layout-margin-xs : 	var(--device-spacing-4);
+		--device-layout-margin-sm : 	var(--device-spacing-5);
+		--device-layout-margin-md : 	var(--device-spacing-6);
+		--device-layout-margin-lg : 	var(--device-spacing-8);
+		--device-layout-margin-xl : 	var(--device-spacing-12);
+		--device-layout-margin-2xl : 	var(--device-spacing-16);
+
+
+		--device-layout-container-xs : 	480;
+		--device-layout-container-sm : 	640;
+		--device-layout-container-md : 	960;
+		--device-layout-container-lg : 	1024;
+		--device-layout-container-xl : 	1280;
+		--device-layout-container-2xl : 1440;
+
+		/************************************************************************/
+		/************************** BORDER **************************************/
+		/************************************************************************/
+
+		/************************ BORDER SIZE ************************************/
+		--device-border-size-none: 	var(--border-size-0);
+		--device-border-size-sm: 	var(--border-size-1);
+		--device-border-size-md: 	var(--border-size-2);
+		--device-border-size-lg: 	var(--border-size-3);
+		--device-border-size-xl: 	var(--border-size-6);
+		--device-border-size-2xl: 	var(--border-size-8);
+
+		/************************ BORDER RADIUS ************************************/
+		--device-border-radius-none: 	var(--border-radius-0);
+		--device-border-radius-sm: 		var(--border-radius-4);
+		--device-border-radius-md: 		var(--border-radius-8);
+		--device-border-radius-lg: 		var(--border-radius-12);
+		--device-border-radius-xl: 		var(--border-radius-16);
+		--device-border-radius-2xl:		var(--border-radius-32);
+		--device-border-radius-full: 	var(--border-radius-999);
+
+
+		/*** display lg ***/
+		--device-tipography-display-lg-font-size: 			calc( 62px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-line-height: 		calc( 1.3 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-letter-spacing: 		calc( 0px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-paragraph-spacing: 	calc( ( var(--device-tipography-display-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** display md ***/
+		--device-tipography-display-md-font-size: 			calc( 48px  * var(--scale-size-text-title) );
+		--device-tipography-display-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-paragraph-spacing: 	calc( ( var(--device-tipography-display-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline lg ***/
+		--device-tipography-headline-lg-font-size: 			calc( 40px  * var(--scale-size-text-title) );
+		--device-tipography-headline-lg-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-paragraph-spacing: 	calc( ( var(--device-tipography-headline-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline md ***/
+		--device-tipography-headline-md-font-size: 			calc( 32px  * var(--scale-size-text-title) );
+		--device-tipography-headline-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-paragraph-spacing: 	calc( ( var(--device-tipography-headline-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title lg ***/
+		--device-tipography-title-lg-font-size: 			calc( 24px  * var(--scale-size-text-title) );
+		--device-tipography-title-lg-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-paragraph-spacing: 	calc( ( var(--device-tipography-title-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title md ***/
+		--device-tipography-title-md-font-size: 			calc( 20px  * var(--scale-size-text-title) );
+		--device-tipography-title-md-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-paragraph-spacing: 	calc( ( var(--device-tipography-title-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body lg ***/
+		--device-tipography-body-lg-font-size: 				calc( 18px  * var(--scale-size-text-body) );
+		--device-tipography-body-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-paragraph-spacing: 		calc( ( var(--device-tipography-body-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body md ***/
+		--device-tipography-body-md-font-size: 				calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-body-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-paragraph-spacing: 		calc( ( var(--device-tipography-body-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body sm ***/
+		--device-tipography-body-sm-font-size: 				calc( 14px  * var(--scale-size-text-body) );
+		--device-tipography-body-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-paragraph-spacing: 		calc( ( var(--device-tipography-body-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+		/*** caption md ***/
+		--device-tipography-caption-md-font-size: 			calc( 12px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-line-height: 		calc( 1.5  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-letter-spacing: 		calc( 0px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-paragraph-spacing: 	calc( ( var(--device-tipography-caption-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** caption sm ***/
+		--device-tipography-caption-sm-font-size: 			calc( 10px  * var(--scale-size-text-body) );
+		--device-tipography-caption-sm-line-height: 		calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-paragraph-spacing: 	calc( ( var(--device-tipography-caption-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced lg ***/
+		--device-tipography-monospaced-lg-font-size: 			calc( 24px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced md ***/
+		--device-tipography-monospaced-md-font-size: 			calc( 20px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced sm ***/
+		--device-tipography-monospaced-sm-font-size: 			calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+	}/*end root*/
+}/*min-width: 768*/
+
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+
+/* Tema Desktop (1024px ou 1279) */
+@media (min-width: 1024px) {
+	:root {
+
+		/************************************************************************/
+		/****************** Multiplicadores de scala visual *********************/
+		/************************************************************************/
+
+		--scale-size : 					0.85;
+		--scale-size-text-title : 		0.75;
+		--scale-size-text-body : 		0.9;
+		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/************************** SPACING *************************************/
+		/************************************************************************/
+
+		--device-spacing-0 : 	calc( var(--0) * var(--scale-size) );
+		--device-spacing-1 : 	calc( var(--4) * var(--scale-size) );
+		--device-spacing-2 : 	calc( var(--8) * var(--scale-size) );
+		--device-spacing-3 : 	calc( var(--12) * var(--scale-size) );
+		--device-spacing-4 : 	calc( var(--16) * var(--scale-size) );
+		--device-spacing-5 : 	calc( var(--20) * var(--scale-size) );
+		--device-spacing-6 : 	calc( var(--24) * var(--scale-size) );
+		--device-spacing-7 : 	calc( var(--28) * var(--scale-size) );
+		--device-spacing-8 : 	calc( var(--32) * var(--scale-size) );
+		--device-spacing-9 : 	calc( var(--36) * var(--scale-size) );
+		--device-spacing-10 :	calc( var(--40) * var(--scale-size) );
+		--device-spacing-11 :	calc( var(--44) * var(--scale-size) );
+		--device-spacing-12 : 	calc( var(--48) * var(--scale-size) );
+		--device-spacing-13 : 	calc( var(--52) * var(--scale-size) );
+		--device-spacing-14 : 	calc( var(--56) * var(--scale-size) );
+		--device-spacing-15 : 	calc( var(--60) * var(--scale-size) );
+		--device-spacing-16 : 	calc( var(--64) * var(--scale-size) );
+		--device-spacing-17 : 	calc( var(--68) * var(--scale-size) );
+		--device-spacing-18 : 	calc( var(--72) * var(--scale-size) );
+		--device-spacing-19 : 	calc( var(--76) * var(--scale-size) );
+		--device-spacing-20 : 	calc( var(--80) * var(--scale-size) );
+		--device-spacing-21 : 	calc( var(--84) * var(--scale-size) );
+		--device-spacing-22 : 	calc( var(--88) * var(--scale-size) );
+		--device-spacing-23 : 	calc( var(--92) * var(--scale-size) );
+		--device-spacing-24 : 	calc( var(--96) * var(--scale-size) );
+
+		/************************************************************************/
+		/**************************** GAPS **************************************/
+		/************************************************************************/
+		--device-gap-micro : 		var(--device-spacing-1);
+
+		--device-gap-inline-xs : 	var(--device-spacing-2);
+
+		--device-gap-component-sm : var(--device-spacing-1);
+		--device-gap-component-md : var(--device-spacing-2);
+		--device-gap-component-lg : var(--device-spacing-3);
+
+		--device-gap-group-sm : 	var(--device-spacing-4);
+		--device-gap-group-md : 	var(--device-spacing-6);
+		--device-gap-group-lg : 	var(--device-spacing-8);
+
+		--device-gap-section-sm : 	var(--device-spacing-10);
+		--device-gap-section-md : 	var(--device-spacing-16);
+		--device-gap-section-lg : 	var(--device-spacing-24);
+
+		/************************************************************************/
+		/**************************** PADDING ***********************************/
+		/************************************************************************/
+		--device-padding-inset-micro : 	var(--device-spacing-1);
+		--device-padding-inset-xs : 	var(--device-spacing-2);
+		--device-padding-inset-sm : 	var(--device-spacing-3);
+		--device-padding-inset-md : 	var(--device-spacing-4);
+		--device-padding-inset-lg : 	var(--device-spacing-6);
+		--device-padding-inset-xl : 	var(--device-spacing-8);
+		--device-padding-inset-2xl : 	var(--device-spacing-12);
+
+
+		--device-padding-squished-sm-top-bottom : 	var(--device-spacing-1);
+		--device-padding-squished-sm-left-right : 	var(--device-spacing-2);
+
+		--device-padding-squished-md-top-bottom : 	var(--device-spacing-2);
+		--device-padding-squished-md-left-right : 	var(--device-spacing-4);
+
+		--device-padding-squished-lg-top-bottom : 	var(--device-spacing-3);
+		--device-padding-squished-lg-left-right : 	var(--device-spacing-6);
+
+
+
+		--device-padding-stretched-sm-top-bottom : 	var(--device-spacing-2);
+		--device-padding-stretched-sm-left-right : 	var(--device-spacing-1);
+
+		--device-padding-stretched-md-top-bottom : 	var(--device-spacing-4);
+		--device-padding-stretched-md-left-right : 	var(--device-spacing-2);
+
+		--device-padding-stretched-lg-top-bottom : 	var(--device-spacing-6);
+		--device-padding-stretched-lg-left-right : 	var(--device-spacing-3);
+
+
+		/************************************************************************/
+		/**************************** Layout ************************************/
+		/************************************************************************/
+		--device-layout-margin-xs : 	var(--device-spacing-4);
+		--device-layout-margin-sm : 	var(--device-spacing-5);
+		--device-layout-margin-md : 	var(--device-spacing-6);
+		--device-layout-margin-lg : 	var(--device-spacing-8);
+		--device-layout-margin-xl : 	var(--device-spacing-12);
+		--device-layout-margin-2xl : 	var(--device-spacing-16);
+
+
+		--device-layout-container-xs : 	480;
+		--device-layout-container-sm : 	640;
+		--device-layout-container-md : 	960;
+		--device-layout-container-lg : 	1024;
+		--device-layout-container-xl : 	1280;
+		--device-layout-container-2xl : 1440;
+
+		/************************************************************************/
+		/************************** BORDER **************************************/
+		/************************************************************************/
+
+		/************************ BORDER SIZE ************************************/
+		--device-border-size-none: 	var(--border-size-0);
+		--device-border-size-sm: 	var(--border-size-1);
+		--device-border-size-md: 	var(--border-size-2);
+		--device-border-size-lg: 	var(--border-size-3);
+		--device-border-size-xl: 	var(--border-size-6);
+		--device-border-size-2xl: 	var(--border-size-8);
+
+		/************************ BORDER RADIUS ************************************/
+		--device-border-radius-none: 	var(--border-radius-0);
+		--device-border-radius-sm: 		var(--border-radius-4);
+		--device-border-radius-md: 		var(--border-radius-8);
+		--device-border-radius-lg: 		var(--border-radius-12);
+		--device-border-radius-xl: 		var(--border-radius-16);
+		--device-border-radius-2xl:		var(--border-radius-32);
+		--device-border-radius-full: 	var(--border-radius-999);
+
+
+		/*** display lg ***/
+		--device-tipography-display-lg-font-size: 			calc( 62px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-line-height: 		calc( 1.3 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-letter-spacing: 		calc( 0px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-paragraph-spacing: 	calc( ( var(--device-tipography-display-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** display md ***/
+		--device-tipography-display-md-font-size: 			calc( 48px  * var(--scale-size-text-title) );
+		--device-tipography-display-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-paragraph-spacing: 	calc( ( var(--device-tipography-display-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline lg ***/
+		--device-tipography-headline-lg-font-size: 			calc( 40px  * var(--scale-size-text-title) );
+		--device-tipography-headline-lg-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-paragraph-spacing: 	calc( ( var(--device-tipography-headline-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline md ***/
+		--device-tipography-headline-md-font-size: 			calc( 32px  * var(--scale-size-text-title) );
+		--device-tipography-headline-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-paragraph-spacing: 	calc( ( var(--device-tipography-headline-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title lg ***/
+		--device-tipography-title-lg-font-size: 			calc( 24px  * var(--scale-size-text-title) );
+		--device-tipography-title-lg-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-paragraph-spacing: 	calc( ( var(--device-tipography-title-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title md ***/
+		--device-tipography-title-md-font-size: 			calc( 20px  * var(--scale-size-text-title) );
+		--device-tipography-title-md-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-paragraph-spacing: 	calc( ( var(--device-tipography-title-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body lg ***/
+		--device-tipography-body-lg-font-size: 				calc( 18px  * var(--scale-size-text-body) );
+		--device-tipography-body-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-paragraph-spacing: 		calc( ( var(--device-tipography-body-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body md ***/
+		--device-tipography-body-md-font-size: 				calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-body-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-paragraph-spacing: 		calc( ( var(--device-tipography-body-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body sm ***/
+		--device-tipography-body-sm-font-size: 				calc( 14px  * var(--scale-size-text-body) );
+		--device-tipography-body-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-paragraph-spacing: 		calc( ( var(--device-tipography-body-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+		/*** caption md ***/
+		--device-tipography-caption-md-font-size: 			calc( 12px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-line-height: 		calc( 1.5  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-letter-spacing: 		calc( 0px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-paragraph-spacing: 	calc( ( var(--device-tipography-caption-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** caption sm ***/
+		--device-tipography-caption-sm-font-size: 			calc( 10px  * var(--scale-size-text-body) );
+		--device-tipography-caption-sm-line-height: 		calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-paragraph-spacing: 	calc( ( var(--device-tipography-caption-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced lg ***/
+		--device-tipography-monospaced-lg-font-size: 			calc( 24px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced md ***/
+		--device-tipography-monospaced-md-font-size: 			calc( 20px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced sm ***/
+		--device-tipography-monospaced-sm-font-size: 			calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+		
+	}/*end root*/
+}/*min-width: 1024px*/
+
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+
+/* Tema Desktop (1280px ou 1439) */
+@media (min-width: 1280px) {
+	:root {
+		/************************************************************************/
+		/****************** Multiplicadores de scala visual *********************/
+		/************************************************************************/
+
+		--scale-size : 					0.9;
+		--scale-size-text-title : 		0.9;
+		--scale-size-text-body : 		0.9;
+		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/************************** SPACING *************************************/
+		/************************************************************************/
+
+		--device-spacing-0 : 	calc( var(--0) * var(--scale-size) );
+		--device-spacing-1 : 	calc( var(--4) * var(--scale-size) );
+		--device-spacing-2 : 	calc( var(--8) * var(--scale-size) );
+		--device-spacing-3 : 	calc( var(--12) * var(--scale-size) );
+		--device-spacing-4 : 	calc( var(--16) * var(--scale-size) );
+		--device-spacing-5 : 	calc( var(--20) * var(--scale-size) );
+		--device-spacing-6 : 	calc( var(--24) * var(--scale-size) );
+		--device-spacing-7 : 	calc( var(--28) * var(--scale-size) );
+		--device-spacing-8 : 	calc( var(--32) * var(--scale-size) );
+		--device-spacing-9 : 	calc( var(--36) * var(--scale-size) );
+		--device-spacing-10 :	calc( var(--40) * var(--scale-size) );
+		--device-spacing-11 :	calc( var(--44) * var(--scale-size) );
+		--device-spacing-12 : 	calc( var(--48) * var(--scale-size) );
+		--device-spacing-13 : 	calc( var(--52) * var(--scale-size) );
+		--device-spacing-14 : 	calc( var(--56) * var(--scale-size) );
+		--device-spacing-15 : 	calc( var(--60) * var(--scale-size) );
+		--device-spacing-16 : 	calc( var(--64) * var(--scale-size) );
+		--device-spacing-17 : 	calc( var(--68) * var(--scale-size) );
+		--device-spacing-18 : 	calc( var(--72) * var(--scale-size) );
+		--device-spacing-19 : 	calc( var(--76) * var(--scale-size) );
+		--device-spacing-20 : 	calc( var(--80) * var(--scale-size) );
+		--device-spacing-21 : 	calc( var(--84) * var(--scale-size) );
+		--device-spacing-22 : 	calc( var(--88) * var(--scale-size) );
+		--device-spacing-23 : 	calc( var(--92) * var(--scale-size) );
+		--device-spacing-24 : 	calc( var(--96) * var(--scale-size) );
+
+		/************************************************************************/
+		/**************************** GAPS **************************************/
+		/************************************************************************/
+		--device-gap-micro : 		var(--device-spacing-1);
+
+		--device-gap-inline-xs : 	var(--device-spacing-2);
+
+		--device-gap-component-sm : var(--device-spacing-1);
+		--device-gap-component-md : var(--device-spacing-2);
+		--device-gap-component-lg : var(--device-spacing-3);
+
+		--device-gap-group-sm : 	var(--device-spacing-4);
+		--device-gap-group-md : 	var(--device-spacing-6);
+		--device-gap-group-lg : 	var(--device-spacing-8);
+
+		--device-gap-section-sm : 	var(--device-spacing-10);
+		--device-gap-section-md : 	var(--device-spacing-16);
+		--device-gap-section-lg : 	var(--device-spacing-24);
+
+		/************************************************************************/
+		/**************************** PADDING ***********************************/
+		/************************************************************************/
+		--device-padding-inset-micro : 	var(--device-spacing-1);
+		--device-padding-inset-xs : 	var(--device-spacing-2);
+		--device-padding-inset-sm : 	var(--device-spacing-3);
+		--device-padding-inset-md : 	var(--device-spacing-4);
+		--device-padding-inset-lg : 	var(--device-spacing-6);
+		--device-padding-inset-xl : 	var(--device-spacing-8);
+		--device-padding-inset-2xl : 	var(--device-spacing-12);
+
+
+		--device-padding-squished-sm-top-bottom : 	var(--device-spacing-1);
+		--device-padding-squished-sm-left-right : 	var(--device-spacing-2);
+
+		--device-padding-squished-md-top-bottom : 	var(--device-spacing-2);
+		--device-padding-squished-md-left-right : 	var(--device-spacing-4);
+
+		--device-padding-squished-lg-top-bottom : 	var(--device-spacing-3);
+		--device-padding-squished-lg-left-right : 	var(--device-spacing-6);
+
+
+
+		--device-padding-stretched-sm-top-bottom : 	var(--device-spacing-2);
+		--device-padding-stretched-sm-left-right : 	var(--device-spacing-1);
+
+		--device-padding-stretched-md-top-bottom : 	var(--device-spacing-4);
+		--device-padding-stretched-md-left-right : 	var(--device-spacing-2);
+
+		--device-padding-stretched-lg-top-bottom : 	var(--device-spacing-6);
+		--device-padding-stretched-lg-left-right : 	var(--device-spacing-3);
+
+
+		/************************************************************************/
+		/**************************** Layout ************************************/
+		/************************************************************************/
+		--device-layout-margin-xs : 	var(--device-spacing-4);
+		--device-layout-margin-sm : 	var(--device-spacing-5);
+		--device-layout-margin-md : 	var(--device-spacing-6);
+		--device-layout-margin-lg : 	var(--device-spacing-8);
+		--device-layout-margin-xl : 	var(--device-spacing-12);
+		--device-layout-margin-2xl : 	var(--device-spacing-16);
+
+
+		--device-layout-container-xs : 	480;
+		--device-layout-container-sm : 	640;
+		--device-layout-container-md : 	960;
+		--device-layout-container-lg : 	1024;
+		--device-layout-container-xl : 	1280;
+		--device-layout-container-2xl : 1440;
+
+		/************************************************************************/
+		/************************** BORDER **************************************/
+		/************************************************************************/
+
+		/************************ BORDER SIZE ************************************/
+		--device-border-size-none: 	var(--border-size-0);
+		--device-border-size-sm: 	var(--border-size-1);
+		--device-border-size-md: 	var(--border-size-2);
+		--device-border-size-lg: 	var(--border-size-3);
+		--device-border-size-xl: 	var(--border-size-6);
+		--device-border-size-2xl: 	var(--border-size-8);
+
+		/************************ BORDER RADIUS ************************************/
+		--device-border-radius-none: 	var(--border-radius-0);
+		--device-border-radius-sm: 		var(--border-radius-4);
+		--device-border-radius-md: 		var(--border-radius-8);
+		--device-border-radius-lg: 		var(--border-radius-12);
+		--device-border-radius-xl: 		var(--border-radius-16);
+		--device-border-radius-2xl:		var(--border-radius-32);
+		--device-border-radius-full: 	var(--border-radius-999);
+
+
+		/*** display lg ***/
+		--device-tipography-display-lg-font-size: 			calc( 62px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-line-height: 		calc( 1.3 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-letter-spacing: 		calc( 0px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-paragraph-spacing: 	calc( ( var(--device-tipography-display-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** display md ***/
+		--device-tipography-display-md-font-size: 			calc( 48px  * var(--scale-size-text-title) );
+		--device-tipography-display-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-paragraph-spacing: 	calc( ( var(--device-tipography-display-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline lg ***/
+		--device-tipography-headline-lg-font-size: 			calc( 40px  * var(--scale-size-text-title) );
+		--device-tipography-headline-lg-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-paragraph-spacing: 	calc( ( var(--device-tipography-headline-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline md ***/
+		--device-tipography-headline-md-font-size: 			calc( 32px  * var(--scale-size-text-title) );
+		--device-tipography-headline-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-paragraph-spacing: 	calc( ( var(--device-tipography-headline-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title lg ***/
+		--device-tipography-title-lg-font-size: 			calc( 24px  * var(--scale-size-text-title) );
+		--device-tipography-title-lg-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-paragraph-spacing: 	calc( ( var(--device-tipography-title-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title md ***/
+		--device-tipography-title-md-font-size: 			calc( 20px  * var(--scale-size-text-title) );
+		--device-tipography-title-md-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-paragraph-spacing: 	calc( ( var(--device-tipography-title-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body lg ***/
+		--device-tipography-body-lg-font-size: 				calc( 18px  * var(--scale-size-text-body) );
+		--device-tipography-body-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-paragraph-spacing: 		calc( ( var(--device-tipography-body-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body md ***/
+		--device-tipography-body-md-font-size: 				calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-body-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-paragraph-spacing: 		calc( ( var(--device-tipography-body-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body sm ***/
+		--device-tipography-body-sm-font-size: 				calc( 14px  * var(--scale-size-text-body) );
+		--device-tipography-body-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-paragraph-spacing: 		calc( ( var(--device-tipography-body-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+		/*** caption md ***/
+		--device-tipography-caption-md-font-size: 			calc( 12px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-line-height: 		calc( 1.5  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-letter-spacing: 		calc( 0px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-paragraph-spacing: 	calc( ( var(--device-tipography-caption-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** caption sm ***/
+		--device-tipography-caption-sm-font-size: 			calc( 10px  * var(--scale-size-text-body) );
+		--device-tipography-caption-sm-line-height: 		calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-paragraph-spacing: 	calc( ( var(--device-tipography-caption-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced lg ***/
+		--device-tipography-monospaced-lg-font-size: 			calc( 24px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced md ***/
+		--device-tipography-monospaced-md-font-size: 			calc( 20px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced sm ***/
+		--device-tipography-monospaced-sm-font-size: 			calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+		
+	}/*end root*/
+}/*min-width: 1280px*/
+
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+
+
+/* Tema Desktop (1336px ou 1535) */
+@media (min-width: 1336px) {
+	:root {
+
+		/************************************************************************/
+		/****************** Multiplicadores de scala visual *********************/
+		/************************************************************************/
+
+		--scale-size : 					0.95;
+		--scale-size-text-title : 		0.95;
+		--scale-size-text-body : 		1;
+		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/************************** SPACING *************************************/
+		/************************************************************************/
+
+		--device-spacing-0 : 	calc( var(--0) * var(--scale-size) );
+		--device-spacing-1 : 	calc( var(--4) * var(--scale-size) );
+		--device-spacing-2 : 	calc( var(--8) * var(--scale-size) );
+		--device-spacing-3 : 	calc( var(--12) * var(--scale-size) );
+		--device-spacing-4 : 	calc( var(--16) * var(--scale-size) );
+		--device-spacing-5 : 	calc( var(--20) * var(--scale-size) );
+		--device-spacing-6 : 	calc( var(--24) * var(--scale-size) );
+		--device-spacing-7 : 	calc( var(--28) * var(--scale-size) );
+		--device-spacing-8 : 	calc( var(--32) * var(--scale-size) );
+		--device-spacing-9 : 	calc( var(--36) * var(--scale-size) );
+		--device-spacing-10 :	calc( var(--40) * var(--scale-size) );
+		--device-spacing-11 :	calc( var(--44) * var(--scale-size) );
+		--device-spacing-12 : 	calc( var(--48) * var(--scale-size) );
+		--device-spacing-13 : 	calc( var(--52) * var(--scale-size) );
+		--device-spacing-14 : 	calc( var(--56) * var(--scale-size) );
+		--device-spacing-15 : 	calc( var(--60) * var(--scale-size) );
+		--device-spacing-16 : 	calc( var(--64) * var(--scale-size) );
+		--device-spacing-17 : 	calc( var(--68) * var(--scale-size) );
+		--device-spacing-18 : 	calc( var(--72) * var(--scale-size) );
+		--device-spacing-19 : 	calc( var(--76) * var(--scale-size) );
+		--device-spacing-20 : 	calc( var(--80) * var(--scale-size) );
+		--device-spacing-21 : 	calc( var(--84) * var(--scale-size) );
+		--device-spacing-22 : 	calc( var(--88) * var(--scale-size) );
+		--device-spacing-23 : 	calc( var(--92) * var(--scale-size) );
+		--device-spacing-24 : 	calc( var(--96) * var(--scale-size) );
+
+		/************************************************************************/
+		/**************************** GAPS **************************************/
+		/************************************************************************/
+		--device-gap-micro : 		var(--device-spacing-1);
+
+		--device-gap-inline-xs : 	var(--device-spacing-2);
+
+		--device-gap-component-sm : var(--device-spacing-1);
+		--device-gap-component-md : var(--device-spacing-2);
+		--device-gap-component-lg : var(--device-spacing-3);
+
+		--device-gap-group-sm : 	var(--device-spacing-4);
+		--device-gap-group-md : 	var(--device-spacing-6);
+		--device-gap-group-lg : 	var(--device-spacing-8);
+
+		--device-gap-section-sm : 	var(--device-spacing-10);
+		--device-gap-section-md : 	var(--device-spacing-16);
+		--device-gap-section-lg : 	var(--device-spacing-24);
+
+		/************************************************************************/
+		/**************************** PADDING ***********************************/
+		/************************************************************************/
+		--device-padding-inset-micro : 	var(--device-spacing-1);
+		--device-padding-inset-xs : 	var(--device-spacing-2);
+		--device-padding-inset-sm : 	var(--device-spacing-3);
+		--device-padding-inset-md : 	var(--device-spacing-4);
+		--device-padding-inset-lg : 	var(--device-spacing-6);
+		--device-padding-inset-xl : 	var(--device-spacing-8);
+		--device-padding-inset-2xl : 	var(--device-spacing-12);
+
+
+		--device-padding-squished-sm-top-bottom : 	var(--device-spacing-1);
+		--device-padding-squished-sm-left-right : 	var(--device-spacing-2);
+
+		--device-padding-squished-md-top-bottom : 	var(--device-spacing-2);
+		--device-padding-squished-md-left-right : 	var(--device-spacing-4);
+
+		--device-padding-squished-lg-top-bottom : 	var(--device-spacing-3);
+		--device-padding-squished-lg-left-right : 	var(--device-spacing-6);
+
+
+
+		--device-padding-stretched-sm-top-bottom : 	var(--device-spacing-2);
+		--device-padding-stretched-sm-left-right : 	var(--device-spacing-1);
+
+		--device-padding-stretched-md-top-bottom : 	var(--device-spacing-4);
+		--device-padding-stretched-md-left-right : 	var(--device-spacing-2);
+
+		--device-padding-stretched-lg-top-bottom : 	var(--device-spacing-6);
+		--device-padding-stretched-lg-left-right : 	var(--device-spacing-3);
+
+
+		/************************************************************************/
+		/**************************** Layout ************************************/
+		/************************************************************************/
+		--device-layout-margin-xs : 	var(--device-spacing-4);
+		--device-layout-margin-sm : 	var(--device-spacing-5);
+		--device-layout-margin-md : 	var(--device-spacing-6);
+		--device-layout-margin-lg : 	var(--device-spacing-8);
+		--device-layout-margin-xl : 	var(--device-spacing-12);
+		--device-layout-margin-2xl : 	var(--device-spacing-16);
+
+
+		--device-layout-container-xs : 	480;
+		--device-layout-container-sm : 	640;
+		--device-layout-container-md : 	960;
+		--device-layout-container-lg : 	1024;
+		--device-layout-container-xl : 	1280;
+		--device-layout-container-2xl : 1440;
+
+		/************************************************************************/
+		/************************** BORDER **************************************/
+		/************************************************************************/
+
+		/************************ BORDER SIZE ************************************/
+		--device-border-size-none: 	var(--border-size-0);
+		--device-border-size-sm: 	var(--border-size-1);
+		--device-border-size-md: 	var(--border-size-2);
+		--device-border-size-lg: 	var(--border-size-3);
+		--device-border-size-xl: 	var(--border-size-6);
+		--device-border-size-2xl: 	var(--border-size-8);
+
+		/************************ BORDER RADIUS ************************************/
+		--device-border-radius-none: 	var(--border-radius-0);
+		--device-border-radius-sm: 		var(--border-radius-4);
+		--device-border-radius-md: 		var(--border-radius-8);
+		--device-border-radius-lg: 		var(--border-radius-12);
+		--device-border-radius-xl: 		var(--border-radius-16);
+		--device-border-radius-2xl:		var(--border-radius-32);
+		--device-border-radius-full: 	var(--border-radius-999);
+
+
+		/*** display lg ***/
+		--device-tipography-display-lg-font-size: 			calc( 62px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-line-height: 		calc( 1.3 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-letter-spacing: 		calc( 0px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-paragraph-spacing: 	calc( ( var(--device-tipography-display-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** display md ***/
+		--device-tipography-display-md-font-size: 			calc( 48px  * var(--scale-size-text-title) );
+		--device-tipography-display-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-paragraph-spacing: 	calc( ( var(--device-tipography-display-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline lg ***/
+		--device-tipography-headline-lg-font-size: 			calc( 40px  * var(--scale-size-text-title) );
+		--device-tipography-headline-lg-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-paragraph-spacing: 	calc( ( var(--device-tipography-headline-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline md ***/
+		--device-tipography-headline-md-font-size: 			calc( 32px  * var(--scale-size-text-title) );
+		--device-tipography-headline-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-paragraph-spacing: 	calc( ( var(--device-tipography-headline-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title lg ***/
+		--device-tipography-title-lg-font-size: 			calc( 24px  * var(--scale-size-text-title) );
+		--device-tipography-title-lg-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-paragraph-spacing: 	calc( ( var(--device-tipography-title-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title md ***/
+		--device-tipography-title-md-font-size: 			calc( 20px  * var(--scale-size-text-title) );
+		--device-tipography-title-md-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-paragraph-spacing: 	calc( ( var(--device-tipography-title-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body lg ***/
+		--device-tipography-body-lg-font-size: 				calc( 18px  * var(--scale-size-text-body) );
+		--device-tipography-body-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-paragraph-spacing: 		calc( ( var(--device-tipography-body-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body md ***/
+		--device-tipography-body-md-font-size: 				calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-body-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-paragraph-spacing: 		calc( ( var(--device-tipography-body-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body sm ***/
+		--device-tipography-body-sm-font-size: 				calc( 14px  * var(--scale-size-text-body) );
+		--device-tipography-body-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-paragraph-spacing: 		calc( ( var(--device-tipography-body-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+		/*** caption md ***/
+		--device-tipography-caption-md-font-size: 			calc( 12px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-line-height: 		calc( 1.5  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-letter-spacing: 		calc( 0px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-paragraph-spacing: 	calc( ( var(--device-tipography-caption-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** caption sm ***/
+		--device-tipography-caption-sm-font-size: 			calc( 10px  * var(--scale-size-text-body) );
+		--device-tipography-caption-sm-line-height: 		calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-paragraph-spacing: 	calc( ( var(--device-tipography-caption-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced lg ***/
+		--device-tipography-monospaced-lg-font-size: 			calc( 24px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced md ***/
+		--device-tipography-monospaced-md-font-size: 			calc( 20px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced sm ***/
+		--device-tipography-monospaced-sm-font-size: 			calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+		
+	}/*end root*/
+}/*min-width: 1336px*/
+
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+
+
+/* Tema Ultrawide (1536px ou maior) */
+@media (min-width: 1536px) {
+	:root {
+		/************************************************************************/
+		/****************** Multiplicadores de scala visual *********************/
+		/************************************************************************/
+
+		--scale-size : 					1;
+		--scale-size-text-title : 		1;
+		--scale-size-text-body : 		1;
+		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/************************** SPACING *************************************/
+		/************************************************************************/
+
+		--device-spacing-0 : 	calc( var(--0) * var(--scale-size) );
+		--device-spacing-1 : 	calc( var(--4) * var(--scale-size) );
+		--device-spacing-2 : 	calc( var(--8) * var(--scale-size) );
+		--device-spacing-3 : 	calc( var(--12) * var(--scale-size) );
+		--device-spacing-4 : 	calc( var(--16) * var(--scale-size) );
+		--device-spacing-5 : 	calc( var(--20) * var(--scale-size) );
+		--device-spacing-6 : 	calc( var(--24) * var(--scale-size) );
+		--device-spacing-7 : 	calc( var(--28) * var(--scale-size) );
+		--device-spacing-8 : 	calc( var(--32) * var(--scale-size) );
+		--device-spacing-9 : 	calc( var(--36) * var(--scale-size) );
+		--device-spacing-10 :	calc( var(--40) * var(--scale-size) );
+		--device-spacing-11 :	calc( var(--44) * var(--scale-size) );
+		--device-spacing-12 : 	calc( var(--48) * var(--scale-size) );
+		--device-spacing-13 : 	calc( var(--52) * var(--scale-size) );
+		--device-spacing-14 : 	calc( var(--56) * var(--scale-size) );
+		--device-spacing-15 : 	calc( var(--60) * var(--scale-size) );
+		--device-spacing-16 : 	calc( var(--64) * var(--scale-size) );
+		--device-spacing-17 : 	calc( var(--68) * var(--scale-size) );
+		--device-spacing-18 : 	calc( var(--72) * var(--scale-size) );
+		--device-spacing-19 : 	calc( var(--76) * var(--scale-size) );
+		--device-spacing-20 : 	calc( var(--80) * var(--scale-size) );
+		--device-spacing-21 : 	calc( var(--84) * var(--scale-size) );
+		--device-spacing-22 : 	calc( var(--88) * var(--scale-size) );
+		--device-spacing-23 : 	calc( var(--92) * var(--scale-size) );
+		--device-spacing-24 : 	calc( var(--96) * var(--scale-size) );
+
+		/************************************************************************/
+		/**************************** GAPS **************************************/
+		/************************************************************************/
+		--device-gap-micro : 		var(--device-spacing-1);
+
+		--device-gap-inline-xs : 	var(--device-spacing-2);
+
+		--device-gap-component-sm : var(--device-spacing-1);
+		--device-gap-component-md : var(--device-spacing-2);
+		--device-gap-component-lg : var(--device-spacing-3);
+
+		--device-gap-group-sm : 	var(--device-spacing-4);
+		--device-gap-group-md : 	var(--device-spacing-6);
+		--device-gap-group-lg : 	var(--device-spacing-8);
+
+		--device-gap-section-sm : 	var(--device-spacing-10);
+		--device-gap-section-md : 	var(--device-spacing-16);
+		--device-gap-section-lg : 	var(--device-spacing-24);
+
+		/************************************************************************/
+		/**************************** PADDING ***********************************/
+		/************************************************************************/
+		--device-padding-inset-micro : 	var(--device-spacing-1);
+		--device-padding-inset-xs : 	var(--device-spacing-2);
+		--device-padding-inset-sm : 	var(--device-spacing-3);
+		--device-padding-inset-md : 	var(--device-spacing-4);
+		--device-padding-inset-lg : 	var(--device-spacing-6);
+		--device-padding-inset-xl : 	var(--device-spacing-8);
+		--device-padding-inset-2xl : 	var(--device-spacing-12);
+
+
+		--device-padding-squished-sm-top-bottom : 	var(--device-spacing-1);
+		--device-padding-squished-sm-left-right : 	var(--device-spacing-2);
+
+		--device-padding-squished-md-top-bottom : 	var(--device-spacing-2);
+		--device-padding-squished-md-left-right : 	var(--device-spacing-4);
+
+		--device-padding-squished-lg-top-bottom : 	var(--device-spacing-3);
+		--device-padding-squished-lg-left-right : 	var(--device-spacing-6);
+
+
+
+		--device-padding-stretched-sm-top-bottom : 	var(--device-spacing-2);
+		--device-padding-stretched-sm-left-right : 	var(--device-spacing-1);
+
+		--device-padding-stretched-md-top-bottom : 	var(--device-spacing-4);
+		--device-padding-stretched-md-left-right : 	var(--device-spacing-2);
+
+		--device-padding-stretched-lg-top-bottom : 	var(--device-spacing-6);
+		--device-padding-stretched-lg-left-right : 	var(--device-spacing-3);
+
+
+		/************************************************************************/
+		/**************************** Layout ************************************/
+		/************************************************************************/
+		--device-layout-margin-xs : 	var(--device-spacing-4);
+		--device-layout-margin-sm : 	var(--device-spacing-5);
+		--device-layout-margin-md : 	var(--device-spacing-6);
+		--device-layout-margin-lg : 	var(--device-spacing-8);
+		--device-layout-margin-xl : 	var(--device-spacing-12);
+		--device-layout-margin-2xl : 	var(--device-spacing-16);
+
+
+		--device-layout-container-xs : 	480;
+		--device-layout-container-sm : 	640;
+		--device-layout-container-md : 	960;
+		--device-layout-container-lg : 	1024;
+		--device-layout-container-xl : 	1280;
+		--device-layout-container-2xl : 1440;
+
+		/************************************************************************/
+		/************************** BORDER **************************************/
+		/************************************************************************/
+
+		/************************ BORDER SIZE ************************************/
+		--device-border-size-none: 	var(--border-size-0);
+		--device-border-size-sm: 	var(--border-size-1);
+		--device-border-size-md: 	var(--border-size-2);
+		--device-border-size-lg: 	var(--border-size-3);
+		--device-border-size-xl: 	var(--border-size-6);
+		--device-border-size-2xl: 	var(--border-size-8);
+
+		/************************ BORDER RADIUS ************************************/
+		--device-border-radius-none: 	var(--border-radius-0);
+		--device-border-radius-sm: 		var(--border-radius-4);
+		--device-border-radius-md: 		var(--border-radius-8);
+		--device-border-radius-lg: 		var(--border-radius-12);
+		--device-border-radius-xl: 		var(--border-radius-16);
+		--device-border-radius-2xl:		var(--border-radius-32);
+		--device-border-radius-full: 	var(--border-radius-999);
+
+
+		/*** display lg ***/
+		--device-tipography-display-lg-font-size: 			calc( 62px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-line-height: 		calc( 1.3 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-letter-spacing: 		calc( 0px 	* var(--scale-size-text-title) );
+		--device-tipography-display-lg-paragraph-spacing: 	calc( ( var(--device-tipography-display-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** display md ***/
+		--device-tipography-display-md-font-size: 			calc( 48px  * var(--scale-size-text-title) );
+		--device-tipography-display-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-display-md-paragraph-spacing: 	calc( ( var(--device-tipography-display-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline lg ***/
+		--device-tipography-headline-lg-font-size: 			calc( 40px  * var(--scale-size-text-title) );
+		--device-tipography-headline-lg-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-lg-paragraph-spacing: 	calc( ( var(--device-tipography-headline-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** headline md ***/
+		--device-tipography-headline-md-font-size: 			calc( 32px  * var(--scale-size-text-title) );
+		--device-tipography-headline-md-line-height: 		calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-letter-spacing: 	calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-headline-md-paragraph-spacing: 	calc( ( var(--device-tipography-headline-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title lg ***/
+		--device-tipography-title-lg-font-size: 			calc( 24px  * var(--scale-size-text-title) );
+		--device-tipography-title-lg-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-lg-paragraph-spacing: 	calc( ( var(--device-tipography-title-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** title md ***/
+		--device-tipography-title-md-font-size: 			calc( 20px  * var(--scale-size-text-title) );
+		--device-tipography-title-md-line-height: 			calc( 1.3  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-title) );
+		--device-tipography-title-md-paragraph-spacing: 	calc( ( var(--device-tipography-title-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body lg ***/
+		--device-tipography-body-lg-font-size: 				calc( 18px  * var(--scale-size-text-body) );
+		--device-tipography-body-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-lg-paragraph-spacing: 		calc( ( var(--device-tipography-body-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body md ***/
+		--device-tipography-body-md-font-size: 				calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-body-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-md-paragraph-spacing: 		calc( ( var(--device-tipography-body-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** body sm ***/
+		--device-tipography-body-sm-font-size: 				calc( 14px  * var(--scale-size-text-body) );
+		--device-tipography-body-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-body-sm-paragraph-spacing: 		calc( ( var(--device-tipography-body-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+		/*** caption md ***/
+		--device-tipography-caption-md-font-size: 			calc( 12px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-line-height: 		calc( 1.5  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-letter-spacing: 		calc( 0px  * var(--scale-size-text-body) );
+		--device-tipography-caption-md-paragraph-spacing: 	calc( ( var(--device-tipography-caption-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** caption sm ***/
+		--device-tipography-caption-sm-font-size: 			calc( 10px  * var(--scale-size-text-body) );
+		--device-tipography-caption-sm-line-height: 		calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-caption-sm-paragraph-spacing: 	calc( ( var(--device-tipography-caption-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced lg ***/
+		--device-tipography-monospaced-lg-font-size: 			calc( 24px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-lg-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-lg-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced md ***/
+		--device-tipography-monospaced-md-font-size: 			calc( 20px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-md-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-md-font-size) / 2)	* var(--scale-size-text-margin) );
+
+		/*** monospaced sm ***/
+		--device-tipography-monospaced-sm-font-size: 			calc( 16px  * var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-line-height: 			calc( 1.5  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
+		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
+
+
+	}/*end root*/
+}/*min-width: 1536px*/
+
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+/************************************************************************************************************************************************/
+
+
+

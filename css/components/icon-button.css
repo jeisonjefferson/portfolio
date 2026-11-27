@@ -1,0 +1,346 @@
+
+@layer components{
+	/* Estilo Base do Botão */
+	.component-icon-button {
+		display:			inline-flex;
+		align-items:		center;
+		justify-content:	center;
+		height: 			fit-content;
+		width: 				fit-content;
+
+		text-decoration: 	none;
+		line-height: 		1 ;
+		margin-bottom: 		0px !important;
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		padding:			var(--device-padding-squished-sm-top-bottom) var(--device-padding-squished-sm-left-right);
+		
+		/*border-radius:		var(--device-border-radius-md);*/ 
+
+		/* Cursos e bordas */
+		cursor:				pointer;
+		border-style:		solid;
+		border-width:		var(--device-border-size-sm);
+		border-color:		var(--theme-main-colors-actions-primary-default);
+		
+		background-color:	var(--theme-main-colors-actions-primary-default);
+		color:				var(--theme-main-colors-text-on-color);
+
+		gap: 0px;
+
+		transition:			all 0.5s ease-in-out;
+
+		overflow: 			hidden; /* Respeita o arredondamento da classe .rounded */
+
+		
+		
+	}
+
+	/*** estado inicial dos icones svgs ****/
+	.component-icon-button-svg-hover{
+		opacity: 			0;
+		position: 			absolute;
+		margin: 			auto;
+		transition:			all 0.5s ease-in-out;
+	}
+
+	
+
+
+	/********************** TAMANHOS DO BOTÃO ***********************************/
+
+	/********************** SMALL BUTTON ***********************************/
+	.component-icon-button-sm{
+		padding:		var(--device-padding-inset-micro);
+		min-width: 		calc( var(--device-spacing-4) + ( var(--device-padding-inset-micro)*2) );
+		min-height: 	calc( var(--device-spacing-4) + ( var(--device-padding-inset-micro)*2) );	 
+	}
+	
+	/*** estado inicial dos icones svgs ****/
+	.component-icon-button-sm svg{
+		max-width: 	var(--device-spacing-4);
+		max-height: var(--device-spacing-4);
+	}
+
+	/********************** FIM SMALL BUTTON ***********************************/
+
+
+	/********************** MEDIUM BUTTON ***********************************/
+	.component-icon-button-md{
+		padding:		var(--device-padding-inset-xs);
+		min-width: 		calc( var(--device-spacing-5) + ( var(--device-padding-inset-xs)*2) );
+		min-height: 	calc( var(--device-spacing-5) + ( var(--device-padding-inset-xs)*2) );
+	}
+	
+	/*** estado inicial dos icones svgs ****/
+	.component-icon-button-md svg{
+		max-width: 	var(--device-spacing-5);
+		max-height: var(--device-spacing-5);
+	}
+
+	/********************** FIM MEDIUM BUTTON ***********************************/
+
+	/********************** LARGE BUTTON ***********************************/
+
+	.component-icon-button-lg{
+		padding:		var(--device-padding-inset-sm);
+		min-width: 		calc( var(--device-spacing-6) + ( var(--device-padding-inset-sm)*2) );
+		min-height: 	calc( var(--device-spacing-6) + ( var(--device-padding-inset-sm)*2) );
+		
+	}
+
+	/*** estado inicial dos icones svgs ****/
+	.component-icon-button-lg svg{
+		max-width: 	var(--device-spacing-6);
+		max-height: var(--device-spacing-6);
+	}
+
+	/********************** FIM LARGE BUTTON ***********************************/
+
+	
+	/********************** X-LARGE BUTTON ***********************************/
+
+	.component-icon-button-xl{
+		padding:		var(--device-padding-inset-sm);
+		min-width: 		calc( var(--device-spacing-8) + ( var(--device-padding-inset-sm)*2) );
+		min-height: 	calc( var(--device-spacing-8) + ( var(--device-padding-inset-sm)*2) );
+		
+	}
+
+	/*** estado inicial dos icones svgs ****/
+	.component-icon-button-xl svg{
+		max-width: 	var(--device-spacing-8);
+		max-height: var(--device-spacing-8);
+	}
+
+	/********************** FIM X-LARGE BUTTON ***********************************/
+
+	/********************** 2X-LARGE BUTTON ***********************************/
+
+	.component-icon-button-2xl{
+		padding:		var(--device-padding-inset-sm);
+		min-width: 		calc( var(--device-spacing-15) + ( var(--device-padding-inset-sm)*2) );
+		min-height: 	calc( var(--device-spacing-15) + ( var(--device-padding-inset-sm)*2) );
+		
+	}
+
+	/*** estado inicial dos icones svgs ****/
+	.component-icon-button-2xl svg{
+		max-width: 	var(--device-spacing-13);
+		max-height: var(--device-spacing-13);
+	}
+
+	/********************** FIM 2X-LARGE BUTTON ***********************************/
+
+
+	/*********************************************************/ 
+	/******************* Primary button **********************/ 
+	/*********************************************************/
+
+	/********************** ESTADOS DO BOTÃO ***********************************/
+	/* Variante Primária (Usando tokens semânticos) */
+	.component-icon-button-primary {
+		background-color:	var(--theme-main-colors-actions-primary-default);
+		color:				var(--theme-main-colors-text-on-color);
+	}
+
+	.component-icon-button-primary svg {
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+		stroke: 		var(--theme-main-colors-icons-on-color);		/* Cor da borda/traço */
+		stroke-width: 	0px;											/* Espessura do traço */
+	}
+
+	/* Estado: Hover (Passagem do mouse) */
+	.component-icon-button-primary:hover {
+		background-color:	var(--theme-main-colors-actions-primary-hover);
+		/* Toque holográfico sutil de brilho no hover */
+		/*box-shadow: 0 6px 20px var(--colors-iridescent-lavender-800), 0 5px 12px var(--colors-iridescent-lavender-500);*/
+	}
+
+	.component-icon-button-primary .component-icon-button-svg-hover path{
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+	}
+
+	.component-icon-button-primary:hover .component-icon-button-svg-hover,
+	.component-icon-button-primary:active .component-icon-button-svg-hover,
+	.component-icon-button-primary:focus-visible .component-icon-button-svg-hover{
+		opacity: 		1;
+	}
+
+	/* Estado: Active (Pressionado) */
+	.component-icon-button-primary:active {
+		background-color:	var(--theme-main-colors-actions-primary-active);
+		/*box-shadow: 0 2px 6px rgba(91, 59, 255, 0.2);*/
+	}
+
+	/* Estado: Focus (Acessibilidade via Teclado / Focus Ring) */
+	.component-icon-button-primary:focus-visible {
+		background-color:	var(--theme-main-colors-actions-primary-focus);
+		box-shadow: 		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring);
+		outline: 			none;
+	}
+
+	/* Estado: Disabled (Desativado) */
+	.component-icon-button-primary:disabled, 
+	.component-icon-button-primary-disabled, 
+	.component-icon-button-primary-disabled:hover,
+	.component-icon-button-primary-disabled:active,
+	.component-icon-button-primary-disabled:focus-visible,
+	.component-icon-button-primary-disabled svg,
+	.component-icon-button-primary-disabled:hover svg,
+	.component-icon-button-primary-disabled:active svg{
+		
+		background-color: 		var(--theme-main-colors-actions-primary-disable);
+		border-color:			var(--theme-main-colors-actions-primary-disable);
+		color: 					var(--theme-main-colors-text-emphasis-disable);
+		fill: 					var(--theme-main-colors-text-emphasis-disable);		/* Cor de preenchimento interno */
+		
+		cursor: 				not-allowed;
+		box-shadow: 			none;
+		transform: 				none;
+		outline: 				none;
+	}
+
+	
+	/******************* FIM Primary button **********************/
+
+
+	
+	/*********************************************************/ 
+	/******************* Ghost button ************************/ 
+	/*********************************************************/
+
+	
+	
+	/********************** ESTADOS DO BOTÃO ***********************************/
+	/* Variante Primária (Usando tokens semânticos) */
+	.component-icon-button-ghost {
+
+		position: relative;
+		display: inline-flex; /* Necessário para tags <a> aceitarem dimensões e alinharem o SVG */
+		align-items: center;
+		
+		background-color: 	color-mix(in srgb, var(--theme-main-colors-actions-ghost-default) var(--alpha-per-cent-008), transparent);
+		color:				var(--theme-main-colors-text-primary);
+
+
+		border-color:		var(--theme-main-colors-border-default);
+
+		overflow: 			hidden; /* Respeita o arredondamento da classe .rounded */
+		z-index: 			1;
+
+		transition: 		all 0.3s ease-in-out, color 0.3s ease-in-out;
+
+	}
+
+	/* Faz o ícone SVG acompanhar a cor do texto automaticamente */
+	.component-icon-button-ghost svg path {
+		fill: var(--theme-main-colors-icons-secondary);/*var(--theme-main-colors-text-primary); /* Cor de preenchimento interno */
+		transition: fill 0.3s ease-in-out;
+	}
+
+	.component-icon-button-ghost:hover svg path,
+	.component-icon-button-ghost:focus-visible svg path {
+		fill: var(--theme-main-colors-icons-on-color); /* Cor de preenchimento interno */
+		transition: fill 0.3s ease-in-out;
+	}
+
+	/* Camada de preenchimento lateral */
+	.component-icon-button-ghost::before {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: 0; /** comente essa linha para que a barra seja preenchida apartir do meio**/
+		width: 0%;
+		height: 100%;
+		background-color: var(--theme-main-colors-actions-ghost-hover); /* Cor do preenchimento no hover */
+		transition: width 0.4s ease-in-out, background-color 0.3s ease-in-out;
+		
+		z-index: -1;
+	}
+
+	/* Camada de preenchimento lateral  no estado hover*/
+	.component-icon-button-ghost:hover::before,
+	.component-icon-button-ghost:focus-visible::before{	
+		width: 100%;
+	}
+
+	/* Estado: Hover (Passagem do mouse) */
+	.component-icon-button-ghost:hover {
+		background-color: 	var(--theme-main-colors-actions-ghost-disable); /* Cor do preenchimento no hover */
+		color:				var(--theme-main-colors-text-on-color);
+		/*border-color:		var(--theme-main-colors-actions-ghost-hover);*/
+	}
+
+	.component-icon-button-ghost:hover svg {
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+		stroke: 		var(--theme-main-colors-icons-on-color);		/* Cor da borda/traço */
+		stroke-width: 	0px;											/* Espessura do traço */
+	}
+
+	.component-icon-button-ghost .component-icon-button-svg-hover path{
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+	}
+
+	.component-icon-button-ghost:hover .component-icon-button-svg-hover,
+	.component-icon-button-ghost:active .component-icon-button-svg-hover,
+	.component-icon-button-ghost:focus-visible .component-icon-button-svg-hover{
+		opacity: 		1;
+	}
+
+	/* Estado: Active (Pressionado) */
+	.component-icon-button-ghost:active::before {
+		background-color:	var(--theme-main-colors-actions-ghost-active);
+	}
+
+
+
+	/*Clase para ativar o botão na página ativa*/
+	.component-icon-button-ghost-active-page{
+		background-color:	var(--theme-main-colors-actions-ghost-hover);
+	}
+	.component-icon-button-ghost-active-page .component-icon-button-svg-hover{
+		opacity: 		1;
+	}
+
+
+
+	/* Estado: Focus (Acessibilidade via Teclado / Focus Ring) */
+	.component-icon-button-ghost:focus-visible {
+		background-color: 	var(--theme-main-colors-actions-ghost-disable); /* Cor do preenchimento no hover */
+		color:				var(--theme-main-colors-text-on-color);
+		box-shadow: 		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring);
+		outline: 			none;
+	}
+	.component-icon-button-ghost:focus-visible::before {
+		background-color:	var(--theme-main-colors-actions-ghost-focus);
+	}
+
+	/* Estado: Disabled (Desativado) */
+	.component-icon-button-ghost:disabled,
+	.component-icon-button-ghost-disabled,
+	.component-icon-button-ghost-disabled:hover,
+	.component-icon-button-ghost-disabled:active,
+	.component-icon-button-ghost-disabled:focus-visible,
+	.component-icon-button-ghost-disabled svg,
+	.component-icon-button-ghost-disabled:hover svg,
+	.component-icon-button-ghost-disabled:active svg{
+		background-color: 	var(--theme-main-colors-actions-ghost-disable);
+		border-color:		var(--theme-main-colors-actions-ghost-disable);
+		color: 				var(--theme-main-colors-text-emphasis-disable);
+		cursor: 			not-allowed;
+		box-shadow: 		none;
+		transform: 			none;
+		fill: 				var(--theme-main-colors-text-emphasis-disable);		/* Cor de preenchimento interno */
+		outline: 			none;
+		
+	}
+
+	
+	
+	/******************* FIM Primary button **********************/ 
+
+
+
+}
+

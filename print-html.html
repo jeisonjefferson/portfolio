@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <div id="print">
+      <ul>teste</ul>
+    </div>
+
+  </body>
+
+  <script>
+    var i = 0;
+    var total = 0;
+
+    const bloco = document.getElementById("print");
+
+    /*
+    for(i=0;i<101;i +=5 ){
+      total += '<li>--alpha-0'+(i+5)+' : 0'+i+'; </li>';
+    }
+  */
+    for(i=0;i<25;i ++ ){
+      total += '<li>--spacing-'+(i)+' : var(--'+(i*2)+'); </li>';
+    }
+    
+
+     bloco.innerHTML = total+``;
+    // Código JavaScript aqui
+    //document.getElementById("print").innerText = total;
+  </script>
+</html>

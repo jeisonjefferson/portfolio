@@ -1,0 +1,729 @@
+/* themes/_light.css */
+:root, [data-theme="default-light"] {
+
+	/****************************************************************************************************/
+	/** typography **/
+	/****************************************************************************************************/
+
+	/** typography display **/
+	--theme-typography-display-font-family: 	var(--font-family-poppins);
+	--theme-typography-display-font-weight: 	400;
+
+	
+	/** typography headline **/
+	--theme-typography-headline-font-family: 	var(--font-family-poppins);
+	--theme-typography-headline-font-weight: 	400;
+
+	
+	/** typography title **/
+	--theme-typography-title-font-family: 		var(--font-family-poppins);
+	--theme-typography-title-font-weight: 		400;
+
+	
+	/** typography body **/
+	--theme-typography-body-font-family: 		var(--font-family-open-sans);
+	--theme-typography-body-font-weight: 		300;
+
+	
+	/** typography caption **/
+	--theme-typography-caption-font-family: 	var(--font-family-lilex);
+	--theme-typography-caption-font-weight: 	400;
+
+	
+	/** typography monospaced **/
+	--theme-typography-monospaced-font-family: 	var(--font-family-lilex);
+	--theme-typography-monospaced-font-weight: 	400;
+
+	
+
+	/****************************************************************************************************/
+	/******************************************** main colors *******************************************/
+	/****************************************************************************************************/
+
+	
+	/************************************** main colors backgrounds *************************************/
+	--theme-main-colors-background-canvas: 		var(--colors-white);
+	--theme-main-colors-background-surface: 	var(--colors-neutral-050);
+	--theme-main-colors-background-subtle: 		var(--colors-neutral-100);
+
+	
+	
+	/************************************** main colors text ********************************************/
+	
+	--theme-main-colors-text-primary: 			var(--colors-neutral-900);
+	--theme-main-colors-text-secondary: 		var(--colors-neutral-500);
+	--theme-main-colors-text-disabled: 			var(--colors-neutral-300);
+
+	--theme-main-colors-text-on-color: 			var(--colors-white);
+	--theme-main-colors-text-emphasis: 			var(--colors-indigo-500);
+	--theme-main-colors-text-emphasis-disable: 	var(--colors-indigo-300);
+
+	
+	/************************************** main colors icons ********************************************/
+	--theme-main-colors-icons-primary: 			    var(--colors-neutral-900);
+	--theme-main-colors-icons-secondary: 		    var(--colors-neutral-500);
+	--theme-main-colors-icons-disabled: 			var(--colors-neutral-300);
+
+	--theme-main-colors-icons-on-color: 			var(--colors-white);
+	--theme-main-colors-icons-emphasis: 			var(--colors-indigo-500);
+	--theme-main-colors-icons-emphasis-disable: 	var(--colors-indigo-300);
+	
+	
+	/************************************** main colors border ******************************************/
+	--theme-main-colors-border-default: 	var(--colors-neutral-300);
+	--theme-main-colors-border-subtle: 		var(--colors-neutral-200);
+	--theme-main-colors-border-focus: 		var(--colors-indigo-500);
+
+	
+	
+	/************************************* main colors actions primary *************************************/
+
+	--theme-main-colors-actions-primary-default: 		var(--colors-indigo-500);
+	--theme-main-colors-actions-primary-hover: 			var(--colors-indigo-800);
+	--theme-main-colors-actions-primary-active: 		var(--colors-indigo-950);
+
+	--theme-main-colors-actions-primary-focus: 			var(--colors-indigo-800);
+	--theme-main-colors-actions-primary-focus-ring: 	var(--colors-indigo-200);
+
+	--theme-main-colors-actions-primary-loading: 		var(--colors-indigo-700);
+	--theme-main-colors-actions-primary-disable: 		var(--colors-indigo-100);
+
+
+	/************************************* main colors actions ghost *************************************/
+
+	--theme-main-colors-actions-ghost-default: 		var(--colors-white);
+	--theme-main-colors-actions-ghost-hover: 		var(--colors-indigo-500);
+	--theme-main-colors-actions-ghost-active: 		var(--colors-indigo-950);
+
+	--theme-main-colors-actions-ghost-focus: 		var(--colors-indigo-800);
+	--theme-main-colors-actions-ghost-focus-ring: 	var(--colors-indigo-200);
+
+	--theme-main-colors-actions-ghost-loading: 		var(--colors-indigo-700);
+	--theme-main-colors-actions-ghost-disable: 		var(--colors-indigo-100);
+
+	
+	
+	
+	/*********************************** main colors feedback background **********************************/
+
+	--theme-main-colors-feedback-background-error: 		var(--colors-red-200);
+	--theme-main-colors-feedback-background-success: 	var(--colors-green-200);
+	--theme-main-colors-feedback-background-warning: 	var(--colors-green-200);
+
+	
+	
+	/************************************** main colors feedback text ************************************/
+
+	--theme-main-colors-feedback-text-error: 	var(--colors-red-500);
+	--theme-main-colors-feedback-text-success: 	var(--colors-green-500);
+	--theme-main-colors-feedback-text-warning: 	var(--colors-yellow-500);
+
+
+	
+	/************************************** main colors feedback border **********************************/
+
+	--theme-main-colors-feedback-border-error: 		var(--colors-red-500);
+	--theme-main-colors-feedback-border-success: 	var(--colors-green-500);
+	--theme-main-colors-feedback-border-warning: 	var(--colors-yellow-500);
+
+	
+
+	/**************************************** main colors shadows ***************************************/
+
+	--theme-main-colors-shadows-inner-color: 			var(--colors-indigo-950);
+	--theme-main-colors-shadows-inner-color-alpha: 		var(--alpha-030);
+
+	--theme-main-colors-shadows-inner-shadow: 			var(--colors-black);
+	--theme-main-colors-shadows-inner-shadow-alpha: 	var(--alpha-075);
+
+	--theme-main-colors-shadows-shadow: 				var(--colors-black);
+	--theme-main-colors-shadows-shadow-alpha: 			var(--alpha-008);
+
+	/****************************************************************************************************/
+	/******************************************** gradient colors ***************************************/
+	/****************************************************************************************************/
+	
+	/* Base levemente lavanda + camadas holográficas com destaque em roxo */
+	--theme-gradient-colors-1: 
+		radial-gradient(circle at 30% 40%, rgba(196, 155, 255, 0.72), transparent 55%), /* Roxo lavanda principal */
+		radial-gradient(circle at 75% 65%, rgba(236, 184, 255, 0.70), transparent 55%), /* Lilás rosado */
+		radial-gradient(circle at 20% 25%, rgba(186, 235, 255, 0.55), transparent 50%), /* Azul holográfico */
+		radial-gradient(circle at 55% 85%, rgba(255, 224, 194, 0.50), transparent 48%), /* Toque quente sutil */
+		radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 0.45), transparent 50%), /* Violeta suave */
+			linear-gradient(
+			125deg,
+			rgba(233, 213, 255, 0.75) 0%,
+			rgba(224, 242, 254, 0.55) 35%,
+			rgba(243, 232, 255, 0.80) 70%,
+			rgba(216, 180, 254, 0.65) 100%
+	);
+
+
+	/****************************************************************************************************/
+	/**** effects styles ****/
+	/****************************************************************************************************/
+
+	/** effects styles elevation none **/
+	--theme-effects-styles-elevation-none-x: 		var(--effects-styles-elevation-0-offset-x);
+	--theme-effects-styles-elevation-none-y: 		var(--effects-styles-elevation-0-offset-y);
+	--theme-effects-styles-elevation-none-blur: 	var(--effects-styles-elevation-0-blur);
+	--theme-effects-styles-elevation-none-spread: 	var(--effects-styles-elevation-0-spread);
+	--theme-effects-styles-elevation-none-color: 	var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation xs **/
+	--theme-effects-styles-elevation-xs-x: 			var(--effects-styles-elevation-1-offset-x);
+	--theme-effects-styles-elevation-xs-y: 			var(--effects-styles-elevation-1-offset-y);
+	--theme-effects-styles-elevation-xs-blur: 		var(--effects-styles-elevation-1-blur);
+	--theme-effects-styles-elevation-xs-spread: 	var(--effects-styles-elevation-1-spread);
+	--theme-effects-styles-elevation-xs-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation sm **/
+	--theme-effects-styles-elevation-sm-x: 			var(--effects-styles-elevation-2-offset-x);
+	--theme-effects-styles-elevation-sm-y: 			var(--effects-styles-elevation-2-offset-y);
+	--theme-effects-styles-elevation-sm-blur: 		var(--effects-styles-elevation-2-blur);
+	--theme-effects-styles-elevation-sm-spread: 	var(--effects-styles-elevation-2-spread);
+	--theme-effects-styles-elevation-sm-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation md **/
+	--theme-effects-styles-elevation-md-x: 			var(--effects-styles-elevation-3-offset-x);
+	--theme-effects-styles-elevation-md-y: 			var(--effects-styles-elevation-3-offset-y);
+	--theme-effects-styles-elevation-md-blur: 		var(--effects-styles-elevation-3-blur);
+	--theme-effects-styles-elevation-md-spread: 	var(--effects-styles-elevation-3-spread);
+	--theme-effects-styles-elevation-md-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation lg **/
+	--theme-effects-styles-elevation-lg-x: 			var(--effects-styles-elevation-4-offset-x);
+	--theme-effects-styles-elevation-lg-y: 			var(--effects-styles-elevation-4-offset-y);
+	--theme-effects-styles-elevation-lg-blur: 		var(--effects-styles-elevation-4-blur);
+	--theme-effects-styles-elevation-lg-spread: 	var(--effects-styles-elevation-4-spread);
+	--theme-effects-styles-elevation-lg-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation xl **/
+	--theme-effects-styles-elevation-xl-x: 			var(--effects-styles-elevation-5-offset-x);
+	--theme-effects-styles-elevation-xl-y: 			var(--effects-styles-elevation-5-offset-y);
+	--theme-effects-styles-elevation-xl-blur: 		var(--effects-styles-elevation-5-blur);
+	--theme-effects-styles-elevation-xl-spread: 	var(--effects-styles-elevation-5-spread);
+	--theme-effects-styles-elevation-xl-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation 2xl **/
+	--theme-effects-styles-elevation-2xl-x: 		var(--effects-styles-elevation-6-offset-x);
+	--theme-effects-styles-elevation-2xl-y: 		var(--effects-styles-elevation-6-offset-y);
+	--theme-effects-styles-elevation-2xl-blur: 		var(--effects-styles-elevation-6-blur);
+	--theme-effects-styles-elevation-2xl-spread: 	var(--effects-styles-elevation-6-spread);
+	--theme-effects-styles-elevation-2xl-color: 	var(--theme-main-colors-shadows-shadow);
+
+
+	/**** effects styles focus inner color ****/
+	--theme-effects-styles-focus-inner-colors-x:		var(--effects-styles-focus-inner-color-offset-x);
+	--theme-effects-styles-focus-inner-colors-y:		var(--effects-styles-focus-inner-color-offset-y);
+	--theme-effects-styles-focus-inner-colors-blur:		var(--effects-styles-focus-inner-color-blur);
+	--theme-effects-styles-focus-inner-colors-spread:	var(--effects-styles-focus-inner-color-spread);
+	--theme-effects-styles-focus-inner-colors-color:	var(--theme-main-colors-shadows-inner-color);
+
+	/**** effects styles focus inner shadow ****/
+	--theme-effects-styles-focus-inner-shadow-x:		var(--effects-styles-focus-inner-shadow-offset-x);
+	--theme-effects-styles-focus-inner-shadow-y:		var(--effects-styles-focus-inner-shadow-offset-y);
+	--theme-effects-styles-focus-inner-shadow-blur:		var(--effects-styles-focus-inner-shadow-blur);
+	--theme-effects-styles-focus-inner-shadow-spread:	var(--effects-styles-focus-inner-shadow-spread);
+	--theme-effects-styles-focus-inner-shadow-color:	var(--theme-main-colors-shadows-inner-shadow);
+
+	/**** effects styles focus focus ring ****/
+	--theme-effects-styles-focus-focus-ring-x:				var(--effects-styles-focus-focus-ring-offset-x);
+	--theme-effects-styles-focus-focus-ring-y:				var(--effects-styles-focus-focus-ring-offset-y);
+	--theme-effects-styles-focus-focus-ring-blur:			var(--effects-styles-focus-focus-ring-blur);
+	--theme-effects-styles-focus-focus-ring-spread:			var(--effects-styles-focus-focus-ring-spread);
+	--theme-effects-styles-focus-focus-ring-spread-line:	var(--effects-styles-focus-focus-ring-spread-line);
+	--theme-effects-styles-focus-focus-ring-color:			var(--theme-main-colors-actions-primary-focus-ring);
+	
+}
+
+
+/****************************************************************************************************/
+/********************************* Sobrescrita para o Dark Mode *************************************/
+/****************************************************************************************************/
+[data-theme="dark"] {
+  
+	/****************************************************************************************************/
+	/******************************************** main colors *******************************************/
+	/****************************************************************************************************/
+
+	
+	/************************************** main colors backgrounds *************************************/
+	--theme-main-colors-background-canvas: 		var(--colors-neutral-950);
+	--theme-main-colors-background-surface: 	var(--colors-neutral-900);
+	--theme-main-colors-background-subtle: 		var(--colors-neutral-800);
+
+	
+	
+	/************************************** main colors text ********************************************/
+	
+	
+	/************************************** main colors text ********************************************/
+	
+	
+
+
+	--theme-main-colors-text-primary: 			var(--colors-neutral-050);
+	--theme-main-colors-text-secondary: 		var(--colors-neutral-400);
+	--theme-main-colors-text-disabled: 			var(--colors-neutral-600);
+
+	--theme-main-colors-text-on-color: 			var(--colors-white);
+	--theme-main-colors-text-emphasis: 			var(--colors-mint-200);
+	--theme-main-colors-text-emphasis-disable: 	var(--colors-mint-100);
+
+	
+	/************************************** main colors icons ********************************************/
+	--theme-main-colors-icons-primary: 			    var(--colors-neutral-050);
+	--theme-main-colors-icons-secondary: 		    var(--colors-neutral-400);
+	--theme-main-colors-icons-disabled: 			var(--colors-neutral-600);
+
+	--theme-main-colors-icons-on-color: 			var(--colors-white);
+	--theme-main-colors-icons-emphasis: 			var(--colors-indigo-500);
+	--theme-main-colors-icons-emphasis-disable: 	var(--colors-indigo-300);
+	
+	
+	/************************************** main colors border ******************************************/
+	--theme-main-colors-border-default: 	var(--colors-neutral-700);
+	--theme-main-colors-border-subtle: 		var(--colors-neutral-800);
+	--theme-main-colors-border-focus: 		var(--colors-indigo-500);
+
+	
+	
+	/************************************* main colors actions primary *************************************/
+
+	--theme-main-colors-actions-primary-default: 		var(--colors-indigo-500);
+	--theme-main-colors-actions-primary-hover: 			var(--colors-indigo-400);
+	--theme-main-colors-actions-primary-active: 		var(--colors-indigo-300);
+
+	--theme-main-colors-actions-primary-focus: 			var(--colors-indigo-300);
+	--theme-main-colors-actions-primary-focus-ring: 	var(--colors-indigo-100);
+
+	--theme-main-colors-actions-primary-loading: 		var(--colors-indigo-300);
+	--theme-main-colors-actions-primary-disable: 		var(--colors-indigo-100);
+
+
+	/************************************* main colors actions ghost *************************************/
+
+	--theme-main-colors-actions-ghost-default: 		var(--colors-white);
+	--theme-main-colors-actions-ghost-hover: 		var(--colors-indigo-500);
+	--theme-main-colors-actions-ghost-active: 		var(--colors-indigo-800);
+
+	--theme-main-colors-actions-ghost-focus: 		var(--colors-indigo-800);
+	--theme-main-colors-actions-ghost-focus-ring: 	var(--colors-indigo-100);
+
+	--theme-main-colors-actions-ghost-loading: 		var(--colors-indigo-800);
+	--theme-main-colors-actions-ghost-disable: 		var(--colors-indigo-100);
+
+	
+	
+	
+	/*********************************** main colors feedback background **********************************/
+
+	--theme-main-colors-feedback-background-error: 		var(--colors-red-200);
+	--theme-main-colors-feedback-background-success: 	var(--colors-green-200);
+	--theme-main-colors-feedback-background-warning: 	var(--colors-green-200);
+
+	
+	
+	/************************************** main colors feedback text ************************************/
+
+	--theme-main-colors-feedback-text-error: 	var(--colors-red-500);
+	--theme-main-colors-feedback-text-success: 	var(--colors-green-500);
+	--theme-main-colors-feedback-text-warning: 	var(--colors-yellow-500);
+
+
+	
+	/************************************** main colors feedback border **********************************/
+
+	--theme-main-colors-feedback-border-error: 		var(--colors-red-500);
+	--theme-main-colors-feedback-border-success: 	var(--colors-green-500);
+	--theme-main-colors-feedback-border-warning: 	var(--colors-yellow-500);
+
+	
+
+	/**************************************** main colors shadows ***************************************/
+
+	--theme-main-colors-shadows-inner-color: 			var(--colors-indigo-950);
+	--theme-main-colors-shadows-inner-color-alpha: 		var(--alpha-030);
+
+	--theme-main-colors-shadows-inner-shadow: 			var(--colors-black);
+	--theme-main-colors-shadows-inner-shadow-alpha: 	var(--alpha-075);
+
+	--theme-main-colors-shadows-shadow: 				var(--colors-black);
+	--theme-main-colors-shadows-shadow-alpha: 			var(--alpha-008);
+
+	/****************************************************************************************************/
+	/******************************************** gradient colors ***************************************/
+	/****************************************************************************************************/
+	
+	/* Base levemente lavanda + camadas holográficas com destaque em roxo */
+	--theme-gradient-colors-1: 
+		radial-gradient(circle at 30% 40%, rgba(109, 31, 219, 1), transparent 70%), /* Roxo lavanda principal */
+		radial-gradient(circle at 75% 65%, rgba(236, 184, 255, 1), transparent 100%), /* Lilás rosado */
+		radial-gradient(circle at 20% 25%, rgba(186, 235, 255, 1), transparent 100%), /* Azul holográfico */
+		radial-gradient(circle at 55% 85%, rgba(255, 224, 194, 1), transparent 100%), /* Toque quente sutil */
+		radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 1), transparent 100%), /* Violeta suave */
+			linear-gradient(
+			125deg,
+			rgba(233, 213, 255, 1) 0%,
+			rgba(224, 242, 254, 1) 35%,
+			rgba(243, 232, 255, 1) 70%,
+			rgba(216, 180, 254, 1) 100%
+	);
+
+	/****************************************************************************************************/
+	/**** effects styles ****/
+	/****************************************************************************************************/
+
+	/** effects styles elevation none **/
+	--theme-effects-styles-elevation-none-color: 	var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation xs **/
+	--theme-effects-styles-elevation-xs-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation sm **/
+	--theme-effects-styles-elevation-sm-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation md **/
+	--theme-effects-styles-elevation-md-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation lg **/
+	--theme-effects-styles-elevation-lg-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation xl **/
+	--theme-effects-styles-elevation-xl-color: 		var(--theme-main-colors-shadows-shadow);
+
+	/** effects styles elevation 2xl **/
+	--theme-effects-styles-elevation-2xl-color: 	var(--theme-main-colors-shadows-shadow);
+
+
+	/**** effects styles focus inner color ****/
+	--theme-effects-styles-focus-inner-colors-color:	var(--theme-main-colors-shadows-inner-color);
+
+	/**** effects styles focus inner shadow ****/
+	--theme-effects-styles-focus-inner-shadow-color:	var(--theme-main-colors-shadows-inner-shadow);
+
+	/**** effects styles focus focus ring ****/
+	--theme-effects-styles-focus-focus-ring-color:			var(--theme-main-colors-actions-primary-focus-ring);
+
+	/*****************************************************************************/
+	.layout-component-top-bar img{
+		filter: brightness(0) invert(1);
+	}
+
+
+
+}/*fim*/
+/****************************************************************************************************/
+/***************************** FIM Sobrescrita para o Dark Mode *************************************/
+/****************************************************************************************************/
+	
+	
+@layer theme{
+
+
+	::selection {
+  		background-color: 		var(--theme-main-colors-actions-primary-default); /* Cor de fundo da seleção */
+  		color: 					var(--theme-main-colors-text-on-color);            /* Cor do texto selecionado */
+	}
+
+	/*********************** typography ********************************/
+	.display-lg{
+		font-family:    var(--theme-typography-display-font-family);
+		font-weight:    var(--theme-typography-display-font-weight);
+		font-size: 		var(--device-tipography-display-lg-font-size);
+
+		line-height: 	var(--device-tipography-display-lg-line-height);
+		letter-spacing: var(--device-tipography-display-lg-letter-spacing);
+		margin-bottom: 	var(--device-tipography-display-lg-paragraph-spacing);
+		
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.display-md{
+		font-family:    var(--theme-typography-display-font-family);
+		font-weight:    var(--theme-typography-display-font-weight);
+		font-size: 		var(--device-tipography-display-md-font-size);
+
+		line-height: 	var(--device-tipography-display-md-line-height);
+		letter-spacing: var(--device-tipography-display-md-letter-spacing);
+		margin-bottom: 	var(--device-tipography-display-md-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.headline-lg{
+		font-family: var(--theme-typography-headline-font-family);
+		font-weight: var(--theme-typography-headline-font-weight);
+		font-size: 		var(--device-tipography-headline-lg-font-size);
+
+		line-height: 	var(--device-tipography-headline-lg-line-height);
+		letter-spacing: var(--device-tipography-headline-lg-letter-spacing);
+		margin-bottom: 	var(--device-tipography-headline-lg-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.headline-md{
+		font-family: var(--theme-typography-headline-font-family);
+		font-weight: var(--theme-typography-headline-font-weight);
+		font-size: 		var(--device-tipography-headline-md-font-size);
+
+		line-height: 	var(--device-tipography-headline-md-line-height);
+		letter-spacing: var(--device-tipography-headline-md-letter-spacing);
+		margin-bottom: 	var(--device-tipography-headline-md-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+
+	.title-lg{
+		font-family: var(--theme-typography-title-font-family);
+		font-weight: var(--theme-typography-title-font-weight);
+		font-size: 		var(--device-tipography-title-lg-font-size);
+
+		line-height: 	var(--device-tipography-title-lg-line-height);
+		letter-spacing: var(--device-tipography-title-lg-letter-spacing);
+		margin-bottom: 	var(--device-tipography-title-lg-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.title-md{
+		font-family: var(--theme-typography-title-font-family);
+		font-weight: var(--theme-typography-title-font-weight);
+		font-size: 		var(--device-tipography-title-md-font-size);
+
+		line-height: 	var(--device-tipography-title-md-line-height);
+		letter-spacing: var(--device-tipography-title-md-letter-spacing);
+		margin-bottom: 	var(--device-tipography-title-md-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.body-lg{
+		font-family: var(--theme-typography-body-font-family);
+		font-weight: var(--theme-typography-body-font-weight);
+		font-size: 		var(--device-tipography-body-lg-font-size);
+
+		line-height: 	var(--device-tipography-body-lg-line-height);
+		letter-spacing: var(--device-tipography-body-lg-letter-spacing);
+		margin-bottom: 	var(--device-tipography-body-lg-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.body-md{
+		font-family: var(--theme-typography-body-font-family);
+		font-weight: var(--theme-typography-body-font-weight);
+		font-size: 		var(--device-tipography-body-md-font-size);
+
+		line-height: 	var(--device-tipography-body-md-line-height);
+		letter-spacing: var(--device-tipography-body-md-letter-spacing);
+		margin-bottom: 	var(--device-tipography-body-md-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.body-sm{
+		font-family:    var(--theme-typography-body-font-family);
+		font-weight:    var(--theme-typography-body-font-weight);
+		font-size: 		var(--device-tipography-body-sm-font-size);
+
+		line-height: 	var(--device-tipography-body-sm-line-height);
+		letter-spacing: var(--device-tipography-body-sm-letter-spacing);
+		margin-bottom: 	var(--device-tipography-body-sm-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.caption-md{
+		font-family:    var(--theme-typography-caption-font-family);
+		font-weight:    var(--theme-typography-caption-font-weight);
+		font-size: 		var(--device-tipography-caption-md-font-size);
+
+		line-height: 	var(--device-tipography-caption-md-line-height);
+		letter-spacing: var(--device-tipography-caption-md-letter-spacing);
+		margin-bottom: 	var(--device-tipography-caption-md-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-secondary);
+	}
+
+	.caption-sm{
+		font-family:    var(--theme-typography-caption-font-family);
+		font-weight:    var(--theme-typography-caption-font-weight);
+		font-size: 		var(--device-tipography-caption-sm-font-size);
+
+		line-height: 	var(--device-tipography-caption-sm-line-height);
+		letter-spacing: var(--device-tipography-caption-sm-letter-spacing);
+		margin-bottom: 	var(--device-tipography-caption-sm-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-secondary);
+	}
+
+	.monospaced-lg{
+		font-family:    var(--theme-typography-monospaced-font-family);
+		font-weight:    var(--theme-typography-monospaced-font-weight);
+		font-size: 		var(--device-tipography-monospaced-lg-font-size);
+
+		line-height: 	var(--device-tipography-monospaced-lg-line-height);
+		letter-spacing: var(--device-tipography-monospaced-lg-letter-spacing);
+		margin-bottom: 	var(--device-tipography-monospaced-lg-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.monospaced-md{
+		font-family:    var(--theme-typography-monospaced-font-family);
+		font-weight:    var(--theme-typography-monospaced-font-weight);
+		font-size: 		var(--device-tipography-monospaced-md-font-size);
+
+		line-height: 	var(--device-tipography-monospaced-md-line-height);
+		letter-spacing: var(--device-tipography-monospaced-md-letter-spacing);
+		margin-bottom: 	var(--device-tipography-monospaced-md-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+	.monospaced-sm{
+		font-family:    var(--theme-typography-monospaced-font-family);
+		font-weight:    var(--theme-typography-monospaced-font-weight);
+		font-size: 		var(--device-tipography-monospaced-sm-font-size);
+
+		line-height: 	var(--device-tipography-monospaced-sm-line-height);
+		letter-spacing: var(--device-tipography-monospaced-sm-letter-spacing);
+		margin-bottom: 	var(--device-tipography-monospaced-sm-paragraph-spacing);
+
+		color: 			var(--theme-main-colors-text-primary);
+	}
+
+
+	/************** pill format**************/
+
+	.display-pill,
+	.headline-pill,
+	.title-pill,
+	.body-pill,
+	.caption-pill, 
+	.monospaced-pill{
+		border-radius: 	var(--device-border-radius-full);
+		border-color:	var(--theme-main-colors-border-default);
+		border-style: 	solid;
+		border-width: 	var(--device-border-size-sm);
+
+		background-color: 			color-mix(in srgb, var(--theme-main-colors-background-canvas) var(--alpha-per-cent-070), transparent);
+		backdrop-filter: 			blur(10px);
+
+		-webkit-backdrop-filter: 	blur(10px);
+	}
+
+	.display-pill-holographic,
+	.headline-pill-holographic,
+	.title-pill-holographic,
+	.body-pill-holographic,
+	.caption-pill-holographic,
+	.monospaced-pill-holographic{
+		border-radius: 		var(--device-border-radius-full);
+		border-color:		transparent;
+		border-style: 		none;
+		border-width: 		0px;
+		background-image: 	url(../../assets/images/background-holographic-1.png);
+		background-repeat: 	no-repeat;
+		background-size: 	cover;
+
+		color: 				var(--colors-neutral-950);
+	}
+
+	.display-pill, 		.display-pill-holographic		{ padding: var(--device-padding-squished-lg-top-bottom) var(--device-padding-squished-lg-left-right); }
+	.headline-pill, 	.headline-pill-holographic		{ padding: var(--device-padding-squished-md-top-bottom) var(--device-padding-squished-md-left-right); }
+	.title-pill, 		.title-pill-holographic			{ padding: var(--device-padding-squished-md-top-bottom) var(--device-padding-squished-md-left-right); }
+	.body-pill, 		.body-pill-holographic			{ padding: var(--device-padding-squished-md-top-bottom) var(--device-padding-squished-md-left-right); }
+	.caption-pill, 		.caption-pill-holographic		{ padding: var(--device-padding-squished-sm-top-bottom) var(--device-padding-squished-sm-left-right); }
+	.monospaced-pill, 	.monospaced-pill-holographic	{ padding: var(--device-padding-squished-md-top-bottom) var(--device-padding-squished-md-left-right); }
+
+	.animation-background-holografico-1 h1,
+	.animation-background-holografico-1 h2,
+	.animation-background-holografico-1 h3,
+	.animation-background-holografico-1 h4,
+	.animation-background-holografico-1 h5,
+	.animation-background-holografico-1 h6,
+	.animation-background-holografico-1 p{
+		color: 				var(--colors-neutral-950);
+	}
+
+
+	/*********************** fim typography ********************************/
+
+
+
+}/*fim theme*/
+
+
+
+	/********************************************************************************************/
+	/*********************************** CONFIGURAÇÕES GERAIS ***********************************/
+	/********************************************************************************************/
+
+
+	
+
+	/******************** Alinhamento de texto ********************/
+
+	.text-align-left	        { text-align: left; }
+	.text-align-center	        { text-align: center; }
+	.text-align-right	        { text-align: right; }
+
+	
+	/********** Scretch / auto fill component / preenchimento com largura 100% *****************/
+	.stretch{
+		width: -webkit-fill-available; /* Safari e WebKit antigos */
+  		width: -moz-available;         /* Firefox antigo */
+  		width: stretch;                /* Padrão moderno */
+	}
+
+	/******************** bordas arrendondadas ********************/
+	.rounded-none   { border-radius: var(--device-border-radius-none); }
+	.rounded-sm     { border-radius: var(--device-border-radius-sm); }
+	.rounded-md     { border-radius: var(--device-border-radius-md); }
+	.rounded-lg     { border-radius: var(--device-border-radius-lg); }
+	.rounded-xl     { border-radius: var(--device-border-radius-xl); }
+	.rounded-2xl    { border-radius: var(--device-border-radius-2xl); }
+	.rounded-full   { border-radius: var(--device-border-radius-full); }
+
+	
+
+	.align-items-baseline		{ align-items: baseline; }
+	.align-items-center			{ align-items: center; }
+	.align-items-end			{ align-items: end; }
+	.align-items-first-baseline	{ align-items: first baseline; }
+	.align-items-flex-end		{ align-items: flex-end; }
+	.align-items-flex-star		{ align-items: flex-start; }
+	.align-items-last-baseline	{ align-items: last baseline; }
+	.align-items-normal			{ align-items: normal; }
+	.align-items-safe			{ align-items: safe; }
+	.align-items-self-end		{ align-items: self-end; }
+	.align-items-self-start		{ align-items: self-start; }
+	.align-items-start			{ align-items: start; }
+	.align-items-stretch		{ align-items: stretch; }
+	.align-items-unsafe			{ align-items: unsafe; }
+	.align-items-inherit		{ align-items: inherit; }
+	.align-items-initial		{ align-items: initial; }
+	.align-items-unset			{ align-items: unset; }
+
+
+	/************ peso das fontes *************/
+	.font-weight-lighter{ font-weight: lighter; }
+	/*.font-weight-bold	{ font-weight: bold; }*/
+	.font-weight-bold	{ font-weight: 600; }
+	.font-weight-bolder	{ font-weight: bolder; }
+	.font-weight-regular{ font-weight: normal; }
+	
+	.font-weight-100	{ font-weight: 100; }
+	.font-weight-200	{ font-weight: 200; }
+	.font-weight-300	{ font-weight: 300; }
+	.font-weight-400	{ font-weight: 400; }
+	.font-weight-500	{ font-weight: 500; }
+	.font-weight-600	{ font-weight: 600; }
+	.font-weight-700	{ font-weight: 700; }
+	.font-weight-800	{ font-weight: 800; }
+	.font-weight-900	{ font-weight: 900; }

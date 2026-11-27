@@ -1,0 +1,51 @@
+/*
+Define a ordem de prioridade das layers, como se fossem no photoshop, empilhando uma acima da outra.
+
+As camadas superiores tem prioridade sobre as inferiores, ou seja, uma configuração aplicada sobre 
+a camada UTILITIES, sobreescreve as demais regras utilizadas nas camadas inferiores.
+
+Entretanto, uma regra criada fora das layers pre-definidas, irão no geral sobrescrever todas as regras.
+
+Exemplo:
+	[_GLOBAL] SEM LAYERS	(Sobrescreve todas as regras criadas dentro de qualquer layer)
+	[Layer 4] UTILITIES     (Sobrescreve as regras das camadas Components, theme e base)
+	[Layer 3] COMPONENTS    (Sobrescreve as regras das camadas theme e base)
+	[Layer 2] THEME         (Sobrescreve as regras das camadas base e reset)
+	[Layer 1] BASE  		(Sobrescreve as regras da camada reset)
+	[Layer 0] RESET  
+
+*/
+@layer reset, base, theme, components, utilities;
+
+/*Base: carrega os valores brutos primeiro */
+@import './devices/reset.css';
+
+/*Base: carrega os valores brutos primeiro */
+@import './primitives/primitives.css';
+
+/*Devices: usam os primitivos espaços, margens e gaps para configurar a base do principais formatos de dispositivos */
+@import './devices/devices.css';
+
+/*Temas: formata/diagrama os blocos principais do layout*/
+@import './themes/layout.css';
+
+/*Temas: mapeiam os primitivos para tokens semânticos e aplica o tema desejado*/
+@import './themes/default-light.css';
+@import './themes/animations.css';
+
+/*Components: importa a lista de componentes que foram criados */
+@import './components/button.css';
+@import './components/box-description.css';
+@import './components/icon-button.css';
+
+@import './components/hero.css';
+@import './components/highlight-list.css';
+@import './components/navbar.css';
+@import './components/project-cards.css';
+@import './components/project-template.css';
+@import './components/card-holographic-3d.css';
+
+@import './components/image-gallery.css';
+
+
+

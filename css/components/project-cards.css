@@ -1,0 +1,504 @@
+
+@layer components{
+	
+	/*Bloco principal do componente*/
+	.component-section-project-cards{
+		display: 			flex;
+		flex-direction: 	column;
+
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;   
+		width: 				100%;
+
+		gap: 				var(--device-gap-group-md);	
+		padding:			var(--device-padding-inset-xl) var(--device-padding-inset-xl);
+		padding-top: 		0;
+	}/*fim*/
+
+	/*bloco principal dos filtros*/
+	.component-section-project-cards-filter{
+
+		display: 			flex;
+		flex-direction: 	row;
+		align-items: 		center;
+		justify-content: 	center;
+
+		gap: 				var(--device-gap-group-md);	
+
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;
+	}/*fim*/
+
+	/*Bloco com a lista de cards*/
+	.component-section-project-cards-list {
+		display:			flex;
+		flex-direction: 	row;
+		flex-wrap: 			wrap;
+		align-items:		flex-start;
+		justify-content:	flex-start;
+
+		height: 			fit-content;
+
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;                /* Padrão moderno */
+
+
+		gap: 				var(--device-gap-group-md);
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		/*padding:			var(--device-padding-inset-xl) var(--device-padding-inset-xl);
+		padding-top: 0;*/
+
+		/*cor de texto geral do componente*/
+		color: 				var(--theme-main-colors-text-primary);
+
+	}/*fim*/
+
+
+	/*bloco principal do card*/
+	.component-project-cards-item{
+
+		--overlay-color: 			rgba(255, 255, 255, 0.7);
+
+		height: 					412px;
+		
+
+		position: 					relative;
+		display: 					flex;
+		
+		/* 5 itens = 4 espaços (gaps) de 16px entre eles na mesma linha (4 * 16px = 64px) */
+  		/* Dividimos esses 64px pelos 5 itens (64px / 5 = 12.8px) */
+		/*flex: 0 0 calc(20% - 12.8px);*/
+
+		flex: 						0 0 calc(20% - ( ( var(--device-gap-group-md) * 4 ) / 5 ) );
+		flex-direction: 			column;
+		justify-content: 			space-between;
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		/*padding:					var(--device-padding-inset-md);*/
+		gap: 						var(--device-gap-group-md);
+
+		border-width: 				var(--device-border-size-sm);
+		border-style: 				solid;
+		border-color: 				var(--theme-main-colors-border-subtle);
+		border-radius: 				var(--device-border-radius-xl);
+
+		
+		background-repeat: 			no-repeat;
+		background-size: 			100%, cover;
+		background-position: 		center;
+
+		
+		/*background-image: 			linear-gradient( var(--overlay-color), var(--overlay-color) ), 
+									url("./../../assets/images/background-card-3.png");*/
+
+										
+
+
+		background-color: 			rgba(255, 255, 255, 0.5); /*deixa as imagens em tons pasteis claro*/
+		background-blend-mode: 		saturation; /*deixa as imagens em tons pasteis claro*/
+		
+		/*background-color: 			rgba(0, 0, 0, 1); /*deixa as imagens em tons pasteis claro*/
+		/*background-blend-mode: 		luminosity;*/ /*deixa a imagem em tons de cinza*/
+
+		background-color: white;
+		
+		transition:					all 0.5s ease-in-out;
+		
+
+	}/*fim*/
+
+
+
+	/*HitBox do card link */
+	.component-project-cards-item-card-link{
+		outline: none;
+	}/*fim*/
+
+	/* Expande o clique do link para o card inteiro */
+	.component-project-cards-item-card-link::after {
+		content: 		"";
+		position: 		absolute;
+		inset: 			0; /* O mesmo que top: 0; right: 0; bottom: 0; left: 0; */
+		z-index: 		1;
+		border-radius: 	var(--device-border-radius-xl);
+		transition: 		all 0.5s ease-in-out;
+		
+	}/*fim*/
+
+
+	/*icones e botões superiores do card*/
+	.component-project-cards-item-icon-button{
+		display: 			flex;
+		flex-direction: 	row;
+		justify-content: 	flex-end;
+		gap: 				var(--device-gap-group-sm);
+		padding:			var(--device-padding-inset-md);
+		z-index: 			2;
+		opacity: 			0;
+
+		transform: 			translateY( calc(var( --device-padding-inset-sm ) * 1) );
+
+		transition: 		all 0.5s ease-in-out;
+	}/*fim*/
+
+
+	/*texto do card*/
+	.component-project-cards-item p {
+		width: 100%;
+		padding: var(--device-padding-inset-md) var(--device-padding-inset-md);	
+		z-index: 1;
+		transition: 		all 0.5s ease-in-out;
+		
+	}/*fim*/
+
+	.component-project-cards-item p a{
+		display: flex;
+
+		
+		padding:			var(--device-padding-inset-xs) var(--device-padding-inset-sm);
+
+		border-width: 		var(--device-border-size-sm);
+		border-style: 		solid;
+		border-color: 		var(--theme-main-colors-border-subtle);
+
+		border-radius: 		var(--device-border-radius-md);
+		text-decoration: 	none;
+
+		color: 				var(--theme-main-colors-text-primary);
+		background-color: 	var(--theme-main-colors-background-subtle);		
+
+		width: 				100%;
+
+		transition: 		all 0.5s ease-in-out;
+		
+	}/*fim*/
+
+	
+	/***************************************************************************/
+	/********* Exibe a sombra do card no hover e navegação pelo teclado ********/
+	/***************************************************************************/
+	.component-project-cards-item:hover,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible),
+	.component-project-cards-item:has(.component-icon-button:focus-visible) {
+		transform: 					translateY( calc(var(--device-spacing-3 ) * -1) );
+  		/*box-shadow: 				0 4px 12px rgba(0, 0, 0, 0.1);*/
+		box-shadow: 0 8px 24px rgba(168, 85, 247, 0.35), inset 0 1px 2px rgba(255, 255, 255, 1); /*sombra card*/
+
+		transition: 		all 0.5s ease-in-out;
+	}/*fim*/
+
+	/*********************************************************************/
+	.component-project-cards-item {
+		position: relative;
+		/*overflow: hidden; /* Corta o excesso da imagem quando ela aumenta */
+		isolation: isolate; /* Garante que o z-index do ::before não vaze para trás do card */
+		transition: all 0.5s ease-in-out;
+	}/*fim*/
+
+	.component-project-cards-item-bg-wrapper {
+		position: absolute;
+		inset: 0;
+		overflow: hidden;       /* O recorte da imagem agora acontece só aqui */
+		border-radius: inherit; /* Mantém os cantos arredondados iguais aos do card */
+		z-index: -1;
+		pointer-events: none;
+		transition: all 0.5s ease-in-out;
+	}/*fim*/
+
+	.component-project-cards-item-bg {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+		transition: all 0.5s ease-in-out;
+	}/*fim*/
+
+	.component-project-cards-item:hover .component-project-cards-item-bg {
+		transform: scale(1.1);
+		transition: all 0.5s ease-in-out;
+	}/*fim*/
+	/***************************************asfdsfsf*********************/
+
+	/*********************************************************************/
+	/********* Exibe as bordas externas da navegação com o teclado********/
+	/*********************************************************************/
+	.component-project-cards-item-card-link:focus-visible,
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .component-project-cards-item-card-link::after,
+	.component-project-cards-item-card-link:focus-visible::after,
+	.component-project-cards-item-card-link:active::after,
+	.filtro-container a:focus-visible{
+		box-shadow:		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring) !important;
+		outline: 		transparent;
+		transition:		all 0.3s ease-in-out;
+	}
+
+
+	.component-project-cards-item:hover .component-project-cards-item-icon-button,
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .component-project-cards-item-icon-button,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible) .component-project-cards-item-icon-button{
+		opacity: 			1;
+		transform: 			translateY( 0px );
+		transition: 		all 0.5s ease-in-out;
+	}
+
+	/*******************************************************************************/
+	/************ Efeito holografico no texto / label do card no hover *************/
+	/*******************************************************************************/
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .component-project-cards-item-card-link ,
+	.component-project-cards-item-card-link:focus-visible,
+	/*.component-project-cards-item:hover  p a,*/
+	.component-project-cards-item:hover .component-project-cards-item-card-link {	
+
+		/* Base levemente lavanda + camadas holográficas com destaque em roxo */
+		/*background-color: #f6f2ff;*/
+		background-color: var(--theme-main-colors-background-subtle);
+		background-image: var(--theme-gradient-colors-1);
+
+		background-size: 220% 220%;
+		background-position: 0% 50%;
+
+		
+		/*transition: transform 0.2s ease, box-shadow 0.2s ease;*/
+
+		border-color: var(--theme-main-colors-border-default); /*white;*/
+
+		animation-duration: 3s;
+
+		font-weight: var(--font-weight-bold);
+
+		transition: all 0.5s ease-in-out;
+
+		animation: brilhoHolografico 8s ease-in-out infinite alternate;
+		
+
+	}/*fim*/
+
+	.component-project-cards-item:hover .component-project-cards-item-card-link {
+		
+		transition: all 0.5s ease-in-out;
+	}
+
+	
+	/*******************************************************************************/
+	/************ Remove o efeito de preto e branco do card no hover ***************/
+	/*******************************************************************************/
+	.component-project-cards-item:hover,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible),
+	.component-project-cards-item:has(.component-icon-button:focus-visible) {
+
+		--overlay-color: rgba(0, 0, 0, 0.0);
+
+		background-color: 			transparent;
+		/*background-image: 			url("./../../assets/images/background-card-3.png") */;
+		background-blend-mode: 		normal;
+		transition:					all 0.5s ease-in-out;
+		
+	}/*fim*/
+
+
+
+	/*******************************************************************************/
+	/************************ EXIBE A BORDA HOLOGRAFICA ****************************/
+	/*******************************************************************************/
+	.component-project-cards-item:hover .holographic-border-animation,
+	.component-project-cards-item:active .holographic-border-animation,
+	.component-project-cards-item:has(.component-icon-button:focus-visible) .holographic-border-animation,
+	.component-project-cards-item:has(.component-project-cards-item-card-link:focus-visible) .holographic-border-animation{
+		opacity: 1;
+		transition: all 0.35s ease-in-out;
+	}
+
+	/*********************************************************************************************************************************/
+	/************* animação borda ****************/
+	@property --angulo {
+		syntax: '<angle>';
+		initial-value: 0deg;
+		inherits: false;
+	}
+
+	.holographic-border-animation {
+		
+
+		/* 1. Borda real e transparente para revelar o gradiente atrás dela */
+		
+		border-width: var(--device-border-size-xl);
+		border-style: solid;
+		border-color: transparent;
+
+		border-radius: var(--device-border-radius-xl);
+
+		/* 2. Duas camadas de fundo: a primeira é a cor interna, a segunda é o gradiente */
+		background: 
+		linear-gradient(color-mix(in srgb, var(--theme-main-colors-background-subtle) var(--alpha-per-cent-050), transparent), white) 
+			padding-box,
+				conic-gradient(
+					from var(--angulo),
+					/*#ff0055,
+					#00d4ff,
+					#00ff88,
+					#ff0055*/
+					#9B55F7,
+					#BBD2E0,
+					#68E0CB,
+					#9B55F7
+					
+				) border-box;
+
+				
+				-webkit-mask:
+					linear-gradient(#fff 0 0) padding-box,
+					linear-gradient(#fff 0 0);
+
+				-webkit-mask-composite: xor;
+				
+				mask:
+				linear-gradient(#fff 0 0) padding-box,
+				linear-gradient(#fff 0 0);
+
+				mask-composite: exclude;
+				
+				
+
+		/* 3. Animação do ângulo em loop */
+		animation: girarBorda 3s linear infinite;
+
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		top: 0;		
+		z-index: -1;
+
+		z-index: 0;
+
+		opacity: 0;
+		transition: 		all 0.5s ease-in-out;
+
+	}
+
+	@keyframes girarBorda {
+		from {
+			--angulo: 0deg;
+		}
+		to {
+			--angulo: 360deg;
+		}
+	}
+	
+
+/*********************************************************************************************************************************/
+/*********************************************************************************************************************************/
+/*********************************************************************************************************************************/
+/*********************************************************************************************************************************/
+
+	/*Animação das bordas que ficam no card ativo, selecionado, hover*/
+	@keyframes girarBorda {
+		from {
+			--angulo: 0deg;
+		}
+		to {
+			--angulo: 360deg;
+		}
+	}
+
+	/* Animação do efeito holgrafico nas camadas*/
+	@keyframes holoMove {
+		0% 		{ background-position: center, 0% 50%; }
+		50% 	{ background-position: center, 100% 50%; }
+		100% 	{ background-position: center, 0% 50%; }
+	}
+
+	@keyframes HoloGirar {
+		from {
+			--angulo: 0deg;
+		}
+		to {
+			--angulo: 360deg;
+		}
+
+	}
+
+	/*****************************************/
+
+	.filtro-container a { 
+		font-weight: 400;
+		text-decoration: none;
+		transition:					all 0.5s ease-in-out;
+	}
+
+	.filtro-container a.headline-pill-holographic { 
+		font-weight: 700; 
+		transition:					all 0.5s ease-in-out;
+	}
+
+	.filtro-container a:hover,.filtro-container a:focus-visible {
+		border-color: 	var(--theme-main-colors-border-subtle);
+		background: 	var(--theme-main-colors-background-subtle);
+		transition:		all 0.5s ease-in-out;
+	}
+
+	/* Evita o salto de rolagem da página ao clicar no link */
+	.alvo {
+		position: 			fixed;
+		top: 				0;
+		left: 				0;
+		visibility: 		hidden;
+		pointer-events: 	none;
+	}
+
+	/* Filtra ocultando os itens que não correspondem ao :target */
+	#projetos-pessoais:target 	~ .filtragem .filtro:not(.filtro-projetos-pessoais),
+	#game-design:target 		~ .filtragem .filtro:not(.filtro-game-design),
+	#ilustracao:target 			~ .filtragem .filtro:not(.filtro-ilustracao),
+	#pixel-art:target 			~ .filtragem .filtro:not(.filtro-pixel-art) {
+		display: none;
+	}
+
+	/* Nome único para cada card rastrear sua própria posição */
+	.filtro:nth-child(1) { view-transition-name: card-1; }
+	.filtro:nth-child(2) { view-transition-name: card-2; }
+	.filtro:nth-child(3) { view-transition-name: card-3; }
+	.filtro:nth-child(4) { view-transition-name: card-4; }
+	.filtro:nth-child(5) { view-transition-name: card-5; }
+	.filtro:nth-child(6) { view-transition-name: card-6; }
+
+	/* Controla a velocidade do deslize e do fade de entrada/saída */
+	::view-transition-group(*) {
+		animation-duration: 0.4s;
+		animation-timing-function: ease-in-out;
+	}
+
+	/* Suaviza os cards que estão entrando ou saindo da tela */
+	::view-transition-old(*),
+	::view-transition-new(*) {
+		animation-duration: 0.35s;
+	}
+
+	/*******************************************/
+	/*******************************************/
+	/*******************************************/
+
+	
+
+}
+
+
+/* Tema Desktop (1024px ou 1279) */
+@media (min-width: 1024px) {
+
+	@layer components{
+		
+	}/*fim layers*/
+
+}/*fim media queryes*/
+
+
+
+
+
+
+
+

@@ -1,0 +1,1028 @@
+@import url('https://googleapis.com');
+:root {
+	/*****************/
+	/** font family **/
+	/*****************/
+	
+	
+	--font-family-open-sans: 'Open Sans', sans-serif;
+	--font-family-inter: 'Inter', sans-serif;
+	--font-family-lilex: "Lilex", monospace;
+	--font-family-poppins: 'Poppins', sans-serif;
+	--font-family-crimson-pro: 'Crimson Pro', serif;
+
+
+	--font-weight-lighter: 	100;
+	--font-weight-light:	200;
+	--font-weight-bold:		600;
+	--font-weight-bolder:	800;
+	--font-weight-regular: 	400;
+	/*    
+	--font-family-sans: 'Inter', sans-serif;
+	--font-family-serif: 'Merriweather', serif;
+	*/
+
+	/****************************************************************************************************/
+	/******************************************** base units ********************************************/
+	/****************************************************************************************************/
+	
+	--0 : 0px;
+	--1 : 1px;
+	--2 : 2px;
+	--3 : 3px;
+	--4 : 4px;
+	--5 : 5px;
+	--6 : 6px;
+	--7 : 7px;
+	--8 : 8px;
+	--9 : 9px;
+	--10 : 10px;
+	--11 : 11px;
+	--12 : 12px;
+	--13 : 13px;
+	--14 : 14px;
+	--15 : 15px;
+	--16 : 16px;
+	--17 : 17px;
+	--18 : 18px;
+	--19 : 19px;
+	--20 : 20px;
+	--21 : 21px;
+	--22 : 22px;
+	--23 : 23px;
+	--24 : 24px;
+	--25 : 25px;
+	--26 : 26px;
+	--27 : 27px;
+	--28 : 28px;
+	--29 : 29px;
+	--30 : 30px;
+	--31 : 31px;
+	--32 : 32px;
+	--33 : 33px;
+	--34 : 34px;
+	--35 : 35px;
+	--36 : 36px;
+	--37 : 37px;
+	--38 : 38px;
+	--39 : 39px;
+	--40 : 40px;
+	--41 : 41px;
+	--42 : 42px;
+	--43 : 43px;
+	--44 : 44px;
+	--45 : 45px;
+	--46 : 46px;
+	--47 : 47px;
+	--48 : 48px;
+	--49 : 49px;
+	--50 : 50px;
+	--51 : 51px;
+	--52 : 52px;
+	--53 : 53px;
+	--54 : 54px;
+	--55 : 55px;
+	--56 : 56px;
+	--57 : 57px;
+	--58 : 58px;
+	--59 : 59px;
+	--60 : 60px;
+	--61 : 61px;
+	--62 : 62px;
+	--63 : 63px;
+	--64 : 64px;
+	--65 : 65px;
+	--66 : 66px;
+	--67 : 67px;
+	--68 : 68px;
+	--69 : 69px;
+	--70 : 70px;
+	--71 : 71px;
+	--72 : 72px;
+	--73 : 73px;
+	--74 : 74px;
+	--75 : 75px;
+	--76 : 76px;
+	--77 : 77px;
+	--78 : 78px;
+	--79 : 79px;
+	--80 : 80px;
+	--81 : 81px;
+	--82 : 82px;
+	--83 : 83px;
+	--84 : 84px;
+	--85 : 85px;
+	--86 : 86px;
+	--87 : 87px;
+	--88 : 88px;
+	--89 : 89px;
+	--90 : 90px;
+	--91 : 91px;
+	--92 : 92px;
+	--93 : 93px;
+	--94 : 94px;
+	--95 : 95px;
+	--96 : 96px;
+	--97 : 97px;
+	--98 : 98px;
+	--99 : 99px;
+	--100 : 100px;
+	--101 : 101px;
+	--102 : 102px;
+	--103 : 103px;
+	--104 : 104px;
+	--105 : 105px;
+	--106 : 106px;
+	--107 : 107px;
+	--108 : 108px;
+	--109 : 109px;
+	--110 : 110px;
+	--111 : 111px;
+	--112 : 112px;
+	--113 : 113px;
+	--114 : 114px;
+	--115 : 115px;
+	--116 : 116px;
+	--117 : 117px;
+	--118 : 118px;
+	--119 : 119px;
+	--120 : 120px;
+	--121 : 121px;
+	--122 : 122px;
+	--123 : 123px;
+	--124 : 124px;
+	--125 : 125px;
+	--126 : 126px;
+	--127 : 127px;
+	--128 : 128px;
+	--129 : 129px;
+	--130 : 130px;
+	--131 : 131px;
+	--132 : 132px;
+	--133 : 133px;
+	--134 : 134px;
+	--135 : 135px;
+	--136 : 136px;
+	--137 : 137px;
+	--138 : 138px;
+	--139 : 139px;
+	--140 : 140px;
+	--141 : 141px;
+	--142 : 142px;
+	--143 : 143px;
+	--144 : 144px;
+	--145 : 145px;
+	--146 : 146px;
+	--147 : 147px;
+	--148 : 148px;
+	--149 : 149px;
+	--150 : 150px;
+	--151 : 151px;
+	--152 : 152px;
+	--153 : 153px;
+	--154 : 154px;
+	--155 : 155px;
+	--156 : 156px;
+	--157 : 157px;
+	--158 : 158px;
+	--159 : 159px;
+	--160 : 160px;
+	--161 : 161px;
+	--162 : 162px;
+	--163 : 163px;
+	--164 : 164px;
+	--165 : 165px;
+	--166 : 166px;
+	--167 : 167px;
+	--168 : 168px;
+	--169 : 169px;
+	--170 : 170px;
+	--171 : 171px;
+	--172 : 172px;
+	--173 : 173px;
+	--174 : 174px;
+	--175 : 175px;
+	--176 : 176px;
+	--177 : 177px;
+	--178 : 178px;
+	--179 : 179px;
+	--180 : 180px;
+	--181 : 181px;
+	--182 : 182px;
+	--183 : 183px;
+	--184 : 184px;
+	--185 : 185px;
+	--186 : 186px;
+	--187 : 187px;
+	--188 : 188px;
+	--189 : 189px;
+	--190 : 190px;
+	--191 : 191px;
+	--192 : 192px;
+	--193 : 193px;
+	--194 : 194px;
+	--195 : 195px;
+	--196 : 196px;
+	--197 : 197px;
+	--198 : 198px;
+	--199 : 199px;
+	--200 : 200px;
+	--201 : 201px;
+	--202 : 202px;
+	--203 : 203px;
+	--204 : 204px;
+	--205 : 205px;
+	--206 : 206px;
+	--207 : 207px;
+	--208 : 208px;
+	--209 : 209px;
+	--210 : 210px;
+	--211 : 211px;
+	--212 : 212px;
+	--213 : 213px;
+	--214 : 214px;
+	--215 : 215px;
+	--216 : 216px;
+	--217 : 217px;
+	--218 : 218px;
+	--219 : 219px;
+	--220 : 220px;
+	--221 : 221px;
+	--222 : 222px;
+	--223 : 223px;
+	--224 : 224px;
+	--225 : 225px;
+	--226 : 226px;
+	--227 : 227px;
+	--228 : 228px;
+	--229 : 229px;
+	--230 : 230px;
+	--231 : 231px;
+	--232 : 232px;
+	--233 : 233px;
+	--234 : 234px;
+	--235 : 235px;
+	--236 : 236px;
+	--237 : 237px;
+	--238 : 238px;
+	--239 : 239px;
+	--240 : 240px;
+	--241 : 241px;
+	--242 : 242px;
+	--243 : 243px;
+	--244 : 244px;
+	--245 : 245px;
+	--246 : 246px;
+	--247 : 247px;
+	--248 : 248px;
+	--249 : 249px;
+	--250 : 250px;
+	--251 : 251px;
+	--252 : 252px;
+	--253 : 253px;
+	--254 : 254px;
+	--255 : 255px;
+	--256 : 256px;
+	--257 : 257px;
+	--258 : 258px;
+	--259 : 259px;
+	--260 : 260px;
+	--261 : 261px;
+	--262 : 262px;
+	--263 : 263px;
+	--264 : 264px;
+	--265 : 265px;
+	--266 : 266px;
+	--267 : 267px;
+	--268 : 268px;
+	--269 : 269px;
+	--270 : 270px;
+	--271 : 271px;
+	--272 : 272px;
+	--273 : 273px;
+	--274 : 274px;
+	--275 : 275px;
+	--276 : 276px;
+	--277 : 277px;
+	--278 : 278px;
+	--279 : 279px;
+	--280 : 280px;
+	--281 : 281px;
+	--282 : 282px;
+	--283 : 283px;
+	--284 : 284px;
+	--285 : 285px;
+	--286 : 286px;
+	--287 : 287px;
+	--288 : 288px;
+	--289 : 289px;
+	--290 : 290px;
+	--291 : 291px;
+	--292 : 292px;
+	--293 : 293px;
+	--294 : 294px;
+	--295 : 295px;
+	--296 : 296px;
+	--297 : 297px;
+	--298 : 298px;
+	--299 : 299px;
+	--300 : 300px;
+	--301 : 301px;
+	--302 : 302px;
+	--303 : 303px;
+	--304 : 304px;
+	--305 : 305px;
+	--306 : 306px;
+	--307 : 307px;
+	--308 : 308px;
+	--309 : 309px;
+	--310 : 310px;
+	--311 : 311px;
+	--312 : 312px;
+	--313 : 313px;
+	--314 : 314px;
+	--315 : 315px;
+	--316 : 316px;
+	--317 : 317px;
+	--318 : 318px;
+	--319 : 319px;
+	--320 : 320px;
+	--321 : 321px;
+	--322 : 322px;
+	--323 : 323px;
+	--324 : 324px;
+	--325 : 325px;
+	--326 : 326px;
+	--327 : 327px;
+	--328 : 328px;
+	--329 : 329px;
+	--330 : 330px;
+	--331 : 331px;
+	--332 : 332px;
+	--333 : 333px;
+	--334 : 334px;
+	--335 : 335px;
+	--336 : 336px;
+	--337 : 337px;
+	--338 : 338px;
+	--339 : 339px;
+	--340 : 340px;
+	--341 : 341px;
+	--342 : 342px;
+	--343 : 343px;
+	--344 : 344px;
+	--345 : 345px;
+	--346 : 346px;
+	--347 : 347px;
+	--348 : 348px;
+	--349 : 349px;
+	--350 : 350px;
+	--351 : 351px;
+	--352 : 352px;
+	--353 : 353px;
+	--354 : 354px;
+	--355 : 355px;
+	--356 : 356px;
+	--357 : 357px;
+	--358 : 358px;
+	--359 : 359px;
+	--360 : 360px;
+	--361 : 361px;
+	--362 : 362px;
+	--363 : 363px;
+	--364 : 364px;
+	--365 : 365px;
+	--366 : 366px;
+	--367 : 367px;
+	--368 : 368px;
+	--369 : 369px;
+	--370 : 370px;
+	--371 : 371px;
+	--372 : 372px;
+	--373 : 373px;
+	--374 : 374px;
+	--375 : 375px;
+	--376 : 376px;
+	--377 : 377px;
+	--378 : 378px;
+	--379 : 379px;
+	--380 : 380px;
+	--381 : 381px;
+	--382 : 382px;
+	--383 : 383px;
+	--384 : 384px;
+	--385 : 385px;
+	--386 : 386px;
+	--387 : 387px;
+	--388 : 388px;
+	--389 : 389px;
+	--390 : 390px;
+	--391 : 391px;
+	--392 : 392px;
+	--393 : 393px;
+	--394 : 394px;
+	--395 : 395px;
+	--396 : 396px;
+	--397 : 397px;
+	--398 : 398px;
+	--399 : 399px;
+	--400 : 400px;
+	--401 : 401px;
+	--402 : 402px;
+	--403 : 403px;
+	--404 : 404px;
+	--405 : 405px;
+	--406 : 406px;
+	--407 : 407px;
+	--408 : 408px;
+	--409 : 409px;
+	--410 : 410px;
+	--411 : 411px;
+	--412 : 412px;
+	--413 : 413px;
+	--414 : 414px;
+	--415 : 415px;
+	--416 : 416px;
+	--417 : 417px;
+	--418 : 418px;
+	--419 : 419px;
+	--420 : 420px;
+	--421 : 421px;
+	--422 : 422px;
+	--423 : 423px;
+	--424 : 424px;
+	--425 : 425px;
+	--426 : 426px;
+	--427 : 427px;
+	--428 : 428px;
+	--429 : 429px;
+	--430 : 430px;
+	--431 : 431px;
+	--432 : 432px;
+	--433 : 433px;
+	--434 : 434px;
+	--435 : 435px;
+	--436 : 436px;
+	--437 : 437px;
+	--438 : 438px;
+	--439 : 439px;
+	--440 : 440px;
+	--441 : 441px;
+	--442 : 442px;
+	--443 : 443px;
+	--444 : 444px;
+	--445 : 445px;
+	--446 : 446px;
+	--447 : 447px;
+	--448 : 448px;
+	--449 : 449px;
+	--450 : 450px;
+	--451 : 451px;
+	--452 : 452px;
+	--453 : 453px;
+	--454 : 454px;
+	--455 : 455px;
+	--456 : 456px;
+	--457 : 457px;
+	--458 : 458px;
+	--459 : 459px;
+	--460 : 460px;
+	--461 : 461px;
+	--462 : 462px;
+	--463 : 463px;
+	--464 : 464px;
+	--465 : 465px;
+	--466 : 466px;
+	--467 : 467px;
+	--468 : 468px;
+	--469 : 469px;
+	--470 : 470px;
+	--471 : 471px;
+	--472 : 472px;
+	--473 : 473px;
+	--474 : 474px;
+	--475 : 475px;
+	--476 : 476px;
+	--477 : 477px;
+	--478 : 478px;
+	--479 : 479px;
+	--480 : 480px;
+	--481 : 481px;
+	--482 : 482px;
+	--483 : 483px;
+	--484 : 484px;
+	--485 : 485px;
+	--486 : 486px;
+	--487 : 487px;
+	--488 : 488px;
+	--489 : 489px;
+	--490 : 490px;
+	--491 : 491px;
+	--492 : 492px;
+	--493 : 493px;
+	--494 : 494px;
+	--495 : 495px;
+	--496 : 496px;
+	--497 : 497px;
+	--498 : 498px;
+	--499 : 499px;
+	--500 : 500px;
+	--501 : 501px;
+	--502 : 502px;
+	--503 : 503px;
+	--504 : 504px;
+	--505 : 505px;
+	--506 : 506px;
+	--507 : 507px;
+	--508 : 508px;
+	--509 : 509px;
+	--510 : 510px;
+	--511 : 511px;
+	--512 : 512px;
+
+
+	/****************************************************************************************************/
+	/********************************************** COLORS **********************************************/
+	/****************************************************************************************************/
+
+	
+	/***************************************** Black and White ******************************************/
+	--colors-white: #FFFFFF;
+	--colors-black: #000000;
+
+	/********************************************** INDIGO **********************************************/
+	--colors-indigo-050: #F0F0FF;
+	--colors-indigo-100: #E5E4FF;
+	--colors-indigo-200: #CFCDFF;
+	--colors-indigo-300: #ACA6FF;
+	--colors-indigo-400: #8273FF;
+	--colors-indigo-500: #5B3BFF;
+	--colors-indigo-600: #4914FF;
+	--colors-indigo-700: #3F00FF;
+	--colors-indigo-800: #3601D6;
+	--colors-indigo-900: #2E03AF;
+	--colors-indigo-950: #190077;
+
+	
+	/***************************************** electric violet ******************************************/
+	--colors-electric-violet-050: #F4F0FF;
+	--colors-electric-violet-100: #ECE4FF;
+	--colors-electric-violet-200: #DBCDFF;
+	--colors-electric-violet-300: #C2A6FF;
+	--colors-electric-violet-400: #A573FF;
+	--colors-electric-violet-500: #8C3BFF;
+	--colors-electric-violet-600: #8414FF;
+	--colors-electric-violet-700: #7F00FF;
+	--colors-electric-violet-800: #6B01D6;
+	--colors-electric-violet-900: #5903AF;
+	--colors-electric-violet-950: #370077;
+
+
+	/********************************************* neutral **********************************************/
+	--colors-neutral-050: #F9FAFB;
+	--colors-neutral-100: #F3F4F6;
+	--colors-neutral-200: #E5E7EB;
+	--colors-neutral-300: #D1D5DB;
+	--colors-neutral-400: #9CA3AF;
+	--colors-neutral-500: #6B7280;
+	--colors-neutral-600: #4B5563;
+	--colors-neutral-700: #374151;
+	--colors-neutral-800: #1F2937;
+	--colors-neutral-900: #111827;
+	--colors-neutral-950: #030712;
+
+
+	/*********************************************** red ************************************************/
+	--colors-red-050: #FEF2F2;
+	--colors-red-100: #FEE2E2;
+	--colors-red-200: #FECACA;
+	--colors-red-300: #FCA5A5;
+	--colors-red-400: #F87171;
+	--colors-red-500: #EF4444;
+	--colors-red-600: #DC2626;
+	--colors-red-700: #B91C1C;
+	--colors-red-800: #991B1B;
+	--colors-red-900: #7F1D1D;
+	--colors-red-950: #450A0A;
+
+	
+	
+	/********************************************** green ***********************************************/
+	--colors-green-050: #EFFEEF;
+	--colors-green-100: #D9FFDB;
+	--colors-green-200: #B4FEB8;
+	--colors-green-300: #7BFA83;
+	--colors-green-400: #44EF4F;
+	--colors-green-500: #10D71D;
+	--colors-green-600: #07B213;
+	--colors-green-700: #098C13;
+	--colors-green-800: #0D6E15;
+	--colors-green-900: #0D5A14;
+	--colors-green-950: #013207;
+
+	
+	/********************************************** yellow **********************************************/
+	--colors-yellow-050: #FEFBEC;
+	--colors-yellow-100: #FBF3CA;
+	--colors-yellow-200: #F6E691;
+	--colors-yellow-300: #F1D458;
+	--colors-yellow-400: #EFC744;
+	--colors-yellow-500: #E6A31A;
+	--colors-yellow-600: #CC7E13;
+	--colors-yellow-700: #A95B14;
+	--colors-yellow-800: #8A4716;
+	--colors-yellow-900: #713B16;
+	--colors-yellow-950: #411E07;
+
+	
+	/********************************************** pink ************************************************/
+	--colors-pink-050: #FFF1F4;
+	--colors-pink-100: #FFE3E8;
+	--colors-pink-200: #FFD1DC;
+	--colors-pink-300: #FFA2B8;
+	--colors-pink-400: #FE6E94;
+	--colors-pink-500: #F83B71;
+	--colors-pink-600: #E5195E;
+	--colors-pink-700: #C20E4F;
+	--colors-pink-800: #A20F49;
+	--colors-pink-900: #8A1144;
+	--colors-pink-950: #4D0421;
+	
+	
+	/********************************************** mint ************************************************/
+	--colors-mint-050: #F1FCF9;
+	--colors-mint-100: #D1F8EF;
+	--colors-mint-200: #9FF0DF;
+	--colors-mint-300: #68E0CB;
+	--colors-mint-400: #39C8B3;
+	--colors-mint-500: #1FAD9B;
+	--colors-mint-600: #168B7E;
+	--colors-mint-700: #166F66;
+	--colors-mint-800: #166F66;
+	--colors-mint-900: #174A46;
+	--colors-mint-950: #072C2A;
+
+	
+	/******************************************** lavender **********************************************/
+	--colors-lavender-050: #F9F5FF;
+	--colors-lavender-100: #F1E8FF;
+	--colors-lavender-200: #E8D9FF;
+	--colors-lavender-300: #D2B4FE;
+	--colors-lavender-400: #B684FC;
+	--colors-lavender-500: #9B55F7;
+	--colors-lavender-600: #8433EA;
+	--colors-lavender-700: #7022CE;
+	--colors-lavender-800: #6021A8;
+	--colors-lavender-900: #4F1C87;
+	--colors-lavender-950: #330764;
+
+	
+	/*********************************************** Sky ************************************************/
+	--colors-sky-050: #EFF9FF;
+	--colors-sky-100: #D1EEFF;
+	--colors-sky-200: #B8E9FF;
+	--colors-sky-300: #79D8FF;
+	--colors-sky-400: #32C6FE;
+	--colors-sky-500: #07AFF0;
+	--colors-sky-600: #008ECE;
+	--colors-sky-700: #0070A6;
+	--colors-sky-800: #035E89;
+	--colors-sky-900: #094E71;
+	--colors-sky-950: #06324B;
+
+	
+	/******************************************* iridescent *********************************************/
+	
+	/***************************************** iridescent-pink ******************************************/
+	--colors-iridescent-pink-050: #FFFAFC;
+	--colors-iridescent-pink-100: #FFF4F6;
+	--colors-iridescent-pink-200: #FFEDF1;
+	--colors-iridescent-pink-300: #FFE3EA;
+	--colors-iridescent-pink-400: #FFDAE3;
+	--colors-iridescent-pink-500: #FFD1DC;
+	--colors-iridescent-pink-600: #FFB6C9;
+	--colors-iridescent-pink-700: #FF9CB7;
+	--colors-iridescent-pink-800: #FF7EA6;
+	--colors-iridescent-pink-900: #FF5994;
+	--colors-iridescent-pink-950: #FF1582;
+
+	/*************************************** iridescent-lavender ****************************************/
+	--colors-iridescent-lavender-050: #FDFBFF;
+	--colors-iridescent-lavender-100: #F9F6FF;
+	--colors-iridescent-lavender-200: #F6F0FF;
+	--colors-iridescent-lavender-300: #F1E8FF;
+	--colors-iridescent-lavender-400: #EDE1FF;
+	--colors-iridescent-lavender-500: #E8D9FF;
+	--colors-iridescent-lavender-600: #DAC0FF;
+	--colors-iridescent-lavender-700: #CEAAFF;
+	--colors-iridescent-lavender-800: #C393FF;
+	--colors-iridescent-lavender-900: #B87AFE;
+	--colors-iridescent-lavender-950: #AD5FFE;
+
+	 /**iridescent-mint**/
+	 /********************************************** Alpha ***********************************************/
+	--colors-iridescent-mint-050: #FAFEFD;
+	--colors-iridescent-mint-100: #F4FDFB;
+	--colors-iridescent-mint-200: #EDFCF9;
+	--colors-iridescent-mint-300: #E3FBF5;
+	--colors-iridescent-mint-400: #DAF9F2;
+	--colors-iridescent-mint-500: #D1F8EF;
+	--colors-iridescent-mint-600: #75E5D0;
+	--colors-iridescent-mint-700: #67D4C0;
+	--colors-iridescent-mint-800: #5AC3B0;
+	--colors-iridescent-mint-900: #51B2A0;
+	--colors-iridescent-mint-950: #49A191;
+
+	 /**iridescent-sky**/
+	 /********************************************** Alpha ***********************************************/
+	 
+	--colors-iridescent-sky-050: #FAFDFF;
+	--colors-iridescent-sky-100: #F4FBFF;
+	--colors-iridescent-sky-200: #EDF8FF;
+	--colors-iridescent-sky-300: #E3F5FF;
+	--colors-iridescent-sky-400: #DAF1FF;
+	--colors-iridescent-sky-500: #D1EEFF;
+	--colors-iridescent-sky-600: #BBD2E0;
+	--colors-iridescent-sky-700: #9FC4DB;
+	--colors-iridescent-sky-800: #89B4D0;
+	--colors-iridescent-sky-900: #75A5C4;
+	--colors-iridescent-sky-950: #6396B6;
+
+
+	/****************************************************************************************************/
+	/********************************************** Alpha ***********************************************/
+	/****************************************************************************************************/
+	--alpha-000 : 0;
+	--alpha-005 : 5;
+	--alpha-008 : 8;
+	--alpha-010 : 10;
+	--alpha-015 : 15;
+	--alpha-020 : 20;
+	--alpha-025 : 25;
+	--alpha-030 : 30;
+	--alpha-035 : 35;
+	--alpha-040 : 40;
+	--alpha-045 : 45;
+	--alpha-050 : 50;
+	--alpha-055 : 55;
+	--alpha-060 : 60;
+	--alpha-065 : 65;
+	--alpha-070 : 70;
+	--alpha-075 : 75;
+	--alpha-080 : 80;
+	--alpha-085 : 85;
+	--alpha-090 : 90;
+	--alpha-095 : 95;
+	--alpha-100 : 100;
+
+	/****************************************************************************************************************/
+	/********************************************** Alpha Porcentagem ***********************************************/
+	/****************************************************************************************************************/
+	--alpha-per-cent-000 : 0%%;
+	--alpha-per-cent-005 : 5%;
+	--alpha-per-cent-008 : 8%;
+	--alpha-per-cent-010 : 10%;
+	--alpha-per-cent-015 : 15%;
+	--alpha-per-cent-020 : 20%;
+	--alpha-per-cent-025 : 25%;
+	--alpha-per-cent-030 : 30%;
+	--alpha-per-cent-035 : 35%;
+	--alpha-per-cent-040 : 40%;
+	--alpha-per-cent-045 : 45%;
+	--alpha-per-cent-050 : 50%;
+	--alpha-per-cent-055 : 55%;
+	--alpha-per-cent-060 : 60%;
+	--alpha-per-cent-065 : 65%;
+	--alpha-per-cent-070 : 70%;
+	--alpha-per-cent-075 : 75%;
+	--alpha-per-cent-080 : 80%;
+	--alpha-per-cent-085 : 85%;
+	--alpha-per-cent-090 : 90%;
+	--alpha-per-cent-095 : 95%;
+	--alpha-per-cent-100 : 100%;
+
+	/********************************************************************************************************/
+	/********************************************** Alpha HEX ***********************************************/
+	/********************************************************************************************************/
+
+	--alpha-hex-000: 00;
+	--alpha-hex-005: 0D;
+	--alpha-hex-008: 14;
+	--alpha-hex-010: 1A;
+	--alpha-hex-015: 26;
+	--alpha-hex-020: 33;
+	--alpha-hex-025: 40;
+	--alpha-hex-030: 4D;
+	--alpha-hex-035: 59;
+	--alpha-hex-040: 66;
+	--alpha-hex-045: 73;
+	--alpha-hex-050: 80;
+	--alpha-hex-055: 8C;
+	--alpha-hex-060: 99;
+	--alpha-hex-065: A6;
+	--alpha-hex-070: B3;
+	--alpha-hex-075: BF;
+	--alpha-hex-080: CC;
+	--alpha-hex-085: D9;
+	--alpha-hex-090: E6;
+	--alpha-hex-095: F2;
+	--alpha-hex-100: FF;
+
+
+	/*********************************************************************************************************************/
+	/********************************************** Alpha DECIMAL (0 - 255 ***********************************************/
+	/*********************************************************************************************************************/
+	--alpha-rgba-000: 0;
+	--alpha-rgba-005: 13;
+	--alpha-rgba-008: 20;
+	--alpha-rgba-010: 26;
+	--alpha-rgba-015: 38;
+	--alpha-rgba-020: 51;
+	--alpha-rgba-025: 64;
+	--alpha-rgba-030: 77;
+	--alpha-rgba-035: 89;
+	--alpha-rgba-040: 102;
+	--alpha-rgba-045: 115;
+	--alpha-rgba-050: 128;
+	--alpha-rgba-055: 140;
+	--alpha-rgba-060: 153;
+	--alpha-rgba-065: 166;
+	--alpha-rgba-070: 179;
+	--alpha-rgba-075: 191;
+	--alpha-rgba-080: 204;
+	--alpha-rgba-085: 217;
+	--alpha-rgba-090: 230;
+	--alpha-rgba-095: 242;
+	--alpha-rgba-100: 255;
+/*
+	Opacidade (%)       Valor Decimal (0–255)       Código HEX (AA)     Exemplo ( rgba(red,green,blue,alpha) )		Exemplo (#000000 + AA)
+	--alpha-000	0%	    0							00					rgba(255,0,0,0)								#00000000
+	--alpha-005	5%	    13							0D					rgba(255,0,0,13)							#0000000D
+	--alpha-008	8%	    20							14					rgba(255,0,0,20)							#00000014
+	--alpha-010	10%	    26							1A					rgba(255,0,0,26)							#0000001A
+	--alpha-015	15%	    38							26					rgba(255,0,0,38)							#00000026
+	--alpha-020	20%	    51							33					rgba(255,0,0,51)							#00000033
+	--alpha-025	25%	    64							40					rgba(255,0,0,64)							#00000040
+	--alpha-030	30%	    77							4D					rgba(255,0,0,77)							#0000004D
+	--alpha-035	35%	    89							59					rgba(255,0,0,89)							#00000059
+	--alpha-040	40%	    102							66					rgba(255,0,0,102)							#00000066
+	--alpha-045	45%		115							73					rgba(255,0,0,115)							#00000073
+	--alpha-050	50%		128							80					rgba(255,0,0,128)							#00000080
+	--alpha-055	55%		140							8C					rgba(255,0,0,140)							#0000008C
+	--alpha-060	60%		153							99					rgba(255,0,0,153)							#00000099
+	--alpha-065	65%		166							A6					rgba(255,0,0,166)							#000000A6
+	--alpha-070	70%		179							B3					rgba(255,0,0,179)							#000000B3
+	--alpha-075	75%		191							BF					rgba(255,0,0,191)							#000000BF
+	--alpha-080	80%		204							CC					rgba(255,0,0,204)							#000000CC
+	--alpha-085	85%		217							D9					rgba(255,0,0,217)							#000000D9
+	--alpha-090	90%		230							E6					rgba(255,0,0,230)							#000000E6
+	--alpha-095	95%		242							F2					rgba(255,0,0,242)							#000000F2
+	--alpha-100	100%	255							FF					rgba(255,0,0,255)							#000000FF
+
+(Nota: Em valores com fração exata .5, como 30% = 76.5 e 70% = 178.5, utiliza-se o arredondamento padrão para cima: 77 -> 4D e 179 -> B3)
+
+*/
+
+
+	/****************************************************************************************************/
+	/****************************************** Effects Styles ******************************************/
+	/****************************************************************************************************/
+
+	/************************************* effects-styles-elevation *************************************/
+
+	/* effects-styles-elevation-0 */
+	--effects-styles-elevation-0-offset-x: 0;
+	--effects-styles-elevation-0-offset-y: 0;
+	--effects-styles-elevation-0-blur: 0;
+	--effects-styles-elevation-0-spread: 0px;
+
+	/* effects-styles-elevation-1 */
+	--effects-styles-elevation-1-offset-x: 0;
+	--effects-styles-elevation-1-offset-y: 1;
+	--effects-styles-elevation-1-blur: 2;
+	--effects-styles-elevation-1-spread: 0px;
+
+	/* effects-styles-elevation-2 */
+	--effects-styles-elevation-2-offset-x: 0;
+	--effects-styles-elevation-2-offset-y: 2;
+	--effects-styles-elevation-2-blur: 4;
+	--effects-styles-elevation-2-spread: 0px;
+
+	/* effects-styles-elevation-3 */
+	--effects-styles-elevation-3-offset-x: 0;
+	--effects-styles-elevation-3-offset-y: 4;
+	--effects-styles-elevation-3-blur: 8;
+	--effects-styles-elevation-3-spread: 0px;
+
+	/* effects-styles-elevation-4 */
+	--effects-styles-elevation-4-offset-x: 0;
+	--effects-styles-elevation-4-offset-y: 8;
+	--effects-styles-elevation-4-blur: 16;
+	--effects-styles-elevation-4-spread: 0px;
+
+	/* effects-styles-elevation-5 */
+	--effects-styles-elevation-5-offset-x: 0;
+	--effects-styles-elevation-5-offset-y: 12;
+	--effects-styles-elevation-5-blur: 24;
+	--effects-styles-elevation-5-spread: 0px;
+
+	/* effects-styles-elevation-6 */
+	--effects-styles-elevation-6-offset-x: 0;
+	--effects-styles-elevation-6-offset-y: 16;
+	--effects-styles-elevation-6-blur: 32;
+	--effects-styles-elevation-6-spread: 0px;
+
+	/*************************************** effects-styles-focus ***************************************/
+	
+	/* effects-styles-focus-inner-color */
+	--effects-styles-focus-inner-color-offset-x : 0;
+	--effects-styles-focus-inner-color-offset-y: 2;
+	--effects-styles-focus-inner-color-blur: 6;
+	--effects-styles-focus-inner-color-spread: 0;
+
+	/* effects-styles-focus-shadow-color */
+	--effects-styles-focus-inner-shadow-offset-x: 0;
+	--effects-styles-focus-inner-shadow-offset-y: 2;
+	--effects-styles-focus-inner-shadow-blur: 6;
+	--effects-styles-focus-inner-shadow-spread: 0px;
+
+	/* effects-styles-focus-focus-ring */
+	--effects-styles-focus-focus-ring-offset-x: 0;
+	--effects-styles-focus-focus-ring-offset-y: 0;
+	--effects-styles-focus-focus-ring-blur: 0;
+	--effects-styles-focus-focus-ring-spread: 5px;
+	--effects-styles-focus-focus-ring-spread-line: 1px;
+
+
+	
+	/*************************************** effects-styles-background-blur ***************************************/
+	
+	/* effects-styles-focus-inner-color */
+	--effects-styles-background-blur-xs : 	2px;
+	--effects-styles-background-blur-sm : 	4px;
+	--effects-styles-background-blur-md : 	8px;
+	--effects-styles-background-blur-lg : 	12px;
+	--effects-styles-background-blur-xl : 	16px;
+	--effects-styles-background-blur-2xl : 	32px;
+	
+
+
+	/*************************************** effects styles blur backdrop cards ***************************************/
+
+
+	/****************************************************************************************************/
+	/********************************************** Border **********************************************/
+	/****************************************************************************************************/
+	--border-size-0: 0px;
+	--border-size-1: 1px;
+	--border-size-2: 2px;
+	--border-size-3: 3px;
+	--border-size-4: 4px;
+	--border-size-5: 5px;
+	--border-size-6: 6px;
+	--border-size-7: 7px;
+	--border-size-8: 8px;
+	--border-size-9: 9px;
+	--border-size-10: 10px;
+
+
+	--border-radius-0: 0px;
+	--border-radius-1: 1px;
+	--border-radius-2: 2px;
+	--border-radius-3: 3px;
+	--border-radius-4: 4px;
+	--border-radius-5: 5px;
+	--border-radius-6: 6px;
+	--border-radius-7: 7px;
+	--border-radius-8: 8px;
+	--border-radius-9: 9px;
+	--border-radius-10: 10px;
+	--border-radius-11: 11px;
+	--border-radius-12: 12px;
+	--border-radius-13: 13px;
+	--border-radius-14: 14px;
+	--border-radius-15: 15px;
+	--border-radius-16: 16px;
+
+	--border-radius-17: 17px;
+	--border-radius-18: 18px;
+	--border-radius-19: 19px;
+	--border-radius-20: 20px;
+
+	--border-radius-21: 21px;
+	--border-radius-22: 22px;
+	--border-radius-23: 23px;
+	--border-radius-24: 24px;
+	--border-radius-25: 25px;
+
+	--border-radius-26: 26px;
+	--border-radius-27: 27px;
+	--border-radius-28: 28px;
+	--border-radius-29: 29px;
+	--border-radius-30: 30px;
+
+	--border-radius-31: 31px;
+	--border-radius-32: 32px;
+	--border-radius-999: 999px;
+
+}

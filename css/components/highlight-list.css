@@ -1,0 +1,235 @@
+
+@layer components{
+	
+	/*Bloco principal do componente*/
+	.component-highlight-list {
+		display:			flex;
+		flex-direction: 	column;
+		align-items:		flex-start;
+		justify-content:	flex-start;
+		height: 			fit-content;
+		gap: 				var(--device-gap-group-md);
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		padding:			var(--device-padding-inset-xl) var(--device-padding-inset-xl);
+
+		/*cor de texto geral do componente*/
+		color: 				var(--theme-main-colors-text-primary);
+		
+	}
+
+
+	/*Bloco com a lista de cards*/
+	.component-highlight-list-card{
+		display: 			flex;
+		flex-direction: 	row;
+		gap: 				var(--device-gap-group-md);
+		width: 				100%;
+	}
+
+
+	/*Cards individuais*/
+	.component-highlight-list-card-item{
+		background-color: 			color-mix(in srgb, var(--theme-main-colors-background-subtle) var(--alpha-per-cent-050), transparent);
+		backdrop-filter: 			blur( var(--effects-styles-background-blur-lg) );
+		-webkit-backdrop-filter: 	blur( var(--effects-styles-background-blur-lg) );
+
+		width: 						-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 						-moz-available;         /* Firefox antigo */
+  		width: 						stretch;                /* Padrão moderno */
+
+		min-width: 					100px;
+		height: 					192px;
+		
+		border-width: 				var(--device-border-size-none);
+		border-style: 				solid;
+		border-color: 				transparent;
+
+		position: 					relative;
+
+		transition:					all 0.5s ease-in-out;
+	}
+
+
+	/*Área de clique e formatação principal do card*/
+	.component-highlight-list-card-item a{
+
+		/*cor de texto geral do componente*/
+		color: 				var(--theme-main-colors-text-primary);
+
+		display: 			flex;
+		flex-direction: 	column;
+  		align-items: 		center; /* Alinha na vertical */
+  		justify-content: 	center; /* Opcional: alinha na horizontal */
+
+		min-height: 		192px;
+		height: 			100%;
+
+		text-decoration: 	none;
+
+		overflow: 			hidden;
+		transition:			all 0.5s ease-in-out;
+		
+	}
+
+	/*Exibe o box-shadow com a navegação pelo teclado e quando clicamos*/
+	/*.component-highlight-list-card-item a:hover,*/
+	.component-highlight-list-card-item a:active,
+	.component-highlight-list-card-item a:focus-visible{
+		box-shadow:		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring);
+		outline: 		transparent;
+		transition:		all 0.3s ease-in-out;
+	}
+
+	.component-highlight-list-card-item a *,
+	.component-highlight-list-card-item a *,
+	.component-highlight-list-card-item a *{
+		color: 				var(--theme-main-colors-text-primary);
+		font-weight: 		var(--font-weight-normal);
+		transition:			all 0.5s ease-in-out;
+	}
+
+	.component-highlight-list-card-item a:hover *,
+	.component-highlight-list-card-item a:active *,
+	.component-highlight-list-card-item a:focus-visible *{
+		color: 				var(--theme-main-colors-text-emphasis);
+		font-weight: 		var(--font-weight-bold);
+		transition:			all 0.5s ease-in-out;
+	}
+
+
+	.component-highlight-list-card-item a:hover .caixa-unica,
+	.component-highlight-list-card-item a:active .caixa-unica,
+	.component-highlight-list-card-item a:focus-visible .caixa-unica{
+		opacity: 1;
+	}
+
+	/* Formatação do texto / area de texto*/
+	.component-highlight-list-card-text {
+		height: 			100%;
+		width: 				100%;
+		display: 			flex;
+		align-content: 		center;
+		justify-content: 	center;
+		align-items: 		center;
+		margin: 			0 auto;
+
+		text-align: 		center;
+		padding: 			var(--device-padding-inset-sm) var(--device-padding-inset-md);
+	}
+
+	/*formatação principal da imagem*/
+	.component-highlight-list-card-img {
+		height: 			0px;
+		z-index: 			-1;
+		transition:			all 0.5s ease-in-out;
+	}
+
+	.component-highlight-list-card img{
+		
+		width: 				-webkit-fill-available; /* Safari e WebKit antigos */
+  		width: 				-moz-available;         /* Firefox antigo */
+  		width: 				stretch;                /* Padrão moderno */
+		min-width: 			100%;
+		height: 			auto;
+		
+	}
+
+
+	/*sobe a imagem ao passar o mouse por cima ou pela navegação do teclado / active*/
+	.component-highlight-list-card-item a:hover .component-highlight-list-card-img,
+	.component-highlight-list-card-item a:active .component-highlight-list-card-img,
+	.component-highlight-list-card-item a:focus-visible .component-highlight-list-card-img{
+		height: var(--device-spacing-16);
+		transition:			all 0.5s ease-in-out;
+	}
+
+
+
+
+
+/*********************************************************************************************************************************/
+	/************* animação borda ****************/
+	@property --angulo {
+		syntax: '<angle>';
+		initial-value: 0deg;
+		inherits: false;
+	}
+
+	.caixa-unica {
+		
+
+		/* 1. Borda real e transparente para revelar o gradiente atrás dela */
+		
+		border-width: var(--device-border-size-xl);
+		border-style: solid;
+		border-color: transparent;
+
+		border-radius: var(--device-border-radius-2xl);
+
+		/* 2. Duas camadas de fundo: a primeira é a cor interna, a segunda é o gradiente */
+		background: 
+		linear-gradient(color-mix(in srgb, var(--theme-main-colors-background-subtle) var(--alpha-per-cent-050), transparent), white) 
+			padding-box,
+				conic-gradient(
+					from var(--angulo),
+					/*#ff0055,
+					#00d4ff,
+					#00ff88,
+					#ff0055*/
+					#9B55F7,
+					#BBD2E0,
+					#68E0CB,
+					#9B55F7
+					
+				) border-box;
+
+				
+				-webkit-mask:
+					linear-gradient(#fff 0 0) padding-box,
+					linear-gradient(#fff 0 0);
+
+				-webkit-mask-composite: xor;
+				
+				mask:
+				linear-gradient(#fff 0 0) padding-box,
+				linear-gradient(#fff 0 0);
+
+				mask-composite: exclude;
+				
+				
+
+		/* 3. Animação do ângulo em loop */
+		animation: girarBorda 3s linear infinite;
+
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		top: 0;		
+		z-index: -1;
+
+		opacity: 0;
+
+	}
+
+	@keyframes girarBorda {
+		from {
+			--angulo: 0deg;
+		}
+		to {
+			--angulo: 360deg;
+		}
+	}
+	/*********************************************************************************************************************************/
+
+}
+
+
+/* Tema Desktop (1024px ou 1279) */
+@media (min-width: 1024px) {
+
+	@layer components{
+		
+	}/*fim layers*/
+
+}/*fim media queryes*/

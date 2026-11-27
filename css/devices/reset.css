@@ -1,0 +1,67 @@
+/*********************************************************************************/
+/*********************************** CSS RESET ***********************************/
+/*********************************************************************************/
+@layer reset{
+	/* 1. Usa um modelo de caixa mais intuitivo */
+	*, *::before, *::after {
+		box-sizing: border-box;
+	}
+
+	/* 2. Remove margens padrão de todos os elementos */
+	* {
+		margin: 0;
+		padding: 0; /*adicionado depois*/
+	}
+
+	/* 3. Melhora a renderização de texto e altura da linha */
+	body {
+		line-height: 1;
+		-webkit-font-smoothing: antialiased;
+		min-height: 100vh;
+	}
+
+	/* 4. Torna mídias responsivas por padrão */
+	img, picture, video, canvas, svg {
+		display: block;
+		max-width: 100%;
+	}
+
+	/* 5. Faz formulários herdarem a fonte da página */
+	input, button, textarea, select {
+		font: inherit;
+	}
+
+	/* 6. Evita estouro de texto em títulos e parágrafos */
+	p, h1, h2, h3, h4, h5, h6 {
+		overflow-wrap: break-word;
+	}
+
+	/* 7. Melhora a quebra de linha de títulos e textos */
+	h1, h2, h3, h4 {
+		text-wrap: balance;
+	}
+
+	p {
+		text-wrap: pretty;
+	}
+
+	strong{
+		font-weight: 600;
+	}
+
+	/* 8. Remove estilos de lista apenas quando há atributo role="list" */
+	ul[role='list'], ol[role='list'] {
+		list-style: none;
+		padding: 0;
+	}
+
+	a:focus-visible{
+		outline: auto;
+	}
+
+	
+
+
+	
+
+}/*end reset*/

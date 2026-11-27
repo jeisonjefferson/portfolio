@@ -1,0 +1,23 @@
+
+@layer components{
+	
+	.component-box-description{
+		
+		border-width:				var(--device-border-size-sm);
+		border-style: 				solid;
+		border-color: 				var(--theme-main-colors-border-default);
+		
+		padding: 					var(--device-padding-inset-lg) var(--device-padding-inset-lg);  
+		border-radius: 				var( --device-border-radius-2xl ); 
+
+		background-color: 			color-mix(in srgb, var(--theme-main-colors-background-canvas) var(--alpha-per-cent-070), transparent);
+		backdrop-filter: 			blur( var(--effects-styles-background-blur-lg) );
+		-webkit-backdrop-filter: 	blur( var(--effects-styles-background-blur-lg) );
+	}
+
+
+
+
+
+}
+

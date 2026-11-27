@@ -1,0 +1,389 @@
+
+@layer components{
+	/* Estilo Base do Botão */
+	.component-button {
+		display:			inline-flex;
+		align-items:		center;
+		justify-content:	center;
+		height: 			fit-content;
+		width: 				fit-content;
+
+		text-decoration: 	none;
+		line-height: 		1 ;
+		margin-bottom: 		0px !important;
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		padding:			var(--device-padding-squished-sm-top-bottom) var(--device-padding-squished-sm-left-right);
+		
+		/*border-radius:		var(--device-border-radius-md);*/ 
+
+		/* Cursos e bordas */
+		cursor:				pointer;
+		border-style:		solid;
+		border-width:		var(--device-border-size-sm);
+		border-color:		var(--theme-main-colors-actions-primary-default);
+		
+		background-color:	var(--theme-main-colors-actions-primary-default);
+		color:				var(--theme-main-colors-text-on-color);
+
+		transition:			all 0.5s ease-in-out;
+
+		
+		
+	}
+
+	/***** *****/
+	
+	.component-button svg{
+		opacity: 0;
+		transform: translateX(16px) translateY(0px);
+		transition: all 0.2s ease-in-out;
+	}
+
+	
+	.component-button svg:first-child{
+		opacity: 0;
+		transform: translateX(-16px) translateY(0px);
+		transition: all 0.2s ease-in-out;
+		
+	}
+
+	.component-button:hover svg,
+	.component-button:active svg,
+	.component-button:focus-visible svg,
+	.component-button:hover svg:first-child,
+	.component-button:active svg:first-child
+	.component-button:focus-visible svg:first-child{
+		opacity: 1;
+		transform: translateX(0px) translateY(0px);
+		transition: all 0.3s ease-in-out;
+	}
+
+
+
+	/********************** TAMANHOS DO BOTÃO ***********************************/
+
+	/********************** SMALL BUTTON ***********************************/
+	.component-button-sm{
+		/*line-height: 	var(--device-tipography-body-sm-font-size ) !important;*/
+		padding:		var(--device-padding-squished-sm-top-bottom) var(--device-padding-squished-sm-left-right);
+		gap:			0px;
+		min-width: 		calc( var(--device-spacing-4) + ( var(--device-padding-squished-sm-left-right)*2) );
+		min-height: 	calc( var(--device-spacing-4) + ( var(--device-padding-squished-sm-top-bottom)*2) );	 
+		
+		
+	}
+
+	.component-button-sm:hover,
+	.component-button-sm:active,
+	.component-button-sm:focus-visible{
+		padding:		var(--device-padding-squished-sm-top-bottom) var(--device-padding-squished-sm-left-right);
+		gap:			var(--device-gap-component-sm);
+	}
+
+	
+	/*** estado inicial dos icones svgs ****/
+	.component-button-sm svg{
+		width: 	0px;
+		height: var(--device-spacing-4);
+	}
+
+	/*** controle do svg nos estados hover, active e focus-visible ****/
+	.component-button-sm:hover svg,
+	.component-button-sm:active svg,
+	.component-button-sm:focus-visible svg{
+		width: 	var(--device-spacing-4);
+		height: var(--device-spacing-4);
+	}
+
+	/********************** FIM SMALL BUTTON ***********************************/
+
+
+	/********************** MEDIUM BUTTON ***********************************/
+	.component-button-md{
+		/*line-height: 	var( --device-tipography-body-md-font-size ) !important;*/
+		padding:		var(--device-padding-squished-md-top-bottom) var(--device-padding-squished-md-left-right);
+		gap:			0px;
+		min-width: 		calc( var(--device-spacing-5) + ( var(--device-padding-squished-lg-left-right)*2) );
+		min-height: 	calc( var(--device-spacing-5) + ( var(--device-padding-squished-lg-top-bottom)*2) );
+	}
+
+	.component-button-md:hover,
+	.component-button-md:active,
+	.component-button-md:focus-visible{
+		padding:		var(--device-padding-squished-md-top-bottom) var(--device-padding-squished-md-left-right);
+		gap:			var(--device-gap-component-md);
+	}
+
+	
+	/*** estado inicial dos icones svgs ****/
+	.component-button-md svg{
+		width: 	0px;
+		height: var(--device-spacing-5);
+	}
+
+	/*** controle do svg nos estados hover, active e focus-visible ****/
+	.component-button-md:hover svg,
+	.component-button-md:active svg,
+	.component-button-md:focus-visible svg{
+		width: 	var(--device-spacing-5);
+		height: var(--device-spacing-5);
+	}
+
+
+	/********************** FIM MEDIUM BUTTON ***********************************/
+
+	/********************** LARGE BUTTON ***********************************/
+
+	.component-button-lg{
+		/*line-height: 	var( --device-tipography-body-lg-font-size ) !important;*/
+		padding:		var(--device-padding-squished-lg-top-bottom) var(--device-padding-squished-lg-left-right);
+		gap:			0px;
+		min-width: 		calc( var(--device-spacing-6) + ( var(--device-padding-squished-lg-left-right)*2) );
+		min-height: 	calc( var(--device-spacing-6) + ( var(--device-padding-squished-lg-top-bottom)*2) );
+		
+	}
+
+	.component-button-lg:hover,
+	.component-button-lg:active,
+	.component-button-lg:focus-visible{
+		padding:		var(--device-padding-squished-lg-top-bottom) var(--device-padding-squished-lg-left-right);
+		gap:			var(--device-gap-component-lg);
+	}
+
+	
+	/*** estado inicial dos icones svgs ****/
+	.component-button-lg svg{
+		width: 	0px;
+		height: var(--device-spacing-6);
+	}
+
+	/*** controle do svg nos estados hover, active e focus-visible ****/
+	.component-button-lg:hover svg,
+	.component-button-lg:active svg,
+	.component-button-lg:focus-visible svg{
+		width: 	var(--device-spacing-6);
+		height: var(--device-spacing-6);
+	}
+	
+
+	/********************** FIM LARGE BUTTON ***********************************/
+
+	
+	/**************************/
+
+
+	/*********************************************************/ 
+	/******************* Primary button **********************/ 
+	/*********************************************************/
+
+	/********************** ESTADOS DO BOTÃO ***********************************/
+	/* Variante Primária (Usando tokens semânticos) */
+	.component-button-primary, .component-button-primary:visited {
+		background-color:	var(--theme-main-colors-actions-primary-default);
+		color:				var(--theme-main-colors-text-on-color);
+	   /* box-shadow: var(--shadow-button);*/
+	}
+
+	.component-button-primary svg {
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+		stroke: 		var(--theme-main-colors-icons-on-color);		/* Cor da borda/traço */
+		stroke-width: 	0px;											/* Espessura do traço */
+	}
+
+	/* Estado: Hover (Passagem do mouse) */
+	.component-button-primary:hover {
+		background-color:	var(--theme-main-colors-actions-primary-hover);
+		/*transform: translateY(-1px);*/
+		/* Toque holográfico sutil de brilho no hover */
+		/*box-shadow: 0 6px 20px rgba(91, 59, 255, 0.3), 0 0 12px var(--primitive-iridescent-lavender);*/
+	}
+
+	.component-button-primary:hover svg {
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+		stroke: 		var(--theme-main-colors-icons-on-color);		/* Cor da borda/traço */
+		stroke-width: 	0px;											/* Espessura do traço */
+
+	}
+
+	/* Estado: Active (Pressionado) */
+	.component-button-primary:active {
+		background-color:	var(--theme-main-colors-actions-primary-active);
+		/*box-shadow: 0 2px 6px rgba(91, 59, 255, 0.2);*/
+	}
+
+	/* Estado: Focus (Acessibilidade via Teclado / Focus Ring) */
+	.component-button-primary:focus-visible {
+		background-color:	var(--theme-main-colors-actions-primary-focus);
+		outline: 			none;
+		box-shadow: 		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring);
+	}
+
+	/* Estado: Disabled (Desativado) */
+	.component-button-primary:disabled, 
+	.component-button-primary-disabled, 
+	.component-button-primary-disabled:hover,
+	.component-button-primary-disabled:active,
+	.component-button-primary-disabled:focus-visible,
+	.component-button-primary-disabled svg,
+	.component-button-primary-disabled:hover svg,
+	.component-button-primary-disabled:active svg{
+		background-color: var(--theme-main-colors-actions-primary-disable);
+		border-color:		var(--theme-main-colors-actions-primary-disable);
+		color: var(--theme-main-colors-text-emphasis-disable);
+		cursor: not-allowed;
+		box-shadow: none;
+		transform: none;
+		fill: 			var(--theme-main-colors-text-emphasis-disable);		/* Cor de preenchimento interno */
+	}
+
+	/*** disable state anination controle ***/
+	.component-button-primary-disabled:hover,
+	.component-button-primary-disabled:active,
+	.component-button-primary-disabled:focus-visible{
+		gap: 0px;
+	}
+	/*** disable state svg icon ***/
+	.component-button-primary-disabled:hover svg,
+	.component-button-primary-disabled:active svg,
+	.component-button-primary-disabled:focus-visible svg
+	{
+		width: 	0px;
+		/*height: 0px;*/
+		
+	}
+	
+	/******************* FIM Primary button **********************/
+
+
+	
+	/*********************************************************/ 
+	/******************* Ghost button ************************/ 
+	/*********************************************************/
+
+	
+	
+	/********************** ESTADOS DO BOTÃO ***********************************/
+	/* Variante Primária (Usando tokens semânticos) */
+	.component-button-ghost, .component-button-ghost:visited {
+
+		position: relative;
+		display: inline-flex; /* Necessário para tags <a> aceitarem dimensões e alinharem o SVG */
+		align-items: center;
+		
+		background-color: 	color-mix(in srgb, var(--theme-main-colors-actions-ghost-default) var(--alpha-per-cent-008), transparent);
+		color:				var(--theme-main-colors-text-primary);
+
+		overflow: 			hidden; /* Respeita o arredondamento da classe .rounded */
+		z-index: 			1;
+
+		transition: 		all 0.3s ease-in-out, color 0.3s ease-in-out;
+
+	}
+
+	/* Faz o ícone SVG acompanhar a cor do texto automaticamente */
+	.component-button-ghost svg path {
+		/*fill: currentColor;*/
+		fill: var(--theme-main-colors-icons-on-color); /* Cor de preenchimento interno */
+		transition: fill 0.3s ease-in-out;
+	}
+
+	/* Camada de preenchimento lateral */
+	.component-button-ghost::before {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: 0; /** comente essa linha para que a barra seja preenchida apartir do meio**/
+		width: 0%;
+		height: 100%;
+		background-color: var(--theme-main-colors-actions-ghost-hover); /* Cor do preenchimento no hover */
+		transition: width 0.4s ease-in-out, background-color 0.3s ease-in-out;
+		
+		z-index: -1;
+	}
+
+	/* Camada de preenchimento lateral  no estado hover*/
+	.component-button-ghost:hover::before,
+	.component-button-ghost:focus-visible::before
+	{
+		
+		width: 100%;
+	}
+
+	/* Estado: Hover (Passagem do mouse) */
+	.component-button-ghost:hover {
+		background-color: var(--theme-main-colors-actions-ghost-disable); /* Cor do preenchimento no hover */
+		color:				var(--theme-main-colors-text-on-color);
+	}
+
+	.component-button-ghost:hover svg {
+		fill: 			var(--theme-main-colors-icons-on-color);		/* Cor de preenchimento interno */
+		stroke: 		var(--theme-main-colors-icons-on-color);		/* Cor da borda/traço */
+		stroke-width: 	0px;											/* Espessura do traço */
+	}
+
+	/* Estado: Active (Pressionado) */
+	.component-button-ghost:active::before {
+		background-color:	var(--theme-main-colors-actions-ghost-active);
+	}
+
+	/* Estado: Focus (Acessibilidade via Teclado / Focus Ring) */
+	.component-button-ghost:focus-visible {
+		background-color: var(--theme-main-colors-actions-ghost-disable); /* Cor do preenchimento no hover */
+		color:				var(--theme-main-colors-text-on-color);
+		outline: 			none;
+		box-shadow: 		var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread-line) white, var(--theme-effects-styles-focus-focus-ring-x) var(--theme-effects-styles-focus-focus-ring-y) var(--theme-effects-styles-focus-focus-ring-blur) var(--theme-effects-styles-focus-focus-ring-spread) var(--theme-main-colors-actions-primary-focus-ring);
+	}
+	.component-button-ghost:focus-visible::before {
+		background-color:	var(--theme-main-colors-actions-ghost-focus);
+	}
+
+	/* Estado: Disabled (Desativado) */
+	.component-button-ghost:disabled,
+	.component-button-ghost-disabled,
+	.component-button-ghost-disabled:hover,
+	.component-button-ghost-disabled:active,
+	.component-button-ghost-disabled:focus-visible,
+	.component-button-ghost-disabled svg,
+	.component-button-ghost-disabled:hover svg,
+	.component-button-ghost-disabled:active svg{
+		background-color: 	var(--theme-main-colors-actions-ghost-disable);
+		border-color:		var(--theme-main-colors-actions-ghost-disable);
+		color: 				var(--theme-main-colors-text-emphasis-disable);
+		cursor: 			not-allowed;
+		box-shadow: 		none;
+		transform: 			none;
+		gap: 				0px;
+		fill: 				var(--theme-main-colors-text-emphasis-disable);		/* Cor de preenchimento interno */
+		
+	}
+
+	.component-button-ghost:disabled::before,
+	.component-button-ghost-disabled::before, 
+	.component-button-ghost-disabled:hover::before,
+	.component-button-ghost-disabled:active::before,
+	.component-button-ghost-disabled:focus-visible::before,
+	.component-button-ghost-disabled svg{
+		display: none;
+		
+	}
+	
+	/******************* FIM Primary button **********************/ 
+
+
+	/*
+	.component-button-ghost{
+			transition-duration: 0.5s ease-in-out;
+			box-shadow: inset 0 0 0 0px transparent;
+	}
+	.component-button-ghost:hover{
+			box-shadow: inset 500px 0 0 0px blue;
+	}*/
+	/*.component-button-ghost,
+	.component-button-ghost:hover {
+		overflow: hidden !important;
+	}*/
+
+
+}
+

@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+	<html lang="pt-BR">
+		<head>
+			<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<title>Meu Design System</title>
+
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+			<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+			<link href="https://fonts.googleapis.com/css2?family=Lilex:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+			<!-- swipper -->
+			<!-- Link Swiper's CSS -->
+    		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+			<!-- fim swipper -->
+
+			<!-- Importação dos arquivos CSS -->
+			<link rel="stylesheet" href="./css/index.css">
+			
+			<!-- Executa antes da renderização para evitar flash do tema claro -->
+    		<script src="./js/theme-init.js"></script>
+
+		</head>
+
+		<body class="layout-body-viewport">
+
+			<!-- topo -->
+			<section class="layout-component-top-bar">
+				<div class="text-align-center">
+					<img src="assets/images/logo-topo.png" width="48" height="48" style="margin: auto;">
+				</div>
+			</section>
+
+			<!-- conteúdo -->
+			<section class="layout-wrapper-content">
+
+				<!-- nav bar side-->
+				<div class="component-navbar" >
+
+					<div class="component-navbar-wrapper">
+
+						<!-- HOME - Icon Button Ghost -->
+						<a href="./index.html" target="_self" class="body-lg component-icon-button component-icon-button-ghost component-icon-button-2xl rounded-2xl">
+							
+							<svg class="component-icon-button-svg-default" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M5.9998 19.0002H9.8998V13.1502H14.0998V19.0002H17.9998V10.0002L11.9998 5.4502L5.9998 10.0002V19.0002ZM5.2998 19.7002V9.6502L11.9998 4.5752L18.6998 9.6502V19.7002H13.3998V13.8502H10.5998V19.7002H5.2998Z" fill="white"/>
+							</svg>
+							<svg  class="component-icon-button-svg-hover" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M5.2998 19.7002V9.6502L11.9998 4.5752L18.6998 9.6502V19.7002H13.7498V13.5002H10.2498V19.7002H5.2998Z" fill="white"/>
+							</svg>
+						</a>
+
+						<!-- -->
+						<!-- Sevice design - Icon Button Ghost -->			
+						<a href="./projetos-pessoais.html" target="_self" class="body-lg component-icon-button component-icon-button-ghost component-icon-button-ghost-active-page component-icon-button-2xl rounded-2xl" aria-current="page">
+							
+							
+							<svg class="component-icon-button-svg-default" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M9.19981 11.9999L11.5248 9.6749L9.27481 7.4249L8.0998 8.5999L7.5998 8.0999L8.77481 6.9249L6.57481 4.7249L4.2498 7.0499L9.19981 11.9999ZM16.9248 19.7249L19.2498 17.3999L17.0498 15.1999L15.8748 16.3749L15.3748 15.8749L16.5498 14.6999L14.3248 12.4749L11.9998 14.7999L16.9248 19.7249ZM7.1248 19.6999H4.2998V16.8749L8.69981 12.4749L3.2998 7.0499L6.57481 3.7749L12.0248 9.1999L16.6998 4.5249C16.7831 4.44157 16.8665 4.38324 16.9498 4.3499C17.0331 4.31657 17.1248 4.2999 17.2248 4.2999C17.3248 4.2999 17.4165 4.31657 17.4998 4.3499C17.5831 4.38324 17.6665 4.44157 17.7498 4.5249L19.4748 6.3249C19.5581 6.40824 19.6123 6.49157 19.6373 6.5749C19.6623 6.65824 19.6748 6.7499 19.6748 6.8499C19.6748 6.9499 19.6623 7.0374 19.6373 7.1124C19.6123 7.1874 19.5581 7.26657 19.4748 7.3499L14.8498 11.9999L20.2248 17.4249L16.9498 20.6999L11.5248 15.2999L7.1248 19.6999ZM4.9998 18.9999H6.82481L16.6498 9.1749L14.8248 7.3499L4.9998 17.1749V18.9999ZM15.7498 8.2499L14.8248 7.3499L16.6498 9.1749L15.7498 8.2499Z" fill="white"/>
+							</svg>
+
+							<svg  class="component-icon-button-svg-hover" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M9.19981 11.9999L11.5248 9.6749L9.27481 7.4249L8.0998 8.5999L7.5998 8.0999L8.77481 6.9249L6.57481 4.7249L4.2498 7.0499L9.19981 11.9999ZM16.9248 19.7249L19.2498 17.3999L17.0498 15.1999L15.8748 16.3749L15.3748 15.8749L16.5498 14.6999L14.3248 12.4749L11.9998 14.7999L16.9248 19.7249ZM15.3248 6.8499L17.1498 8.6749L18.9998 6.8249L17.1748 4.9999L15.3248 6.8499ZM7.1248 19.6999H4.2998V16.8749L8.69981 12.4749L3.2998 7.0499L6.57481 3.7749L12.0248 9.1999L16.6998 4.5249C16.7831 4.44157 16.8665 4.38324 16.9498 4.3499C17.0331 4.31657 17.1248 4.2999 17.2248 4.2999C17.3248 4.2999 17.4165 4.31657 17.4998 4.3499C17.5831 4.38324 17.6665 4.44157 17.7498 4.5249L19.4748 6.3249C19.5581 6.40824 19.6123 6.49157 19.6373 6.5749C19.6623 6.65824 19.6748 6.7499 19.6748 6.8499C19.6748 6.9499 19.6623 7.0374 19.6373 7.1124C19.6123 7.1874 19.5581 7.26657 19.4748 7.3499L14.8498 11.9999L20.2248 17.4249L16.9498 20.6999L11.5248 15.2999L7.1248 19.6999Z" fill="white"/>
+							</svg>
+						</a>
+
+						<!-- -->
+						<!-- Work - Icon Button Ghost -->
+						<a href="./trabalhos.html" target="_self" class="body-lg component-icon-button component-icon-button-ghost component-icon-button-2xl rounded-2xl">
+							
+							<svg class="component-icon-button-svg-default" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M4.7998 19.7001C4.36647 19.7001 4.00814 19.5584 3.7248 19.2751C3.44147 18.9918 3.2998 18.6334 3.2998 18.2001V8.8001C3.2998 8.36676 3.44147 8.00843 3.7248 7.7251C4.00814 7.44176 4.36647 7.3001 4.7998 7.3001H9.2998V6.1001C9.2998 5.66676 9.44147 5.30843 9.7248 5.0251C10.0081 4.74176 10.3665 4.6001 10.7998 4.6001H13.1998C13.6331 4.6001 13.9915 4.74176 14.2748 5.0251C14.5581 5.30843 14.6998 5.66676 14.6998 6.1001V7.3001H19.1998C19.6331 7.3001 19.9915 7.44176 20.2748 7.7251C20.5581 8.00843 20.6998 8.36676 20.6998 8.8001V18.2001C20.6998 18.6334 20.5581 18.9918 20.2748 19.2751C19.9915 19.5584 19.6331 19.7001 19.1998 19.7001H4.7998ZM4.7998 19.0001H19.1998C19.3998 19.0001 19.5831 18.9168 19.7498 18.7501C19.9165 18.5834 19.9998 18.4001 19.9998 18.2001V8.8001C19.9998 8.6001 19.9165 8.41676 19.7498 8.2501C19.5831 8.08343 19.3998 8.0001 19.1998 8.0001H4.7998C4.5998 8.0001 4.41647 8.08343 4.2498 8.2501C4.08314 8.41676 3.9998 8.6001 3.9998 8.8001V18.2001C3.9998 18.4001 4.08314 18.5834 4.2498 18.7501C4.41647 18.9168 4.5998 19.0001 4.7998 19.0001ZM9.9998 7.3001H13.9998V6.1001C13.9998 5.9001 13.9165 5.71676 13.7498 5.5501C13.5831 5.38343 13.3998 5.3001 13.1998 5.3001H10.7998C10.5998 5.3001 10.4165 5.38343 10.2498 5.5501C10.0831 5.71676 9.9998 5.9001 9.9998 6.1001V7.3001Z" fill="white"/>
+							</svg>
+							<svg  class="component-icon-button-svg-hover" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M4.7998 19.7001C4.36647 19.7001 4.00814 19.5584 3.7248 19.2751C3.44147 18.9918 3.2998 18.6334 3.2998 18.2001V8.8001C3.2998 8.36676 3.44147 8.00843 3.7248 7.7251C4.00814 7.44176 4.36647 7.3001 4.7998 7.3001H9.2998V6.1001C9.2998 5.66676 9.44147 5.30843 9.7248 5.0251C10.0081 4.74176 10.3665 4.6001 10.7998 4.6001H13.1998C13.6331 4.6001 13.9915 4.74176 14.2748 5.0251C14.5581 5.30843 14.6998 5.66676 14.6998 6.1001V7.3001H19.1998C19.6331 7.3001 19.9915 7.44176 20.2748 7.7251C20.5581 8.00843 20.6998 8.36676 20.6998 8.8001V18.2001C20.6998 18.6334 20.5581 18.9918 20.2748 19.2751C19.9915 19.5584 19.6331 19.7001 19.1998 19.7001H4.7998ZM9.9998 7.3001H13.9998V6.1001C13.9998 5.9001 13.9165 5.71676 13.7498 5.5501C13.5831 5.38343 13.3998 5.3001 13.1998 5.3001H10.7998C10.5998 5.3001 10.4165 5.38343 10.2498 5.5501C10.0831 5.71676 9.9998 5.9001 9.9998 6.1001V7.3001Z" fill="white"/>
+							</svg>
+						</a>
+
+						<!-- -->
+						<!-- Person - Icon Button Ghost -->
+						<a href="./sobre.html" target="_self" class="body-lg component-icon-button component-icon-button-ghost component-icon-button-2xl rounded-2xl">
+							
+							<svg class="component-icon-button-svg-default" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M10.0873 10.4125C9.5623 9.88755 9.2998 9.25005 9.2998 8.50005C9.2998 7.75005 9.5623 7.11255 10.0873 6.58755C10.6123 6.06255 11.2498 5.80005 11.9998 5.80005C12.7498 5.80005 13.3873 6.06255 13.9123 6.58755C14.4373 7.11255 14.6998 7.75005 14.6998 8.50005C14.6998 9.25005 14.4373 9.88755 13.9123 10.4125C13.3873 10.9375 12.7498 11.2 11.9998 11.2C11.2498 11.2 10.6123 10.9375 10.0873 10.4125ZM5.2998 18.2V16.9C5.2998 16.5334 5.4123 16.1875 5.6373 15.8625C5.8623 15.5375 6.16647 15.2834 6.5498 15.1C7.46647 14.6667 8.37897 14.3417 9.2873 14.125C10.1956 13.9084 11.0998 13.8 11.9998 13.8C12.8998 13.8 13.804 13.9084 14.7123 14.125C15.6206 14.3417 16.5331 14.6667 17.4498 15.1C17.8331 15.2834 18.1373 15.5375 18.3623 15.8625C18.5873 16.1875 18.6998 16.5334 18.6998 16.9V18.2H5.2998ZM5.9998 17.5H17.9998V16.9C17.9998 16.6667 17.9206 16.4459 17.7623 16.2375C17.604 16.0292 17.3831 15.85 17.0998 15.7C16.2998 15.3167 15.4691 15.0209 14.6076 14.8125C13.7462 14.6042 12.877 14.5 11.9998 14.5C11.1226 14.5 10.2534 14.6042 9.39206 14.8125C8.53055 15.0209 7.6998 15.3167 6.8998 15.7C6.61647 15.85 6.39564 16.0292 6.2373 16.2375C6.07897 16.4459 5.9998 16.6667 5.9998 16.9V17.5ZM13.4123 9.91255C13.804 9.52088 13.9998 9.05005 13.9998 8.50005C13.9998 7.95005 13.804 7.47922 13.4123 7.08755C13.0206 6.69588 12.5498 6.50005 11.9998 6.50005C11.4498 6.50005 10.979 6.69588 10.5873 7.08755C10.1956 7.47922 9.9998 7.95005 9.9998 8.50005C9.9998 9.05005 10.1956 9.52088 10.5873 9.91255C10.979 10.3042 11.4498 10.5 11.9998 10.5C12.5498 10.5 13.0206 10.3042 13.4123 9.91255Z" fill="white"/>
+							</svg>
+							<svg  class="component-icon-button-svg-hover" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M10.0873 10.4125C9.5623 9.88755 9.2998 9.25005 9.2998 8.50005C9.2998 7.75005 9.5623 7.11255 10.0873 6.58755C10.6123 6.06255 11.2498 5.80005 11.9998 5.80005C12.7498 5.80005 13.3873 6.06255 13.9123 6.58755C14.4373 7.11255 14.6998 7.75005 14.6998 8.50005C14.6998 9.25005 14.4373 9.88755 13.9123 10.4125C13.3873 10.9375 12.7498 11.2 11.9998 11.2C11.2498 11.2 10.6123 10.9375 10.0873 10.4125ZM5.2998 18.2V16.9C5.2998 16.5334 5.4123 16.1875 5.6373 15.8625C5.8623 15.5375 6.16647 15.2834 6.5498 15.1C7.46647 14.6667 8.37897 14.3417 9.2873 14.125C10.1956 13.9084 11.0998 13.8 11.9998 13.8C12.8998 13.8 13.804 13.9084 14.7123 14.125C15.6206 14.3417 16.5331 14.6667 17.4498 15.1C17.8331 15.2834 18.1373 15.5375 18.3623 15.8625C18.5873 16.1875 18.6998 16.5334 18.6998 16.9V18.2H5.2998Z" fill="white"/>
+							</svg>
+						</a>
+
+						<!-- -->
+						<!-- Light and Dark mode - Icon Button Ghost -->
+						<a href="#" id="toggle-theme"  target="_self" class="body-lg component-icon-button component-icon-button-ghost component-icon-button-2xl rounded-2xl">
+							
+							<svg class="component-icon-button-svg-default" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12.075 19.7C9.93617 19.7 8.11808 18.9515 6.62075 17.4543C5.12358 15.957 4.375 14.1389 4.375 12C4.375 10.1167 4.97083 8.47088 6.1625 7.06255C7.35417 5.65422 8.84167 4.77505 10.625 4.42505C10.3917 4.89172 10.2083 5.38338 10.075 5.90005C9.94167 6.41672 9.875 6.95005 9.875 7.50005C9.875 9.36122 10.5264 10.9431 11.8293 12.2458C13.1319 13.5486 14.7138 14.2 16.575 14.2C17.125 14.2 17.6583 14.1334 18.175 14C18.6917 13.8667 19.175 13.6834 19.625 13.45C19.2917 15.2334 18.4208 16.7209 17.0125 17.9125C15.6042 19.1042 13.9583 19.7 12.075 19.7ZM12.075 19C13.5417 19 14.8583 18.5959 16.025 17.7875C17.1917 16.9792 18.0417 15.925 18.575 14.625C18.2417 14.7084 17.9083 14.775 17.575 14.825C17.2417 14.875 16.9083 14.9 16.575 14.9C14.525 14.9 12.7792 14.1792 11.3375 12.7375C9.89583 11.2959 9.175 9.55005 9.175 7.50005C9.175 7.16672 9.2 6.83338 9.25 6.50005C9.3 6.16672 9.36667 5.83338 9.45 5.50005C8.15 6.03338 7.09583 6.88338 6.2875 8.05005C5.47917 9.21672 5.075 10.5334 5.075 12C5.075 13.9334 5.75833 15.5834 7.125 16.95C8.49167 18.3167 10.1417 19 12.075 19Z" fill="white"/>
+							</svg>
+							<svg  class="component-icon-button-svg-hover" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M12.075 19.7C9.93617 19.7 8.11808 18.9515 6.62075 17.4543C5.12358 15.957 4.375 14.1389 4.375 12C4.375 10.1167 4.97083 8.47088 6.1625 7.06255C7.35417 5.65422 8.84167 4.77505 10.625 4.42505C10.3917 4.89172 10.2083 5.38338 10.075 5.90005C9.94167 6.41672 9.875 6.95005 9.875 7.50005C9.875 9.36122 10.5264 10.9431 11.8293 12.2458C13.1319 13.5486 14.7138 14.2 16.575 14.2C17.125 14.2 17.6583 14.1334 18.175 14C18.6917 13.8667 19.175 13.6834 19.625 13.45C19.2917 15.2334 18.4208 16.7209 17.0125 17.9125C15.6042 19.1042 13.9583 19.7 12.075 19.7Z" fill="white"/>
+							</svg>
+						</a>
+
+						<!-- -->
+ 					</div>
+
+					<!-- -->
+				</div>
+				<!-- fim nav bar side-->
+
+				<!-- main content -->
+				<div class="layout-main-content">
+  
+					<!-- section project -->
+					<div class="component-section-project-template">
+
+						<!-- section project description (column 1)   -->
+						<div class="component-section-project-description">
+
+							<div class="component-section-project-description-hero">
+								<!-- TITLE -->
+								<div class="component-section-project-description-breadcrumb">
+									<div>
+										<a class="body-sm body-pill">Projetos Pessoais</a>
+										<a class="body-sm body-pill-holographic animation-background-holografico-3"><strong>Game Design</strong></a>
+									</div>
+									<h1 class="headline-lg">Lorem ipsum dolor sit amet</h1>	
+								</div>
+								<!-- FIM TITLE -->
+
+								<!-- ########################################################### -->
+								<!-- component galeria de imagem -->
+								<div class="component-section-project-description-image-gallery">
+									<!-- wrapper -->
+									<div class="component-section-project-description-image-gallery-wrapper">
+										<!-- carrossel galeria de imagem / slider -->
+										<div class="swiper mySwiper2">
+											<div class="swiper-wrapper">
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-01.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-02.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-03.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-04.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-05.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-06.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-07.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-08.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-09.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-10.png" /></div>
+											</div>
+
+											<!-- If we need pagination 
+											<div class="swiper-pagination"></div>
+											-->
+
+											<!-- If we need navigation buttons -->
+											<div class="swiper-button-prev"></div>
+											<div class="swiper-button-next"></div>
+										</div>
+										<!-- fim carrossel galeria de imagem / slider -->
+										
+										<!-- carrossel thumbs de imagem / slider thumb -->
+										<div thumbsSlider="" class="swiper mySwiper">
+											<div class="swiper-wrapper">
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-01.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-02.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-03.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-04.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-05.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-06.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-07.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-08.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-09.png" /></div>
+												<div class="swiper-slide"><img src="./assets/images/swiper/swiper-image-10.png" /></div>
+											</div>
+
+											<!-- If we need scrollbar -->
+											<div class="swiper-scrollbar"></div>
+										</div>
+										<!-- fim carrossel thumbs de imagem / slider thumb -->
+
+									</div>
+									<!-- wrapper -->
+								</div>
+								<!-- fim galeria de imagem -->
+								<!-- ########################################################### -->
+
+								<!-- text description -->
+								<div  class="component-section-project-description-text">
+									<h2 class="title-md">Lorem ipsum dolor sit amet teste</h2>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+								</div>
+								<!-- fim text description -->
+							</div>
+
+
+							<!-- highlight banner -->
+							<div  class="component-section-project-description-highlight-main">
+
+								<!-- highlight banner item -->
+								<div  class="component-section-project-description-highlight-card  animation-background-holografico-1">
+									<div>
+										<h2 class="title-md">Lorem ipsum dolor sit amet</h2>
+										<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adi</p>
+									</div>
+
+									<!-- Button Primary -->
+									<a href="#" target="_blank" class="body-lg component-button component-button-primary component-button-md rounded-full">
+										<!--<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>-->
+										Button Primary Large 
+										<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>
+									</a>
+
+								</div>
+								<!-- fim highlight banner item -->
+
+								<!-- highlight banner item -->
+								<div  class="component-section-project-description-highlight-card  animation-background-holografico-1">
+									<div>
+										<h2 class="title-md">Lorem ipsum dolor sit amet</h2>
+										<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adi</p>
+									</div>
+
+									<!-- Button Primary -->
+									<a href="#" target="_blank" class="body-lg component-button component-button-primary component-button-md rounded-full">
+										<!--<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>-->
+										Button Primary Large 
+										<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>
+									</a>
+
+								</div>
+								<!-- fim highlight banner item -->
+
+							</div>
+							<!-- highlight banner -->
+
+
+							<!-- text description -->
+							<div  class="component-section-project-description-text">
+								<h2 class="title-md">Lorem ipsum dolor sit amet</h2>
+								<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+							</div>
+							<!-- fim text description -->
+
+
+							<!-- full pill title  -->
+							<div  class="component-section-project-description-full-pill text-align-center  animation-background-holografico-1">
+								<h2 class="monospaced-md">Lorem ipsum dolor sit amet</h2>
+							</div>
+							<!-- fim full pill title  -->
+
+							<!-- text description 2 columns-->
+							<div  class="component-section-project-description-text-2-columns">
+								<div class="component-section-project-description-text-2-columns-left">
+									<h2 class="title-md">Do UX até a implementação</h2>	
+								</div>
+
+								<div class="component-section-project-description-text-2-columns-right">
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+								</div>								
+							</div>
+							<!-- fim text description 2 columns-->
+
+							<!-- text description 2 columns-->
+							<div  class="component-section-project-description-text-2-columns">
+								<div class="component-section-project-description-text-2-columns-left">
+									<h2 class="title-md">Experiências / Carreira</h2>	
+								</div>
+
+								<div class="component-section-project-description-text-2-columns-right">
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+								</div>								
+							</div>
+							<!-- fim text description 2 columns-->
+
+							<!-- text description 2 columns-->
+							<div  class="component-section-project-description-text-2-columns">
+								<div class="component-section-project-description-text-2-columns-left">
+									<h2 class="title-md">Hoje</h2>	
+								</div>
+
+								<div class="component-section-project-description-text-2-columns-right">
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+								</div>								
+							</div>
+							<!-- fim text description 2 columns-->
+
+							<!-- resumo habilidades e ferramentas -->
+							<div  class="component-section-project-description-board-pill">
+								
+								<!-- resumo habilidades e ferramentas lista -->
+								<div  class="component-section-project-description-board-pill-main">
+									<h2 class="title-md">Habilidades</h2>	
+									<div class="component-section-project-description-board-pill-list">
+										
+											<p class="body-pill body-sm">UX Design</p>
+											<p class="body-pill body-sm">UI Design</p>
+											<p class="body-pill body-sm">Design System</p>
+											<p class="body-pill body-sm">Web Design</p>
+											<p class="body-pill body-sm">Programação</p>
+											<p class="body-pill body-sm">Prototipagem</p>
+											<p class="body-pill body-sm">Identidade Visual</p>
+											<p class="body-pill body-sm">Direção de arte</p>
+											<p class="body-pill body-sm">Motion Design</p>
+											<p class="body-pill body-sm">Ilustração</p>
+										
+									</div>
+
+								</div>
+								<!-- fim resumo habilidades e ferramentas lista -->
+
+								<!-- resumo habilidades e ferramentas lista -->
+								<div  class="component-section-project-description-board-pill-main">
+									<h2 class="title-md">Ferramentas</h2>	
+									<div class="component-section-project-description-board-pill-list">
+										<p class="body-pill body-sm">UX Design</p>
+											<p class="body-pill body-sm">UI Design</p>
+											<p class="body-pill body-sm">Design System</p>
+											<p class="body-pill body-sm">Web Design</p>
+											<p class="body-pill body-sm">Programação</p>
+											<p class="body-pill body-sm">Prototipagem</p>
+											<p class="body-pill body-sm">Identidade Visual</p>
+											<p class="body-pill body-sm">Direção de arte</p>
+											<p class="body-pill body-sm">Motion Design</p>
+											<p class="body-pill body-sm">Ilustração</p>
+									</div>
+
+								</div>
+								<!-- fim resumo habilidades e ferramentas lista-->
+							</div>
+							<!-- fim resumo habilidades e ferramentas -->
+
+							<!-- text description 2 columns-->
+							<div  class="component-section-project-description-text-2-columns">
+								<div class="component-section-project-description-text-2-columns-left">
+									<h2 class="title-md">Além do trabalho / Projetos pessoais</h2>	
+								</div>
+
+								<div class="component-section-project-description-text-2-columns-right">
+									<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+									
+								</div>								
+							</div>
+							<!-- fim text description 2 columns-->
+
+							<!-- slider thumbs -->
+							<div  class="component-section-project-description-thumbs">
+
+								<div  class="component-section-project-description-thumbs-wrapper">
+									<img src="./assets/images/background-thumb.png" width="192" height="192">
+									<img src="./assets/images/background-thumb.png" width="192" height="192">
+									<img src="./assets/images/background-thumb.png" width="192" height="192">
+								</div>
+
+							</div>
+							<!--fim slider thumbs -->
+
+							<!-- text description 2 columns-->
+							<div  class="component-section-signature">
+								<h2 class="headline-lg">Vamos trabalhar juntos</h2>
+								<div class="component-section-signature-links">
+									
+									<!-- Button Primary -->
+									<a href="#" target="_blank" class="body-md component-button component-button-ghost component-button-md rounded-full">
+										<!--<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>-->
+										contato@email.com.br
+										<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>
+									</a>
+
+									<!-- Button Primary -->
+									<a href="#" target="_blank" class="body-md component-button component-button-ghost component-button-md rounded-full">
+										<!--<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>-->
+										LinkedIn
+										<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>
+									</a>
+
+									<!-- Button Primary -->
+									<a href="#" target="_blank" class="body-md component-button component-button-ghost component-button-md rounded-full">
+										<!--<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>-->
+										Behance
+										<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" > <path d="M6.4 18L5 16.6L14.6 7H6V5H18V17H16V8.4L6.4 18Z"/> </svg>
+									</a>
+								</div>							
+							</div>
+							<!-- fim text description 2 columns-->
+
+						</div>
+						<!-- fim section project description (column 1)  -->
+
+
+						<!-- section project resume (column 2)-->
+						<div class="component-section-project-resume"> 
+							
+							
+							<!-- section main resume -->
+							<div class="component-section-project-resume-main-description  animation-background-holografico-1">
+								<h2 class="title-lg">RPG Maker Games</h2> 
+								<p class="body-sm">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ut nisl sed dolor tristique pharetra. Nam aliquet pellentesque egestas. Nam facilisis placerat fermentum. Morbi placerat odio enim, sollicitudin ultricies quam euismod sed. Pellentesque quis erat at leo congue malesuada ac a lorem. Mauris porttitor a metus vitae cursus. Integer tincidunt auctor turpis, a malesuada risus tempus a. Pellentesque hendrerit metus erat, id mollis mauris rhoncus vitae.</p>
+								<h3 class="title-md">Marcadores:</h3>
+								<div>
+									<a class="body-sm caption-pill">Game design</a>
+									<a class="body-sm caption-pill">Ilustração</a>
+									<a class="body-sm caption-pill">Pixel art</a>
+								</div>
+							</div>
+							<!-- fim section main resume -->
+
+							<!-- time to beat-->
+							<div class="component-section-project-resume-big-numbers">
+								<h2 class="title-md component-section-project-resume-big-numbers-title">Time to beat</h2> 
+								<div class="component-section-project-resume-big-numbers-list">
+									
+									<div class="component-section-project-resume-big-numbers-card">
+										<p class="body-lg">XXhs</p>
+										<p class="body-sm">XXhs</p>
+									</div>
+									
+									<div class="component-section-project-resume-big-numbers-card">
+										<p class="body-lg">XXhs</p>
+										<p class="body-sm">XXhs</p>
+									</div>
+
+									<div class="component-section-project-resume-big-numbers-card">
+										<p class="body-lg">XXhs</p>
+										<p class="body-sm">XXhs</p>
+									</div>
+								</div>
+							</div>
+							<!-- fim time to beat-->
+
+
+							<!-- detalhes / créditos / ferramentas -->
+							<div class="component-section-project-resume-details">
+								<h2 class="title-md">Detalhes/Créditos/Ferramentas</h2> 
+								
+								<div class="component-section-project-resume-details-content">
+									<h3 class="body-sm component-section-project-resume-details-subtitle">Direção de arte</h3>
+									<div>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+									</div>
+								</div>
+
+								<hr>
+
+								<div class="component-section-project-resume-details-content">
+									<h3 class="body-sm component-section-project-resume-details-subtitle">Direção de arte</h3>
+									<div>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+										<p class="body-sm">Lorem ipsum dolor sit amet</p>
+									</div>
+								</div>
+
+							</div>
+							<!-- fim detalhes / créditos / ferramentas -->
+
+							<!-- projetos relacionados-->
+							<div class="component-section-project-resume-related-projects">
+								<h2 class="title-md">Projetos Relacionados</h2> 
+								<div class="component-section-project-resume-related-projects-cards">
+									<!-- project card item -->
+									<article class="component-project-cards-item">
+
+										<div class="component-project-cards-item-bg-wrapper">
+											<img src="./assets/images/background-card-1.png" alt="RPG Maker Games" class="component-project-cards-item-bg" />
+										</div>
+										
+										<div class="component-project-cards-item-icon-button"></div>
+
+										<p class="body-md">
+											<a href="#bb" class="component-project-cards-item-card-link body-md">outro gatoooo</a>
+										</p>
+
+										<div class="holographic-border-animation"></div>
+									</article>
+									<!-- fim project card item -->
+
+									<!-- project card item -->
+									<article class="component-project-cards-item">
+
+										<div class="component-project-cards-item-bg-wrapper">
+											<img src="./assets/images/background-card-2.png" alt="RPG Maker Games" class="component-project-cards-item-bg" />
+										</div>
+										
+										<div class="component-project-cards-item-icon-button"></div>
+
+										<p class="body-md">
+											<a href="#bb" class="component-project-cards-item-card-link body-md">outro gatoooo</a>
+										</p>
+
+										<div class="holographic-border-animation"></div>
+									</article>
+									<!-- fim project card item -->
+
+									<!-- project card item -->
+									<article class="component-project-cards-item">
+
+										<div class="component-project-cards-item-bg-wrapper">
+											<img src="./assets/images/background-card-3.png" alt="RPG Maker Games" class="component-project-cards-item-bg" />
+										</div>
+										
+										<div class="component-project-cards-item-icon-button"></div>
+
+										<p class="body-md">
+											<a href="#bb" class="component-project-cards-item-card-link body-md">outro gatoooo</a>
+										</p>
+
+										<div class="holographic-border-animation"></div>
+									</article>
+									<!-- fim project card item -->
+
+									<!-- project card item -->
+									<article class="component-project-cards-item">
+
+										<div class="component-project-cards-item-bg-wrapper">
+											<img src="./assets/images/background-card-4.png" alt="RPG Maker Games" class="component-project-cards-item-bg" />
+										</div>
+										
+										<div class="component-project-cards-item-icon-button"> </div>
+
+										<p class="body-md">
+											<a href="#bb" class="component-project-cards-item-card-link body-md">outro gatoooo</a>
+										</p>
+
+										<div class="holographic-border-animation"></div>
+									</article>
+									<!-- fim project card item -->
+
+									<!-- project card item -->
+									<article class="component-project-cards-item">
+
+										<div class="component-project-cards-item-bg-wrapper">
+											<img src="./assets/images/background-card-5.png" alt="RPG Maker Games" class="component-project-cards-item-bg" />
+										</div>
+										
+										<div class="component-project-cards-item-icon-button"> </div>
+
+										<p class="body-md">
+											<a href="#bb" class="component-project-cards-item-card-link body-md">outro gatoooo</a>
+										</p>
+
+										<div class="holographic-border-animation"></div>
+									</article>
+									<!-- fim project card item -->
+
+									<!-- project card item -->
+									<article class="component-project-cards-item">
+
+										<div class="component-project-cards-item-bg-wrapper">
+											<img src="./assets/images/background-card-6.png" alt="RPG Maker Games" class="component-project-cards-item-bg" />
+										</div>
+										
+										<div class="component-project-cards-item-icon-button"> </div>
+
+										<p class="body-md">
+											<a href="#bb" class="component-project-cards-item-card-link body-md">outro gatoooo</a>
+										</p>
+
+										<div class="holographic-border-animation"></div>
+									</article>
+									<!-- fim project card item -->
+								</div>
+							</div>
+							<!-- fim projetos relacionados-->
+
+							
+
+						</div>
+						<!-- fim section project resume (column 2) -->
+
+						
+
+					</div><!-- fim section project -->
+
+
+					
+
+				</div>
+				<!-- fim main content -->
+
+			 </section>
+			 <!-- fim conteúdo -->
+
+		</body>
+
+		<!-- Executa antes da renderização para evitar flash do tema claro -->
+    	<script src="./js/theme-change.js"></script>
+
+
+
+		 <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper('.mySwiper', {
+	  //const swiper = new Swiper('.swiper', {
+		// Optional parameters
+  		direction: 'horizontal',
+  		//loop: true,
+
+        spaceBetween: 10,
+        slidesPerView: 4,
+        freeMode: true,
+        watchSlidesProgress: true,
+
+
+		 // If we need pagination
+		 /*
+		pagination: {
+			el: '.swiper-pagination',
+		},*/
+
+		// Navigation arrows
+		navigation: {
+			nextEl: '.swiper-button-next',
+			prevEl: '.swiper-button-prev',
+		},
+		
+		// And if we need scrollbar
+		scrollbar: {
+			el: '.mySwiper .swiper-scrollbar',
+			 	draggable: true,
+    			hide: false,
+		},
+
+      });
+
+      var swiper2 = new Swiper('.mySwiper2', {
+        spaceBetween: 10,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+
+        thumbs: {
+          swiper: swiper,
+        },
+
+      });
+    </script>
+
+
+
+</html>

@@ -1,0 +1,41 @@
+
+@layer components{
+	/* Estilo Base do Botão */
+	.component-navbar {
+		display:			flex;
+		flex-direction: 	column;
+		align-items:		center;
+		justify-content:	center;
+
+		height: 			100%;
+		max-height: 		860px;
+		
+		/*width: 				fit-content;*/
+
+		gap: 				var(--device-gap-group-md);
+
+		/* Consumindo os tokens semânticos de espaçamento e borda */
+		/*padding:			var(--device-padding-inset-2xl) calc(var(--device-padding-inset-2xl) * 1.5);*/
+
+		overflow: 			hidden; 
+
+		min-width: 			calc( var(--device-padding-inset-2xl) * 4 );
+	}/*fim*/
+
+	.component-navbar-wrapper{
+		position: 				fixed;
+		display: 				flex;
+
+		flex-direction: 		column;
+		flex: 					fit-content;
+		align-items:			center;
+		justify-content:		center;
+
+		gap: 					var(--device-gap-group-md);
+
+		width: 					auto;
+
+	}/*fim*/
+
+}/*fim layer components*/
+
