@@ -5,7 +5,9 @@
 		flex-grow: 			1;
 		display: 			flex;
 		flex-direction: 	column;
-		max-height: 		840px;
+		
+		height:				calc( 100vh - ( var(--device-logo-height) + ( var(--device-padding-inset-lg) * 2 ) ) );;
+		max-height: 		890px;
 	}
 
 	.component-hero-content{

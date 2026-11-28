@@ -49,3 +49,8 @@ Exemplo:
 
 
 
+/*Aplica correções para evitar quebras no layout */
+@import './devices/breakpoints.css';
+
+
+

@@ -10,6 +10,13 @@
 		--scale-size-text-margin : 		0;
 
 		/************************************************************************/
+		/**************************** LOGO **************************************/
+		/************************************************************************/
+
+		--device-logo-width : 	calc( var(--48) * var(--scale-size) );
+		--device-logo-height : 	calc( var(--48) * var(--scale-size) );
+
+		/************************************************************************/
 		/************************** SPACING *************************************/
 		/************************************************************************/
 
@@ -230,9 +237,21 @@
 		/************************************************************************/
 
 		--scale-size : 					0.65;
-		--scale-size-text-title : 		0.65;
+		--scale-size-text-title : 		0.63;
 		--scale-size-text-body : 		0.9;
 		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/**************************** LOGO **************************************/
+		/************************************************************************/
+
+		/*
+		--device-logo-width : 	calc( var(--48) * var(--scale-size) );
+		--device-logo-height : 	calc( var(--48) * var(--scale-size) );
+		*/
+
+		--device-logo-width : 	var(--48);
+		--device-logo-height : 	var(--48);
 
 		/************************************************************************/
 		/************************** SPACING *************************************/
@@ -347,13 +366,14 @@
 		--device-border-size-2xl: 	var(--border-size-8);
 
 		/************************ BORDER RADIUS ************************************/
-		--device-border-radius-none: 	var(--border-radius-0);
-		--device-border-radius-sm: 		var(--border-radius-4);
-		--device-border-radius-md: 		var(--border-radius-8);
-		--device-border-radius-lg: 		var(--border-radius-12);
-		--device-border-radius-xl: 		var(--border-radius-16);
-		--device-border-radius-2xl:		var(--border-radius-32);
-		--device-border-radius-full: 	var(--border-radius-999);
+		--device-border-radius-none: 	calc( var(--border-radius-0)	* var(--scale-size) ); 
+		--device-border-radius-sm: 		calc( var(--border-radius-4)	* var(--scale-size) ); 
+		--device-border-radius-md: 		calc( var(--border-radius-8)	* var(--scale-size) ); 
+		--device-border-radius-lg: 		calc( var(--border-radius-12)	* var(--scale-size) ); 
+		--device-border-radius-xl: 		calc( var(--border-radius-16)	* var(--scale-size) ); 
+		--device-border-radius-2xl:		calc( var(--border-radius-32)	* var(--scale-size) ); 
+		--device-border-radius-full: 	calc( var(--border-radius-999)	* var(--scale-size) ); 
+
 
 
 		/*** display lg ***/
@@ -456,10 +476,22 @@
 		/****************** Multiplicadores de scala visual *********************/
 		/************************************************************************/
 
-		--scale-size : 					0.85;
-		--scale-size-text-title : 		0.75;
+		--scale-size : 					0.8;
+		--scale-size-text-title : 		0.7;
 		--scale-size-text-body : 		0.9;
 		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/**************************** LOGO **************************************/
+		/************************************************************************/
+
+		/*
+		--device-logo-width : 	calc( var(--48) * var(--scale-size) );
+		--device-logo-height : 	calc( var(--48) * var(--scale-size) );
+		*/
+
+		--device-logo-width : 	var(--48);
+		--device-logo-height : 	var(--48);
 
 		/************************************************************************/
 		/************************** SPACING *************************************/
@@ -574,13 +606,13 @@
 		--device-border-size-2xl: 	var(--border-size-8);
 
 		/************************ BORDER RADIUS ************************************/
-		--device-border-radius-none: 	var(--border-radius-0);
-		--device-border-radius-sm: 		var(--border-radius-4);
-		--device-border-radius-md: 		var(--border-radius-8);
-		--device-border-radius-lg: 		var(--border-radius-12);
-		--device-border-radius-xl: 		var(--border-radius-16);
-		--device-border-radius-2xl:		var(--border-radius-32);
-		--device-border-radius-full: 	var(--border-radius-999);
+		--device-border-radius-none: 	calc( var(--border-radius-0)	* var(--scale-size) ); 
+		--device-border-radius-sm: 		calc( var(--border-radius-4)	* var(--scale-size) ); 
+		--device-border-radius-md: 		calc( var(--border-radius-8)	* var(--scale-size) ); 
+		--device-border-radius-lg: 		calc( var(--border-radius-12)	* var(--scale-size) ); 
+		--device-border-radius-xl: 		calc( var(--border-radius-16)	* var(--scale-size) ); 
+		--device-border-radius-2xl:		calc( var(--border-radius-32)	* var(--scale-size) ); 
+		--device-border-radius-full: 	calc( var(--border-radius-999)	* var(--scale-size) ); 
 
 
 		/*** display lg ***/
@@ -669,6 +701,7 @@
 		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
 		
 	}/*end root*/
+
 }/*min-width: 1024px*/
 
 /************************************************************************************************************************************************/
@@ -682,10 +715,22 @@
 		/****************** Multiplicadores de scala visual *********************/
 		/************************************************************************/
 
-		--scale-size : 					0.9;
-		--scale-size-text-title : 		0.9;
-		--scale-size-text-body : 		0.9;
+		--scale-size : 					0.8;
+		--scale-size-text-title : 		0.8;
+		--scale-size-text-body : 		0.95;
 		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/**************************** LOGO **************************************/
+		/************************************************************************/
+
+		/*
+		--device-logo-width : 	calc( var(--48) * var(--scale-size) );
+		--device-logo-height : 	calc( var(--48) * var(--scale-size) );
+		*/
+
+		--device-logo-width : 	var(--48);
+		--device-logo-height : 	var(--48);
 
 		/************************************************************************/
 		/************************** SPACING *************************************/
@@ -800,13 +845,13 @@
 		--device-border-size-2xl: 	var(--border-size-8);
 
 		/************************ BORDER RADIUS ************************************/
-		--device-border-radius-none: 	var(--border-radius-0);
-		--device-border-radius-sm: 		var(--border-radius-4);
-		--device-border-radius-md: 		var(--border-radius-8);
-		--device-border-radius-lg: 		var(--border-radius-12);
-		--device-border-radius-xl: 		var(--border-radius-16);
-		--device-border-radius-2xl:		var(--border-radius-32);
-		--device-border-radius-full: 	var(--border-radius-999);
+		--device-border-radius-none: 	calc( var(--border-radius-0)	* var(--scale-size) ); 
+		--device-border-radius-sm: 		calc( var(--border-radius-4)	* var(--scale-size) ); 
+		--device-border-radius-md: 		calc( var(--border-radius-8)	* var(--scale-size) ); 
+		--device-border-radius-lg: 		calc( var(--border-radius-12)	* var(--scale-size) ); 
+		--device-border-radius-xl: 		calc( var(--border-radius-16)	* var(--scale-size) ); 
+		--device-border-radius-2xl:		calc( var(--border-radius-32)	* var(--scale-size) ); 
+		--device-border-radius-full: 	calc( var(--border-radius-999)	* var(--scale-size) ); 
 
 
 		/*** display lg ***/
@@ -903,17 +948,29 @@
 
 
 /* Tema Desktop (1336px ou 1535) */
-@media (min-width: 1336px) {
+@media (min-width: 1366px) {
 	:root {
 
 		/************************************************************************/
 		/****************** Multiplicadores de scala visual *********************/
 		/************************************************************************/
 
-		--scale-size : 					0.95;
-		--scale-size-text-title : 		0.95;
+		--scale-size : 					1;
+		--scale-size-text-title : 		0.8;
 		--scale-size-text-body : 		1;
 		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/**************************** LOGO **************************************/
+		/************************************************************************/
+
+		/*
+		--device-logo-width : 	calc( var(--48) * var(--scale-size) );
+		--device-logo-height : 	calc( var(--48) * var(--scale-size) );
+		*/
+
+		--device-logo-width : 	var(--48);
+		--device-logo-height : 	var(--48);
 
 		/************************************************************************/
 		/************************** SPACING *************************************/
@@ -1122,7 +1179,13 @@
 		--device-tipography-monospaced-sm-letter-spacing: 		calc( 0px  	* var(--scale-size-text-body) );
 		--device-tipography-monospaced-sm-paragraph-spacing: 	calc( ( var(--device-tipography-monospaced-sm-font-size) / 2)	* var(--scale-size-text-margin) );
 		
+
+		/*********************************** HOME PAGE ***********************************************************/
+		
+
+		
 	}/*end root*/
+
 }/*min-width: 1336px*/
 
 /************************************************************************************************************************************************/
@@ -1141,6 +1204,18 @@
 		--scale-size-text-title : 		1;
 		--scale-size-text-body : 		1;
 		--scale-size-text-margin : 		0;
+
+		/************************************************************************/
+		/**************************** LOGO **************************************/
+		/************************************************************************/
+
+		/*
+		--device-logo-width : 	calc( var(--48) * var(--scale-size) );
+		--device-logo-height : 	calc( var(--48) * var(--scale-size) );
+		*/
+
+		--device-logo-width : 	var(--48);
+		--device-logo-height : 	var(--48);
 
 		/************************************************************************/
 		/************************** SPACING *************************************/

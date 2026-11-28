@@ -1,6 +1,8 @@
 /* themes/_light.css */
 :root, [data-theme="default-light"] {
 
+	color-scheme: light;
+  	/* suas variáveis do light mode... */
 	/****************************************************************************************************/
 	/** typography **/
 	/****************************************************************************************************/
@@ -242,6 +244,9 @@
 /********************************* Sobrescrita para o Dark Mode *************************************/
 /****************************************************************************************************/
 [data-theme="dark"] {
+
+	color-scheme: dark;
+  	/* suas variáveis do dark mode... */
   
 	/****************************************************************************************************/
 	/******************************************** main colors *******************************************/
@@ -252,10 +257,6 @@
 	--theme-main-colors-background-canvas: 		var(--colors-neutral-950);
 	--theme-main-colors-background-surface: 	var(--colors-neutral-900);
 	--theme-main-colors-background-subtle: 		var(--colors-neutral-800);
-
-	
-	
-	/************************************** main colors text ********************************************/
 	
 	
 	/************************************** main colors text ********************************************/
@@ -414,6 +415,15 @@
 
 
 }/*fim*/
+
+
+[data-theme="dark"] .only-light {
+  display: none;
+}
+
+[data-theme="dark"] .only-dark {
+  display: inline;
+}
 /****************************************************************************************************/
 /***************************** FIM Sobrescrita para o Dark Mode *************************************/
 /****************************************************************************************************/
@@ -421,6 +431,9 @@
 	
 @layer theme{
 
+	.only-dark {
+  		display: none;
+	}
 
 	::selection {
   		background-color: 		var(--theme-main-colors-actions-primary-default); /* Cor de fundo da seleção */

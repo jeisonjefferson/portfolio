@@ -7,7 +7,7 @@
 		align-items:		center;
 		justify-content:	center;
 
-		height: 			100%;
+		height: 			calc( 100vh - ( var(--device-logo-height) + ( var(--device-padding-inset-lg) * 2 ) ) );
 		max-height: 		860px;
 		
 		/*width: 				fit-content;*/
@@ -17,22 +17,24 @@
 		/* Consumindo os tokens semânticos de espaçamento e borda */
 		/*padding:			var(--device-padding-inset-2xl) calc(var(--device-padding-inset-2xl) * 1.5);*/
 
-		overflow: 			hidden; 
+		/*overflow: 			hidden; */
+
+		position: 			sticky;
+		top: 				0px;
 
 		min-width: 			calc( var(--device-padding-inset-2xl) * 4 );
+		min-height: 		490px;
+		
 	}/*fim*/
 
 	.component-navbar-wrapper{
-		position: 				fixed;
 		display: 				flex;
-
 		flex-direction: 		column;
-		flex: 					fit-content;
+		/*flex: 					fit-content;*/
 		align-items:			center;
 		justify-content:		center;
 
 		gap: 					var(--device-gap-group-md);
-
 		width: 					auto;
 
 	}/*fim*/

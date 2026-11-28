@@ -1,13 +1,11 @@
 @layer base{
 
 	.layout-body-viewport{
+		background-color: var(--theme-main-colors-background-canvas);
+		
 		display: 				flex;
 		flex-direction: 		column;
-
-		
-		background-color: var(--theme-main-colors-background-canvas);
-
-		height: 				100vh;
+		/*height: 				100vh;*/
 		width: 					100%; /* ou 100vw se quiser a largura total também */
 		max-width: 				1920px;
 		margin: 				auto;
@@ -19,6 +17,17 @@
 		width: 100%;  
 		padding: var(--device-padding-inset-lg) var(--device-padding-inset-lg);
 	}
+
+	/*top bar e logo */ 
+	.layout-component-top-bar img{
+		width: 				var(--device-logo-width);
+		height: 			var(--device-logo-height);
+
+		max-width: 			var(--device-logo-width);
+		max-height: 		var(--device-logo-height);
+		margin: 			auto;
+	}
+	
 
 
 	.layout-wrapper-content{
@@ -52,7 +61,7 @@
 		background-image: 		url("./../../assets/images/1920X1080.png");
 		background-repeat: 		no-repeat;
 		/*background-clip: 		content-box;*/
-		background-position: 	/*right;*/ 65%;
+		background-position-x: 	/*right;*/ 65%;
 		background-size: 		cover;
 	}
 
